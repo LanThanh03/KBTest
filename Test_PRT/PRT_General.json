@@ -1,0 +1,1424 @@
+[
+  {
+    "question": "Ai là Head of Partnership trong team Partnership?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Vương Quốc Việt\n\nVị trí: Head of Partnership",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email của Head of Partnership là gì?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Vương Quốc Việt\n\nVị trí: Head of Partnership\n\nEmail: viet.duong@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là Partnership Manager và phụ trách dự án nào?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Nguyễn Phùng Hoàng Thy (Maria Nguyễn)\n\nVị trí: Partnership Manager\n\nEmail: thy.nph@urbox.vn\n\nDự án/Team: UrGift",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email của Senior Partnership Specialist Nguyễn Hoàng Liêm là gì?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Nguyễn Hoàng Liêm\n\nVị trí: Senior Partnership Specialist\n\nEmail: liem.nh@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là Partnership Specialist và thuộc dự án nào?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Nguyễn Thị Kiều Phương\n\nVị trí: Partnership Specialist\n\nEmail: phuong.ntk@urbox.vn\n\nDự án/Team: UrGift",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là Partnership Development Team Leader và email của họ?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Nguyễn Hồng Hải\nVị trí: Partnership Development Team Leader\nEmail: hai.nh@urbox.vn\nDự án/Team: UrBox+",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là Senior Partnership Specialist phụ trách dự án UrBox+?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Đinh Thị Mai Linh\nVị trí: Senior Partnership Specialist\nEmail: linh.dtm@urbox.vn\nDự án/Team: UrBox+",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email của người giữ vị trí Merchant Operation Lead là gì?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Nguyễn Trí Đức\nVị trí: Merchant Operation Lead\nEmail: duc.nt@urbox.vn\nDự án/Team: MO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai có vị trí Partnership Coordinator?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Họ tên: Trần Thị Bích Liên\nVị trí: Partnership Coordinator\nEmail: lien.ttb@urbox.vn\nDự án/Team: UrGift",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email của Nguyễn Hoàng Liêm là gì?",
+    "file": "20260127_PRT_Danhsach_Danh_sach_nhan_su_team_partnership.md",
+    "chunk": "Email: liem.nh@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Biểu mẫu yêu cầu thu thập những thông tin nào về thương hiệu?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Thông tin thương hiệu: Company Name, Brand Name, Brand Description, Brand Website.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Kích thước và định dạng yêu cầu của hình ảnh logo thương hiệu là gì?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Hình ảnh logo thương hiệu: 1000 x 1000 px\nĐịnh dạng: File thiết kế gốc (File vector) / PNG – transparent background (Rỗng nền)\nChất lượng hình ảnh tối thiểu: 1MB\nChất lượng hình: Rõ nét, Logo chuẩn màu gốc, Logo ngang và đứng (nếu có)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số lượng hình ảnh sản phẩm tối thiểu và tối đa cần cung cấp là bao nhiêu?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Yêu cầu: 3–5 hình (Riêng Physical Gift thì 3–5 hình/sản phẩm)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hotline hỗ trợ khách hàng được cung cấp trong biểu mẫu là số nào và thời gian hoạt động?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Liên hệ Hotline: 1900.299.232 (từ 8h–22h hàng ngày, bao gồm lễ tết) để được hỗ trợ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trường nào trong biểu mẫu dùng để chỉ định phương thức sinh code?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Phương thức sinh code",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trường nào xác định việc áp dụng Phiếu quà tặng (UB16) có hay không?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Áp dụng Phiếu quà tặng (UB16) Có/không",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các tùy chọn mặc định về việc áp dụng voucher trên toàn hệ thống, website/app, nhiều eGift trên một hóa đơn và tách hóa đơn/tách bàn được đặt là gì?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Áp dụng trên toàn hệ thống: FALSE\nÁp dụng trên website/app: FALSE\nÁp dụng nhiều eGift trên 1 Hóa đơn: FALSE\nÁp dụng tách hóa đơn/tách bàn: FALSE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Điều khoản nào của eGift quy định về việc không hoàn lại tiền thừa?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "eGift sẽ không được hoàn lại tiền thừa và không có giá trị quy đổi thành tiền mặt.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Kích thước và vị trí đặt của Card ID trong POSM là gì?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Card ID\n(Ghi tài khoản đăng nhập và mật khẩu – mã cửa hàng)\nKích thước: 9x5cm\nVị trí đặt: Nhân viên tự cất giữ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Kích thước và vị trí đặt của Door Sticker trong POSM là gì?",
+    "file": "20260202_PRT_BieuMau__Formstack_CashVoucher.md",
+    "chunk": "Door Sticker\nKích thước: 13x13cm\nVị trí đặt: Dán ở cửa ra vào",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào do Partnership gửi email order việc API cho Engineer (QC) và Operation?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 1: Partnership Gửi email order việc API cho Engineer (QC) và Operation.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Engineer (QC) gửi tài liệu hướng dẫn tích hợp API cho Merchant?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 2: Engineer (QC) Gửi tài liệu hướng dẫn tích hợp API cho Merchant.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong môi trường UAT, bước nào Merchant gửi lại Public Key để Operation cấu hình vào hệ thống?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 4 (Môi trường UAT): Merchant Gửi lại Public Key để Operation Cấu hình vào Hệ thống.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Engineer (QC) gửi Template testcase và Voucher test UAT cho Merchant để thực hiện kiểm thử?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 5 (Môi trường UAT): Engineer (QC) Gửi Template testcase và Voucher test UAT cho Merchant để Test.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Merchant thực hiện Test theo Template testcase và gửi kết quả cho Engineer (QC)?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 6 (Môi trường UAT): Merchant Thực hiện Test theo Template testcase và Gửi kết quả cho Engineer (QC).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Engineer (QC) xác nhận kết quả UAT đạt yêu cầu?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 7 (Môi trường UAT): Engineer (QC) Xác nhận kết quả UAT đạt yêu cầu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Operation chuẩn bị cấu hình Production tương tự môi trường UAT?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 8 (Chuẩn bị Production): Operation Tạo cấu hình Production tương tự UAT (bao gồm app_id, app_secret, brand, brand office, mapping store, gift, gift_detail).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong môi trường Production, bước nào Merchant gửi UrBox Public Key cùng IP & IPs để Operation cấu hình bảo mật?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 9 (Production): Merchant Gửi UrBox Public Key + IP & IPs để Operation Cấu hình bảo mật.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Engineer (QC) xác nhận sẵn sàng go‑live Production và Partnership thông báo thời điểm triển khai cho Merchant?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 10 (Production): Engineer (QC) Xác nhận sẵn sàng go-live Production và Partnership Thông báo thời điểm triển khai cho Merchant và các bên liên quan.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi go‑live, bước nào Operation thực hiện việc theo dõi vận hành?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_API_Merchant.md",
+    "chunk": "Bước 11 (Sau go-live): Operation Theo dõi vận hành; Engineer (QC) Hỗ trợ xử lý lỗi kỹ thuật; Merchant Phản hồi sự cố phát sinh.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình chịu trách nhiệm tiếp nhận vấn đề/nhu cầu từ Merchant?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 1: Partnership, Operation, Customer Service, Accountant Tiếp nhận vấn đề/nhu cầu từ Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào thực hiện việc đối chiếu tình trạng voucher và kỳ đối soát?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 2: Operation, Kế toán, Data Đối chiếu tình trạng voucher và kỳ đối soát.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước 2, những bộ phận nào tham gia đối chiếu tình trạng voucher?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 2: Operation, Kế toán, Data Đối chiếu tình trạng voucher và kỳ đối soát.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Điều kiện nào yêu cầu cần Data xác nhận khi thực hiện bước 2?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Điều kiện cần Data xác nhận khi số lượng từ 10 code trở lên hoặc giá trị từ 10,000,000 VND trở lên",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào chịu trách nhiệm hoàn lại trạng thái voucher nếu hợp lệ?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 3: Operation Hoàn lại trạng thái voucher nếu hợp lệ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào chịu trách nhiệm chỉnh lại ngày kích hoạt cho các trường hợp lỗi hệ thống và thao tác thiếu?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 4: Engineer Chỉnh lại ngày kích hoạt cho các trường hợp [5] & [6]",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào phản hồi kết quả cho Merchant sau khi xử lý voucher?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Bước 5: Partnership, Operation, Customer Service, Accountant Phản hồi kết quả cho Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian tối đa (SLA) cho mỗi bước trong quy trình là bao nhiêu?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "SLA từng bước: tối đa 01 ngày làm việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian tối đa (SLA) cho toàn bộ quy trình hoàn/hủy voucher là bao nhiêu?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Toàn bộ quy trình hoàn/hủy: tối đa 02 ngày làm việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu team phụ trách không phản hồi đúng SLA, quy trình sẽ tự động chuyển sang bước nào?",
+    "file": "20260202_PRT_QuyTrinh_Quy_trinh_hoan_trang_thai_kich_hoat_voucher.md",
+    "chunk": "Nếu team phụ trách không phản hồi đúng SLA, quy trình tự động chuyển sang bước tiếp theo",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox thuộc phòng ban nào?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "UrBox – Partnership Department",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mô hình kinh doanh cốt lõi của UrBox là gì?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Core business model: E-Voucher Distribution",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ba bên liên quan chính trong mô hình của UrBox là những ai?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Key stakeholders: Merchant, Client, End-user",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian phản hồi khi xác thực voucher là bao lâu?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Voucher validation response time: 1–2 seconds",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox cung cấp bao nhiêu phương thức để xác thực voucher?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "UrBox provides 2 ways to Validate vouchers.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phương pháp xác thực voucher nào được cung cấp miễn phí?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Free of charge.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian triển khai tích hợp POS Integration là bao lâu?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Implementation time: 1 month, including development and testing on:\nSIT\nUAT",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian cắt dữ liệu hàng tháng mà UrBox cung cấp cho merchant là từ ngày nào đến ngày nào?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "UrBox Provides data via email (cut-off from 26th to 25th of the following month).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong case study Petrolimex Vietnam, hành động cuối cùng của end‑user là gì?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "End-user Confirms and Scans QR code.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong case study Vietnam Airlines (LotusMiles), nếu số điện thoại không được đăng ký, kết quả trả về là gì?",
+    "file": "20260203_PRT_PROPOSAL_VER_ENGLISH.md",
+    "chunk": "Failed (phone number not registered)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox phục vụ bao nhiêu doanh nghiệp?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Phục vụ 600+ Doanh nghiệp và 3.000.000+ người dùng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hệ sinh thái của UrBox bao gồm bao nhiêu thương hiệu?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Hệ sinh thái gồm 350+ thương hiệu và 20.000+ điểm chấp nhận.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số điểm chấp nhận trong hệ sinh thái của UrBox là bao nhiêu?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Hệ sinh thái gồm 350+ thương hiệu và 20.000+ điểm chấp nhận.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox cung cấp những loại quà tặng nào?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Cung cấp e-voucher, quà vật lý và dịch vụ cao cấp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox đã hoạt động được bao nhiêu năm?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "9+ năm hoạt động.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số quà tặng đã phát hành qua UrBox là bao nhiêu?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "1.000.000+ quà tặng, 1.000+ chiến dịch.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số chiến dịch đã triển khai trên nền tảng UrBox là bao nhiêu?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "1.000.000+ quà tặng, 1.000+ chiến dịch.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số lượt tải ứng dụng UrBox đã đạt được là bao nhiêu?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "200.000+ lượt tải ứng dụng, tăng trưởng x3 mỗi năm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Kênh phân phối chính của UrBox bao gồm những gì?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Kênh phân phối: SMS/ZNS, Ứng dụng, O2O",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Vai trò của UrBox trong mô hình hoạt động là gì?",
+    "file": "20260203_PRT_PROPOSAL_VER_VIE.md",
+    "chunk": "Vai trò: Nền tảng trung gian vận hành quà tặng số",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào do Partnership thống nhất với Merchant các Điều khoản thương mại sau chuyển đổi?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Bước 1: Partnership thống nhất với Merchant các Điều khoản thương mại sau chuyển đổi (nếu có).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Partnership thông báo cho KAM, Operation (OPS) và Data về thời gian dự kiến chuyển đổi?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Bước 3: Partnership thông báo cho KAM, Operation (OPS) và Data về Thời gian dự kiến chuyển đổi.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước nào Data kiểm tra số lượng code còn tồn trong kho?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Data kiểm tra số lượng code còn tồn trong kho.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào Partnership thống nhất phương án xử lý voucher đang chạy?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Bước 5: Partnership thống nhất Phương án xử lý voucher đang chạy:",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phương án nào được mô tả là \"Xuất code chưa dùng trả Merchant hủy\"?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Phương án 1: Xuất code chưa dùng trả Merchant hủy → thực hiện Bước 5.1.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào thực hiện xuất code bàn giao cho Merchant?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Bước 5.1: Thực hiện xuất code bàn giao Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước nào Operation và Data xuất danh sách code để Merchant thực hiện hủy/deactivate?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Operation và Data xuất danh sách code.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi có thay đổi Điều khoản thanh toán hoặc Hoa hồng, bước nào Partnership gửi email thông báo cho Kế toán/Finance?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "01 email thông báo cho Kế toán / Finance nếu có thay đổi Điều khoản thanh toán hoặc Hoa hồng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình chuyển đổi vận hành do Partnership thống nhất với Merchant các Điều khoản thương mại sau chuyển đổi?",
+    "file": "20260203_PRT_QuyTrinh_ChuyenDoi_VanHanh_Tu_Merchant_xuatcode_sang_UrBox_xuatcode.md",
+    "chunk": "Bước 1: Partnership thống nhất với Merchant các Điều khoản thương mại sau chuyển đổi (nếu có).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Quy trình này áp dụng cho đối tượng nào?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Phạm vi áp dụng: Quy trình nhận – ký – trả Biên bản đối soát với Merchant.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu chính của quy trình là gì?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Mục tiêu: Giảm tải cho Phòng Kế toán và tối ưu thời gian thanh toán.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình do Phòng Kế toán thực hiện đối soát với Merchant?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Bước 1: Kế toán thực hiện đối soát",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong Bước 1, Kế toán phải chuẩn bị và gửi gì cho Merchant?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Kế toán chuẩn bị và gửi Bản cứng Biên bản đối soát kèm thông tin liên quan cho Merchant.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào chịu trách nhiệm nhận Biên bản đối soát từ Merchant?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Bước 2: Partnership nhận và xử lý Biên bản đối soát",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi nhận Biên bản đối soát, Partnership thực hiện những hành động nào?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Partnership thực hiện:\n\nTrình ký.\n\nĐóng dấu.\n\nGửi 01 bản Biên bản đối soát đã ký và đóng dấu trả cho Merchant.\n\nGửi 01 bản Biên bản đối soát đã ký và đóng dấu bàn giao cho Kế toán.\n\nĐiền thông tin vào file NOTE TÌNH TRẠNG NHẬN - TRẢ CHỨNG TỪ mới theo dõi đối soát.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi nào Kế toán nhận Biên bản đối soát có đủ chữ ký?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Kế toán nhận Biên bản đối soát có 02 chữ ký từ Partnership.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Điều kiện nào phải được đáp ứng để Biên bản đối soát được đưa vào kế hoạch thanh toán?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Biên bản đối soát chỉ được đưa vào kế hoạch thanh toán sau khi có 02 chữ ký hợp lệ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chịu trách nhiệm lên thời gian thanh toán cho Merchant?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Kế toán thực hiện:\n\nLên thời gian thanh toán cho Merchant.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thông tin thanh toán được cập nhật vào file nào?",
+    "file": "20260203_PRT_QuyTrinh_Nhantra_Bienban_Doisoat.md",
+    "chunk": "Cập nhật thông tin thanh toán vào file chung.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Partnership thống nhất điều khoản thương mại?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 1: Partnership thống nhất điều khoản thương mại",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant có sự tham gia của Legal và Merchant để review hợp đồng phân phối?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 2: Partnership + Legal + Merchant review Hợp đồng phân phối",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Operation tạo quà trên hệ thống (Formstack)?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 3: Operation tạo quà trên hệ thống (Formstack)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Marketing Design tạo banner eGift?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 4: Marketing Design tạo banner eGift",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Partnership gửi email xác nhận và bàn giao hợp đồng cho Pháp chế?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 6: Partnership gửi email xác nhận & bàn giao Hợp đồng cho Pháp chế",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Partnership khai báo Hợp đồng UrCard Portal?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 7: Partnership khai báo Hợp đồng UrCard Portal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Partnership thực hiện golive và cập nhật danh sách Merchant?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 8: Partnership golive & cập nhật danh sách Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình ON Merchant do Marketing thực hiện truyền thông New Merchant?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 9: Marketing truyền thông New Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình OFF Merchant do Partnership thống nhất ngày OFF (D+30)?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 1: Partnership thống nhất ngày OFF (D+30)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình OFF Merchant do Partnership gửi thông báo OFF Merchant?",
+    "file": "20260203_PRT_QuyTrinh_ON_OFF_Merchant.md",
+    "chunk": "Bước 2: Partnership gửi thông báo OFF Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích của biểu mẫu này là gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Tài liệu này cung cấp danh sách các Merchant Online đang hợp tác với UrBox, có CTA dẫn về App hoặc Website tại trang Chi tiết Voucher.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số Brand được liệt kê trong biểu mẫu là bao nhiêu?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Tổng số Brand: 33",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phạm vi Merchant được liệt kê trong biểu mẫu là gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Phạm vi Merchant: Merchant Online",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các loại CTA được phân loại trong biểu mẫu gồm những gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Phân loại CTA:\n\nCTA dẫn về Website\n\nCTA dẫn về App",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi Merchant thiếu thông tin CTA, giá trị được chuẩn hóa là gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Có Merchant thiếu Website/App → chuẩn hóa là N/A",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các ô dữ liệu trống trong file gốc được chuẩn hóa thành giá trị nào?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Các ô dữ liệu trống trong file gốc đã được chuẩn hóa thống nhất là “N/A” theo guideline.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Deeplink (hoặc link) cho merchant có brand_name là “GrabBike-GrabCar” là gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "No: 5\n brand_id: 7\n brand_name: GrabBike-GrabCar\n deeplink (dẫn về app) hoặc link (dẫn về website): https://bit.ly/3AD85FG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Brand_id của merchant có brand_name là “ShopeeFood” là bao nhiêu?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "No: 10\n brand_id: 673\n brand_name: ShopeeFood",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Biểu mẫu này được tạo ra để phục vụ mục đích gì?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Tài liệu này cung cấp danh sách các Merchant Online đang hợp tác với UrBox, có CTA dẫn về App hoặc Website tại trang Chi tiết Voucher.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu một merchant không có đầy đủ thông tin CTA (Website hoặc App), biểu mẫu sẽ chuẩn hoá giá trị như thế nào?",
+    "file": "20260204_PRT_BieuMau__Danhsach_merchant_online_cua_UrBox_CTA_dẫn_ve_app.md",
+    "chunk": "Có Merchant thiếu Website/App → chuẩn hóa là N/A",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Fresh Garden có bao nhiêu cửa hàng?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Số cửa hàng/ No. of Outlet (Khoảng/About): 72",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mệnh giá của Grand Castella bao gồm những mức nào?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Mệnh giá / Face value: 10, 20, 30, 50, 75, 100, 200, 250, 500, 1000 & các mệnh giá không cố định",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Sweet Home Bakery có chấp nhận phiếu quà tặng giấy không?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Sử dụng Phiếu quà tặng giấy / Coupon accept: Không/No",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phương thức vận hành của TOUS les JOURS là gì?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Vận hành / Operation: API - UrBox xuất code",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian tối thiểu sử dụng phiếu của Paris Baguette là bao nhiêu tháng?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Hạn sử dụng/ Expired Duration (Tháng/Month): Tối thiểu 01 tháng (Liên hệ team Ops lấy chi tiết)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "The Coffee House hỗ trợ kênh nào để sử dụng phiếu?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Online/Offline: Online + Offline",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mệnh giá của Koi Thé bao gồm những mức nào?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Mệnh giá / Face value: 50, 100, 200",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "beTransport thuộc ngành hàng nào?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Ngành hàng/ Category: Tiện ích",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "PVOIL có bao nhiêu cửa hàng?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Số cửa hàng/ No. of Outlet (Khoảng/About): 1025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mệnh giá của 3SACH Mart bao gồm những mức nào?",
+    "file": "20260206_PRT_Danhsach_Merchant_2026.md",
+    "chunk": "Mệnh giá / Face value: 10, 20, 30, 50, 100, 200, 250, 500, 550, 1000",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số Tag là bao nhiêu?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tổng số Tag: 31",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag Brand (VN) của mục #4 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag Brand (VN): Nghỉ dưỡng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag App (UrBox app) (VI) của mục #7 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag App (UrBox app) (VI): #Không hiển thị",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nhóm sản phẩm của mục #11 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Nhóm sản phẩm: E-voucher; Quà tặng cao cấp",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái của mục #9 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Trạng thái: không hiển thị tag này trên UI",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag Brand (EN) của mục #15 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag Brand (EN): CVS (Convenience Stores)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag App (UrBox app) (EN) của mục #22 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag App (UrBox app) (EN): Fashion - Cosmetic",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag Brand (VN) của mục #27 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag Brand (VN): Fine dining/Hi-tea",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nhóm sản phẩm của mục #30 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Nhóm sản phẩm: E-voucher; Quà tặng cao cấp",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tag App (UrBox app) (VI) của mục #24 là gì?",
+    "file": "20260206_PRT_Danhsach_Taghienthi_Tagbrand.md",
+    "chunk": "Tag App (UrBox app) (VI): Vàng - Bạc - Trang sức",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant MEDiCARE là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame cửa",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant innisfree là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Có cho đặt Tentcard",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Guardian là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame cửa",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant iSushi là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant 37th Street là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Crystal Jade là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Kichi Kichi là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Citi Station là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Sumo Yakiniku là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chi tiết POSM của merchant Hutong là gì?",
+    "file": "20260209_PRT_DANHSACH_MERCHANT_VA_TRANG_THAI_POSM.md",
+    "chunk": "Chi tiết: Frame trên quầy thu ngân & hiển thị logo trên Tablet thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tác cần truy cập vào địa chỉ URL nào để đăng nhập vào Web Portal UrBox?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "Đối tác truy cập trang web Portal UrBox qua đường link:  https://nhacungcap.urbox.vn/login",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định dạng chuẩn của mã E‑voucher là gì?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "• Mã E-voucher thường có dạng: UB + 9 số ngẫu nhiên",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong một số trường hợp đặc biệt, mã E‑voucher có thể bắt đầu bằng ký tự nào?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "• Trong một số trường hợp mã có thể là TQ hoặc UV",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi nhập mã E‑voucher, hệ thống có thể tự động kiểm tra mã hoặc cần nhấn nút nào để kiểm tra?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "Hệ thống tự động check mã code hoặc nhấn nút KIỂM TRA",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giao diện kích hoạt, cách nhập nhiều mã E‑voucher đồng thời là gì?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "Trong giao diện kích hoạt e-voucher có thể nhập được nhiều e-voucher kích hoạt đồng thời. Sau mỗi lần nhập, nhấn Enter xuống dòng để nhập e-voucher mới.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu chỉ muốn kiểm tra tính hợp lệ của E‑voucher mà không muốn kích hoạt, Đối tác cần thực hiện gì?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "LƯU Ý: Nếu chỉ muốn kiểm tra e-voucher quà tặng có hiệu lực hay không mà không muốn sử dụng thì KHÔNG THỰC HIỆN VIỆC KÍCH HOẠT.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi kích hoạt E‑voucher thành công, hệ thống sẽ hiển thị thông báo gì?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "• Hệ thống xử lý và hiển thị thông báo Thanh toán thành công",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tác muốn xem lịch sử giao dịch E‑voucher cần truy cập mục nào trên menu Portal?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "Quản lý cửa hàng chọn mục Lịch sử thanh toán trên menu Portal để xem danh sách các E-voucher đã được kích hoạt thành công.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi xuất báo cáo lịch sử kích hoạt, thời gian tối đa dữ liệu được xuất là bao lâu?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "LƯU Ý: Báo cáo xuất file không quá 3 tháng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Làm thế nào để đăng nhập vào Web Portal UrBox?",
+    "file": "20260209_PRT_HuongDanSuDung_E-voucher_UrBox_Web_Portal.md",
+    "chunk": "[Bước 1]: Đăng nhập vào Web Portal UrBox\n\nĐối tác truy cập trang web Portal UrBox qua đường link:  https://nhacungcap.urbox.vn/login\n\nThực hiện các thao tác đăng nhập:\n\n• Nhập Mã cửa hàng\n\n• Nhập Mật khẩu\n\n• Nhấn nút ĐĂNG NHẬP",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Onboard & Sẵn sàng bán, thời gian hoàn thành mục tiêu \"BD sẵn sàng bán\" là bao lâu?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Hoàn thành trong tuần 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Quản trị Lead, số lượng lead tối thiểu cần duy trì cho tuần kế tiếp là bao nhiêu?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Duy trì ≥60 lead cho tuần kế tiếp",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Quản trị Lead, khi nào được phép thêm lead mới vào HubSpot?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Chỉ add lead mới khi đã approach hết lead cũ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Approach & Qualification, quy tắc nào cấm tạo Company trước khi lead được qualified?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Không tạo Company khi chưa qualified",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Gặp Client & Định hướng Deal, công cụ nào phải được sử dụng để recap nội dung meeting trên HubSpot?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Recap trên HubSpot + Email + Zalo group (có Leader)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Phân loại Deal, cách xử lý cho Deal thuộc loại Cool hoặc Cold là gì?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Cool / Cold → Trial UrBox+ Silver 1 tháng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Follow-up & Closing, thứ tự ưu tiên follow‑up các Deal theo mức độ nào?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "Follow-up hàng tuần theo thứ tự: Hot → Warm → Cool → Cold",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Hợp đồng & Pháp lý, tài liệu mẫu nào được sử dụng để soạn Hợp đồng khung?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "BD draft Hợp đồng khung theo Drive mẫu tại: https://drive.google.com/drive/folders/131ZAsudjIw3zT9jIAg3mc2ehtaWY53Az?usp=drive_link",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong giai đoạn Bàn giao & Triển khai, thời gian SLA tối đa để bàn giao và triển khai là bao nhiêu ngày làm việc?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "SLA ≤ 5 ngày làm việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước 7.1.a của giai đoạn Bàn giao, email yêu cầu tạo tài khoản UrStaff được gửi tới những địa chỉ nào?",
+    "file": "20260210_PRT_QuyTrinh_BD_Team_UrBox+_Partnership.md",
+    "chunk": "To: ops@urbox.vn; nhat.nt@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào yêu cầu chuẩn bị ít nhất bao nhiêu lead cho tuần làm việc kế tiếp?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Chuẩn bị ≥100 lead cho tuần làm việc kế tiếp",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Theo quy trình, tần suất follow‑up với merchant là bao lâu?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Follow-up mỗi 2 ngày cho đến khi có kết quả rõ ràng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào chịu trách nhiệm kiểm tra duplicate tại sheet Deal?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Kiểm tra duplicate tại sheet Deal:\nhttps://docs.google.com/spreadsheets/d/1x9QSVaDjRtlEE0u6nWu7UjDqZJ25I39bBZRn0kCuOv0/edit?gid=1499923406#gid=1499923406",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi merchant đồng ý ký hợp đồng, trạng thái Deal và offer cần được cập nhật ở cột nào trên sheet Deal?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Update trạng thái Deal & offer tại Cột G trở đi trên sheet Deal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tiêu đề email để onboard Promotion Voucher được định dạng như thế nào?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Tiêu đề email\n\n[UrBox Plus] Onboard Promotion Voucher – TÊN_MERCHANT",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định dạng deeplink cho Promotion Voucher trong quy trình truyền thông là gì?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Promotion Voucher\nurbox://voucher-detail?id=<ID_VOUCHER>&giftType=<GIFT_TYPE>",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào có deadline báo cáo bi‑weekly và thời gian báo cáo là trước mấy giờ?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Deadline: Trước 12PM thứ 5, mỗi 2 tuần",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tần suất follow‑up merchant được quy định là mỗi bao nhiêu ngày?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Tần suất follow-up merchant: mỗi 2 ngày",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Deadline báo cáo tuần phải được nộp trước thời gian nào?",
+    "file": "20260210_PRT_Quytrinh_van_hanh_Promotion_TeamUrBox+_Partnership.md",
+    "chunk": "Deadline báo cáo tuần: trước 12PM thứ 6",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  }
+]

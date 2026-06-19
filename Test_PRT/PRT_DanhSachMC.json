@@ -1,0 +1,1604 @@
+[
+  {
+    "question": "Tier của thương hiệu Spice World Hotpot là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "TIER: Tier 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái hợp tác của thương hiệu Sushi Tei là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Twitter Beans Coffee khi ở trạng thái OFFSITE là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "CHIẾT KHẤU: 25% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu Med247 là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Color and Color là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 15/12/2022",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức hạn mức thanh toán (đặt hàng) của thương hiệu Crystabaya là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "HẠN MỨC THANH TOÁN/ ĐẶT HÀNG: 100,000,000 VNĐ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "POSM của thương hiệu Twitter Beans Coffee ở trạng thái Onboarding có giá trị gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "POSM (Yes / No): Yes",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày kết thúc hợp tác của thương hiệu Co.opmart là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "THỜI HẠN HỢP TÁC (KẾT THÚC): 08/03/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Co.opXtra là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "CHIẾT KHẤU: Chiết khấu 0%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của thương hiệu GoRide, GoCar by Gojek là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_10.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Mua đứt",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái hợp tác của thương hiệu \"Chảo Cá Trống Cơm\" là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_11.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu \"Hoàng Yến Buffet\" là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_11.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: UrBox sinh code - Trang NCC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu \"Descente\" được quy định như thế nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_11.md",
+    "chunk": "CHIẾT KHẤU: 8% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời hạn hợp tác (bắt đầu) của thương hiệu \"LOTTE Cinema\" là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_11.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 09/06/2023",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của thương hiệu \"GENVIET\" là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_11.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Điện Máy Xanh” có trạng thái hợp tác là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “TopZone” thuộc danh mục (Category) nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "NEW CATEGORY (VN): Nhu cầu thiết yếu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu “Buk Buk Buffet Nướng Đường Phố” cho doanh thu dưới 500.000.000 VNĐ là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "CHIẾT KHẤU: Dưới 500.000.000 VNĐ là 3%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “HẢI SẢN HOÀNG GIA” áp dụng hình thức vận hành theo hợp đồng nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - Trang NCC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian bắt đầu hợp tác của thương hiệu “PVOIL Hà Nội” là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 25/05/2022",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu “YẾN SÀO KHÁNH HÒA - HÀ NỘI” là bao nhiêu phần trăm?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "CHIẾT KHẤU: 07 (Bảy) % trên tổng giá trị các E-voucher",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Sushi Kei” thực hiện thanh toán theo hình thức nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian kết thúc hợp đồng của thương hiệu “AVAKids” là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "THỜI HẠN HỢP TÁC (KẾT THÚC): 10/10/2024",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PVOIL Miền Trung” áp dụng hình thức vận hành thực tế nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “King BBQ” có POSM hay không?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_12.md",
+    "chunk": "POSM (Yes / No): Yes",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PETRO Mê Kông” thuộc công ty chủ quản nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "CÔNG TY CHỦ QUẢN: CÔNG TY CỔ PHẦN DẦU KHÍ MÊ KÔNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PVOIL Vũng Áng” có thời gian bắt đầu hợp tác vào ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 25/05/2022",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “TIMEXCO” áp dụng hình thức vận hành theo hợp đồng nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PVOIL Cái Lân” có mức chiết khấu bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "CHIẾT KHẤU: 0,25% giá trị 1 giao dịch (đã bao gồm VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “XANHSM” thuộc danh mục ngành hàng nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "NEW CATEGORY (VN): Du lịch - Khách sạn - Dịch vụ sân bay",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “WinMart/ WinMart+/WiN” có mức chiết khấu cho doanh thu từ 20.000.000.000 đến 50.000.000.000 VND là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "Từ  20.000.000.000 VND đến 50.000.000.000 VND là 01%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “MINISTOP” có thời gian kết thúc hợp tác vào ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "THỜI HẠN HỢP TÁC (KẾT THÚC): 01/11/2024",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “FORMAT” áp dụng mức chiết khấu bao nhiêu cho doanh thu trên 2 tỷ?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "Từ 2 Tỷ 5 trở lên : 9.5%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Le Monde Steak” có mức chiết khấu cho doanh thu trên 500tr là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "Trên 500tr: 10%(đã bao gồm VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PIZZA HUT” có mức hoa hồng cố định hàng tháng là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_13.md",
+    "chunk": "Hoa hồng theo tháng cố định: 03% ( đã VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Biti's (Online) đang ở trạng thái hợp tác nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Biti's (Online) là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "CHIẾT KHẤU: 03% (Đã bao gồm Thuế GTGT) tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Biti's (Online) là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 08/04/2024",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành theo hợp đồng của thương hiệu Biti's (Online) là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Sườn Mười là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "CHIẾT KHẤU: 08% ( đã bao gồm thuế GTGT) tổng doanh thu Tháng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho doanh thu dưới 400 triệu của thương hiệu Nhà thuốc Long Châu là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "0 - dưới 400 triệu: 0.5%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu PNJ cho E‑Voucher Loại 2 khi doanh thu từ >01 tỷ VNĐ đến >=5 tỷ VNĐ là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "Từ >01 tỷ VNĐ đến >=5 tỷ VNĐ: 2,5%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Bò Vui cho doanh thu từ 3 tỷ - dưới 5 tỷ là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "3 tỷ - dưới 5 tỷ: 4%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu tổng doanh thu tháng của thương hiệu Coolmate là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "CHIẾT KHẤU: Tổng doanh thu Tháng: 08% ( đã VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Hobiverse cho doanh thu từ 200tr - 500tr là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_14.md",
+    "chunk": "200tr - 500tr: 3%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Blue Bay” thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "TIER: Tier 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cao nhất cho thương hiệu “MediaMart” là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "+ Từ 700 triệu trở lên: 1,3%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “An Cafe” có thời gian bắt đầu hợp tác là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 01/10/2024",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu “Jump Arena” là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: UrBox sinh code - Trang NCC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho doanh thu dưới 30 triệu của thương hiệu “Palsaik Korean BBQ” là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "0- dưới 30M: 6%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Tini World” áp dụng hình thức thanh toán nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian kết thúc hợp đồng của thương hiệu “Nguyễn Kim” là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "THỜI HẠN HỢP TÁC (KẾT THÚC): 12/08/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành theo hợp đồng của thương hiệu “Hủ tiếu Thái Lan - Pi Thai” là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - Portal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu “SushiX” bắt đầu áp dụng từ ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "Lưu ý: Mức chiết khấu này áp dụng từ 01/12/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Tian Long” yêu cầu đặt cọc bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_15.md",
+    "chunk": "ĐẶT CỌC/ CHỨNG THU BẢO LÃNH: Đặt cọc 20M",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "NEW CATEGORY (VN) của thương hiệu Bập Bùng là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "NEW CATEGORY (VN): Dịch vụ ăn uống",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian bắt đầu hợp tác của thương hiệu GS25 là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 05/05/2023",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành theo hợp đồng của thương hiệu Converse là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - Portal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu VETC (brand ID 1981) là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "CHIẾT KHẤU: 0",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Footlocker có áp dụng online không?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "ÁP DỤNG ONLINE (Yes / No): No",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số tiền đặt cọc/chứng thư bảo lãnh của thương hiệu Pandora là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "ĐẶT CỌC/ CHỨNG THU BẢO LÃNH: CTBL: 1.000.000.000",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của thương hiệu VMG là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo thực tế giao dịch thành công)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "POSM của thương hiệu Muji có giá trị Yes hay No?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "POSM (Yes / No): Yes",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian kết thúc hợp tác của thương hiệu PETROLIMEX là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "THỜI HẠN HỢP TÁC (KẾT THÚC): 31/12/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Hapas cho doanh thu từ 20.000.000 VNĐ đến dưới 50.000.000 VNĐ là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_16.md",
+    "chunk": "Từ 20.000.000 VNĐ - Dưới 50.000.000 VNĐ : 07%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số dòng trong danh sách là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "Tổng số dòng: 34 dòng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số thương hiệu có trong danh sách là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "Số thương hiệu: 33 thương hiệu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Aristino là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "CHIẾT KHẤU: 8% (chưa bao gồm VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu MOYO là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "CHIẾT KHẤU: 15% (bao gồm VAT)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành theo hợp đồng của thương hiệu LOTTE Mart là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời hạn hợp tác (bắt đầu) của thương hiệu Lazada là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 24/11/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của thương hiệu ECCO là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_17.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu iSushi áp dụng từ ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_2.md",
+    "chunk": "Lưu ý: Mức chiết khấu này áp dụng từ 01/12/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Cowboy Jack's (Brand ID 33) áp dụng từ ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_2.md",
+    "chunk": "Lưu ý: Mức chiết khấu này áp dụng từ 01/10/2025",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Conservo - Japanese Breads & Café\" thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "TIER: Tier 2",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"KOI Thé\" áp dụng hình thức vận hành theo hợp đồng nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - Trang NCC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"The Gold Pool\" có mức chiết khấu bao nhiêu phần trăm tổng doanh thu tháng?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "CHIẾT KHẤU: 20% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Lan Lan Pet\" có thời gian hợp tác bắt đầu vào ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 02/04/2019",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Kids Plaza\" áp dụng hình thức thanh toán nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"7-Eleven\" đặt cọc bao nhiêu tiền?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "ĐẶT CỌC/ CHỨNG THU BẢO LÃNH: Đặt cọc 30tr",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Annam Gourmet\" chiết khấu cho doanh thu dưới 200.000.000 VND là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "- Từ 0 đến dưới 200.000.000 VND là  2%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Bách Hóa Xanh\" có áp dụng online không?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "ÁP DỤNG ONLINE (Yes / No): Yes",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Circle K\" có mức đặt cọc tối đa bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "Đặt cọc: 100,000,000 VNĐ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"Doji (Vàng Trang Sức)\" có mức chiết khấu tổng doanh thu tháng là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_4.md",
+    "chunk": "CHIẾT KHẤU: Tổng doanh thu theo THÁNG Trang sức, đồng hồ, Kim Bảo Phúc: 3%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Tâm Đạt Organic là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "CHIẾT KHẤU: 10% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái hợp tác (STATUS) của thương hiệu FamilyMart là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho Evoucher tiền mặt dưới 30 triệu của thương hiệu ConexMart là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "Dưới 30tr: 8%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Shopee là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 01/07/2022",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức rebate tại Milestone 1 của thương hiệu Shopee là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "Milestone 1: 0.5% rebate khi đạt H1 target (35,330,887,000)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu ShopeeFood khi doanh thu từ 100 triệu trở lên là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "Từ 100tr trở lên: 12%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Tiki.vn cho doanh thu trên 1 tỷ là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "trên 1 tỷ: 1%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Lazada cho đơn hàng từ 400 triệu trở lên là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "400tr trở lên: 4%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Soc&Brothers là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "CHIẾT KHẤU: 4% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu TRUNG SƠN PHARMA là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_5.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: MC sinh code - Hệ thống MC (POS/QR code/....)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “Thế giới kim cương” thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "TIER: Tier 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu “Thế giới kim cương” là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 11/06/2020",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho kim cương viên của thương hiệu “Thế giới kim cương” là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "Kim cương viên: 0%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu “Bảo Tín Minh Châu” là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 11/06/2020",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho “Vàng trao đổi (nhẫn tròn trơn, vàng miếng)” của thương hiệu “Bảo Tín Minh Châu” là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "Vàng trao đổi (nhẫn tròn trơn, vàng miếng): 0%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái hợp tác của thương hiệu “Mykingdom” là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "STATUS: Onboarding",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu “VinID” (STT 155) là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_6.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: MC sinh code - Hệ thống MC (POS/QR code/....)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu beDelivery có hình thức vận hành theo hợp đồng là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Traveloka có hình thức thanh toán như thế nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả trước",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Liên kết thư mục hợp đồng của thương hiệu THEFACESHOP là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "FOLDER HỢP ĐỒNG: https://drive.google.com/drive/u/1/folders/1cRKdLNqI8pvx_7nlIqPbdB2cUOk3gg-r",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu beClean thuộc danh mục ngành hàng nào và phân mục phụ nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "NEW CATEGORY (VN): Dịch vụ Tiện ích\nNEW SUB-CATEGORY (VN): Thương mại điện tử",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ghi chú PRT (PRT Noted) của thương hiệu beBus nói gì về rebate?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "PRT Noted: Rebate thêm 2-4% tùy Tier doanh thu. PL",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu beDelivery là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THỰC TẾ: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Traveloka là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 09/02/2023",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của thương hiệu Vascara được tính theo mức doanh thu nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_7.md",
+    "chunk": "CHIẾT KHẤU: Tổng doanh thu theo NĂM\nDưới 500tr: 8%\nTrên 500tr: 10%",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu NIKE thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "TIER: Tier 2",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Calvin Klein là ngày nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "THỜI HẠN HỢP TÁC (BẮT ĐẦU): 15/03/2022",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu cho doanh thu dưới 500tr của thương hiệu MANGO là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "Dưới 500tr: 1% tổng doanh thu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế hiện tại của thương hiệu GAP là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "Mới: UrBox sinh code - API",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu TOMMY JEANS đang ở trạng thái nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "STATUS: OFFSITE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu cho doanh thu trên 500tr của thương hiệu ARMANI EXCHANGE là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "Trên 500tr: 1.5% tổng doanh thu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Điện Máy Chợ Lớn thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "TIER: Tier 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của thương hiệu Liti Florist là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Trả sau (theo actual redeem)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Everon có mức chiết khấu bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "CHIẾT KHẤU: 15% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Wabi Premium Japanese Restaurant có trạng thái hợp tác là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_8.md",
+    "chunk": "STATUS: OFFSITE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu KFC thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "TIER: Tier 2",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của KFC (item voucher) là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "CHIẾT KHẤU: 6% (đã VAT) tổng giá trị mỗi PO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành theo hợp đồng của KFC là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "HÌNH THỨC VẬN HÀNH THEO HỢP ĐỒNG: MC sinh code - Hệ thống MC (POS/QR code/....)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức thanh toán của KFC là gì?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "HÌNH THỨC THANH TOÁN: Mua đứt",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Highlands Coffee thuộc Tier nào?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "TIER: Tier 1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chiết khấu của Highlands Coffee là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "CHIẾT KHẤU: 7% (đã VAT) tổng giá trị mỗi PO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu SÓI BIỂN có chiết khấu bao nhiêu phần trăm tổng doanh thu tháng?",
+    "file": "20260206_PRT_DanhSach_Danh_sach_MC_final_9.md",
+    "chunk": "CHIẾT KHẤU: 5% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"GRAB FOOD\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "GRAB FOOD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"GRAB MART\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "GRAB MART",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"GRABBIKE-GRABCAR\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "GRABBIKE-GRABCAR",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"GRABREWARDS\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "GRABREWARDS",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"DECATHLON (WEBSITE)\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "DECATHLON (WEBSITE)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"S&B - MÁY BÁN HÀNG TỰ ĐỘNG\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "S&B - MÁY BÁN HÀNG TỰ ĐỘNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu \"TOTORO 1988\" có nằm trong danh sách Offsite không?",
+    "file": "20260206_PRT_DanhSach_Offsite.md",
+    "chunk": "TOTORO 1988",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu đang trong quá trình onboarding (cả 2 phần) là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Onboarding_Phan_2_M_Z.md",
+    "chunk": "Tổng onboarding là 328",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu trong danh sách Pending/Upcoming là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Pending_Upcoming.md",
+    "chunk": "Số lượng: 4 thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu trong danh sách Merchant Tier 1 là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "Số lượng: 163 thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “AEON MALL” có xuất hiện trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "AEON MALL",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “SHOPEE” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "SHOPEE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “SHOPEEFOOD” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "SHOPEEFOOD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “GRAB FOOD” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "GRAB FOOD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “MUJI” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "MUJI",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “LÁCH CA LÁCH CÁCH” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "LÁCH CA LÁCH CÁCH",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “V SENSE DINING” có trong danh sách Merchant Tier 1 không?",
+    "file": "20260206_PRT_DanhSach_Tier1.md",
+    "chunk": "V SENSE DINING",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu trong danh sách Tier 2 là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "Số lượng: 73 thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “ARMANI EXCHANGE” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "ARMANI EXCHANGE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “NIKE” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "NIKE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “KFC” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "KFC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “LEVI'S” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "LEVI'S",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “SWAROVSKI” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "SWAROVSKI",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “GAP” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "GAP",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “MANGO” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "MANGO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “POLO RALPH LAUREN” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "POLO RALPH LAUREN",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “YEN SUSHI PREMIUM” có trong danh sách Tier 2 không?",
+    "file": "20260206_PRT_DanhSach_Tier2.md",
+    "chunk": "YEN SUSHI PREMIUM",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu trong danh sách Merchant Tier 3 là bao nhiêu?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "Số lượng: 120 thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “ALIGRO” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "ALIGRO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “AL FRESCO'S” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "AL FRESCO'S",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “BÁC TÔM” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "BÁC TÔM",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “JOLLIBEE” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "JOLLIBEE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “MEDICARE” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "MEDICARE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “PHÒNG KHÁM QUỐC TẾ CAREPLUS” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "PHÒNG KHÁM QUỐC TẾ CAREPLUS",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu “WABI PREMIUM JAPANESE RESTAURANT” có trong danh sách Merchant Tier 3 không?",
+    "file": "20260206_PRT_DanhSach_Tier3.md",
+    "chunk": "WABI PREMIUM JAPANESE RESTAURANT",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mức chiết khấu của thương hiệu Vietlott (STT 9) là bao nhiêu?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**CHIẾT KHẤU:** 3% tổng doanh thu THÁNG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày bắt đầu hợp tác của thương hiệu Vietlott (STT 9) là ngày nào?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**THỜI HẠN HỢP TÁC (BẮT ĐẦU):** 01/02/2021",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức vận hành thực tế của thương hiệu innisfree (STT 17) là gì?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**HÌNH THỨC VẬN HÀNH THỰC TẾ:** UrBox sinh code - Trang NCC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái (STATUS) của thương hiệu Fresh2Go (STT 4) là gì?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**STATUS:** OFFSITE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ưu đãi/sản phẩm hợp tác của thương hiệu Kii Dental Clinic (STT 14) là gì?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**ƯU ĐÃI/ SẢN PHẨM HỢP TÁC:** Cash voucher",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hạn mức thanh toán/đặt hàng của thương hiệu Lotteria (STT 26) là bao nhiêu?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**HẠN MỨC THANH TOÁN/ ĐẶT HÀNG:** 500.000.000 VND cho 3 brands (Lotteria, Paris Baguette, Pizza 4P's)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tier của thương hiệu MEDiCARE (STT 16) là gì?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**TIER:** Tier 3",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thương hiệu Guardian (STT 19) có áp dụng online không?",
+    "file": "20260206_prt_danhsach_danh_sach_mc_final_1.md",
+    "chunk": "**ÁP DỤNG ONLINE (Yes / No):** No",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng số thương hiệu duy nhất trong toàn bộ hệ thống là bao nhiêu?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tổng cộng có 463 thương hiệu duy nhất (Unique Brands) trong toàn bộ hệ thống.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tier 1 (Chiến lược) bao gồm bao nhiêu thương hiệu?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 1 (Chiến lược): 20260206_PRT_DanhSach_Tier1.md (163 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tier 2 (Phổ biến) bao gồm bao nhiêu thương hiệu?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 2 (Phổ biến): 20260206_PRT_DanhSach_Tier2.md (73 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tier 3 (Tiềm năng) bao gồm bao nhiêu thương hiệu?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 3 (Tiềm năng): 20260206_PRT_DanhSach_Tier3.md (120 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số thương hiệu chưa phân hạng là bao nhiêu?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Chưa phân hạng: 20260206_PRT_DanhSach_ChuaPhanHang.md (107 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên file chứa danh sách thương hiệu của Tier 1 là gì?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 1 (Chiến lược): 20260206_PRT_DanhSach_Tier1.md (163 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên file chứa danh sách thương hiệu của Tier 2 là gì?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 2 (Phổ biến): 20260206_PRT_DanhSach_Tier2.md (73 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên file chứa danh sách thương hiệu của Tier 3 là gì?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Tier 3 (Tiềm năng): 20260206_PRT_DanhSach_Tier3.md (120 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên file chứa danh sách các thương hiệu chưa phân hạng là gì?",
+    "file": "BẢN_ĐỒ_QUẢN_LÝ_ĐỐI_TÁC_MERCHANT_(MASTER_INDEX).md",
+    "chunk": "Chưa phân hạng: 20260206_PRT_DanhSach_ChuaPhanHang.md (107 thương hiệu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  }
+]

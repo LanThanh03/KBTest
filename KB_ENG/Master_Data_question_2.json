@@ -1,0 +1,702 @@
+[
+{
+    "id": "400",
+    "question": "Validation mechanism must be performed at both client side and server side"
+  },
+  {
+    "id": "401",
+    "question": "The output data must be Sanitize, HTML encode"
+  },
+  {
+    "id": "402",
+    "question": "System must support masking sensitive information."
+  },
+  {
+    "id": "403",
+    "question": "Bank admin can define to mask any sesitive field as Card number, account number …"
+  },
+  {
+    "id": "404",
+    "question": "The error message need converting to meaningful for end-user. The information in error message should be generalized.The message is not allowed to identify account name or password clearly."
+  },
+  {
+    "id": "405",
+    "question": "Support strong encrypt algorithm: minimum is SHA2, AES 256 …"
+  },
+  {
+    "id": "406",
+    "question": "Allow Bank admin setup which information/data will be encrypt, decrypt algorithm when store, transmit"
+  },
+  {
+    "id": "407",
+    "question": "System must have machanisms to manage Encryption key"
+  },
+  {
+    "id": "408",
+    "question": "Don't store sensitive data in source code, config file"
+  },
+  {
+    "id": "409",
+    "question": "Encryption mechnism must be performed on the server side"
+  },
+  {
+    "id": "410",
+    "question": "Sensitive data(e.g password, session token, account information…) is not allowed to store in URL or hidden field"
+  },
+  {
+    "id": "411",
+    "question": "Authetication(successful, unsuccessful)"
+  },
+  {
+    "id": "412",
+    "question": "All update, change, lock/unlock, add new, delete, access right of account"
+  },
+  {
+    "id": "413",
+    "question": "All trassactions, user activities."
+  },
+  {
+    "id": "414",
+    "question": "All update, change in Config, Source code."
+  },
+  {
+    "id": "415",
+    "question": "Each log record must include:\n- Action timestamp\n- User\n- IP ( Direclty IP or thought Reverse Proxy IP)\n- URL\n- Action detail\n- Action status\n-Event ID\n-Event Category"
+  },
+  {
+    "id": "416",
+    "question": "Don't store or masked or tokenize all PII, PAN card information and other sensitive information (Password, OTP ...) in log"
+  },
+  {
+    "id": "417",
+    "question": "All configure which information will be masked or tokenize"
+  },
+  {
+    "id": "418",
+    "question": "Support integrate with SIEM IBM Qradar"
+  },
+  {
+    "id": "419",
+    "question": "Different file type should be stored in different folders. E.g.: Images, HTML file, script, Upload file. Config file…"
+  },
+  {
+    "id": "420",
+    "question": "The user cannot access executable file, database file, config file..."
+  },
+  {
+    "id": "421",
+    "question": "Bank admin can setup to allow/disallow HTTP methods ( e.g allow GET, POST, others are disallowed)"
+  },
+  {
+    "id": "422",
+    "question": "All data transfered by POST method and encrypt body content"
+  },
+  {
+    "id": "423",
+    "question": "in deployment package: Source code, webpage, HTTP response don't store comment, guidance, introduction, version, debug information"
+  },
+  {
+    "id": "424",
+    "question": "Allow setup URL rewrite to rewrite all file type, parameter on the URL"
+  },
+  {
+    "id": "425",
+    "question": "Don't allow to embed content from outsite TCB."
+  },
+  {
+    "id": "426",
+    "question": "Online Registration methods (via website, ATM, Mobile banking,…) must comply regulations from state bank, provide sufficiently/exactly customer identification data"
+  },
+  {
+    "id": "427",
+    "question": "All SQL query have to parameterize or in prepare statement to prevent SQL injection"
+  },
+  {
+    "id": "428",
+    "question": "Username password to connect to database must encrypt when store or transfer in network"
+  },
+  {
+    "id": "429",
+    "question": "Support integrate with IBM database firewall"
+  },
+  {
+    "id": "430",
+    "question": "System must support secure connection for Integration:\n- encryption connection\n- authentication\n- authorization\n- check integrity"
+  },
+  {
+    "id": "431",
+    "question": "Webservice connection must support:\n- Webservice security\n- Basic authentication, message authentication, certificate authentication\n- Support message encrypt, digest\n- authorization based on client and operation"
+  },
+  {
+    "id": "432",
+    "question": "System must support and compatible with security controls of Techcombank:\n- McAfe HIPS/NetIPS\n- IBM Database firewall\n- Citrix Web application firewall, F5\n- Cyberark Password management\n- Identity Authentication Management(SailPoint)\n- SIEM Qradar"
+  },
+  {
+    "id": "433",
+    "question": "Vendor must have update, release security fix process to ensure provide update patch, security fix during 1 month from vulnerability publiced"
+  },
+  {
+    "id": "434",
+    "question": "2.2.1   Dữ liệu ngẫu nhiên (thông tin liên hệ cơ bản của người quản lý hợp đồng/thông tin thông báo)  \n\nIncidental data (basic contact details of contract manager/notice information)"
+  },
+  {
+    "id": "435",
+    "question": "2.2.2   Thông tin cá nhân (ví dụ: thông tin chung như tên, ngày sinh, thông tin gia đình, tình trạng hôn nhân) và/hoặc dữ liệu liên hệ (ví dụ: địa chỉ, địa chỉ email, số điện thoại)       \n\nBiographical (e.g. general info like name, date of birth, family info, marital status) and/or contact data (e.g. address, email address, telephone number)"
+  },
+  {
+    "id": "436",
+    "question": "2.2.3   Thông tin tài chính (ví dụ: tài khoản ngân hàng, dữ liệu thẻ tín dụng, hồ sơ thu nhập và thuế)     \n\nFinancial (e.g. bank account, credit card data, income and tax records)"
+  },
+  {
+    "id": "437",
+    "question": "2.2.4   Dữ liệu cá nhân nhạy cảm (ví dụ: tài chính, sinh trắc học, sức khỏe, chủng tộc, chính trị, tôn giáo, sở thích tình dục, hồ sơ tội phạm, vị trí cá nhân được xác định thông qua dịch vụ định vị)\n\nSensitive personal data (e.g. financial, biometric, health, racial, political, religious, sexual preferences, criminal records, personal location identified via location services)"
+  },
+  {
+    "id": "438",
+    "question": "2.2.5   Dữ liệu nhận dạng được cấp bởi cơ quan nhà nước (ví dụ: bảo hiểm quốc gia, chứng minh thư, an sinh xã hội, hộ chiếu, bằng lái xe)        \n\nOfficial/government identifiers (e.g. national insurance, ID card, social security, passport, driver license)"
+  },
+  {
+    "id": "439",
+    "question": "2.2.6   Thông tin mạng/dịch vụ (ví dụ: thông tin tài khoản đăng nhập, tên người dùng, mật khẩu, dữ liệu nhật ký máy chủ, địa chỉ IP, mã định danh loại cookie) hoặc thuộc tính/nội dung (ví dụ: địa chỉ MAC cho điện thoại di động, mã định danh thiết bị khác)  \n\nNetwork/service (e.g. login id, username, password, server log data, IP addresses, cookie-type identifier) or property/asset (e.g. MAC addresses for mobiles, other devices identifiers)"
+  },
+  {
+    "id": "440",
+    "question": "2.2.7   Thông tin dịch vụ Nhân sự và Xã hội (ví dụ: hồ sơ nhân viên, chức năng, phúc lợi, phúc lợi) \n \nHR and Social Services (e.g. employee records, function, welfare, benefits)"
+  },
+  {
+    "id": "441",
+    "question": "2.2.8   Thông tin truyền thông (ví dụ: lịch sử email và bản ghi điện thoại, nội dung và siêu dữ liệu, ảnh, video)  \n\nCommunications and Media (e.g. history of emails and phone records, content and metadata, photos, videos)"
+  },
+  {
+    "id": "442",
+    "question": "2.2.9   Hồ sơ tiếp thị (ví dụ: dữ liệu tiếp thị và phân khúc xã hội, sở thích cá nhân, bất kỳ phân loại nào tác động đến thông tin được trình bày hoặc quyết định đưa ra về một cá nhân)   \n\nMarketing profiles (e.g. marketing and social segmentation data, personal interests, any categorisation that impacts information presented or decisions made about an individual)"
+  },
+  {
+    "id": "443",
+    "question": "2.3.1   Công ty của bạn hoặc bất kỳ chi nhánh nào của bạn có cung cấp dịch vụ cho bất kỳ pháp nhân nào của Nestlé tại các quốc gia sau: Liên minh Châu Âu, Vương quốc Anh, Thụy Sĩ, Hoa Kỳ, Canada, Úc, New Zealand, Brazil, Mexico, Ấn Độ, Nga, Trung Quốc, Nigeria, Singapore , Ma-lai-xi-a?  \n\nDoes your company or any of your affiliates provides services to any Nestle entity within these countries: European Union, UK, Switzerland, USA, Canada, Australia, New Zealand, Brazil, Mexico, India, Russia, China, Nigeria, Singapore, Malaysia?"
+  },
+  {
+    "id": "444",
+    "question": "2.4.1   Công ty của bạn có cơ quan quản trị phù hợp và nhân viên bảo vệ dữ liệu được chỉ định có trách nhiệm tuân thủ các quy định pháp luật về bảo vệ dữ liệu hiện hành của Việt Nam không? Nếu có, xin vui lòng cung cấp chi tiết liên lạc.\n\nDoes your company have an appropriate governance body and a nominated data protection officer with responsibilities in compliance with applicable data protection laws of the jurisdictions where your company operates and processes personal data? If yes, please provide contact details."
+  },
+  {
+    "id": "445",
+    "question": "2.4.2   Công ty của bạn có tiêu chuẩn/chính sách về quyền riêng tư dữ liệu và có kế hoạch triển khai cụ thể để tuân thủ các quy định pháp luật về bảo vệ dữ liệu hiện hành của Việt Nam không?  \n\nDoes your company have a data privacy standard/policy and a solid implementation plan in compliance with applicable data protection laws of the jurisdictions where your company operates and processes personal data?"
+  },
+  {
+    "id": "446",
+    "question": "2.4.3   Công ty của bạn có duy trì Chứng nhận ISO/IEC 27001 không?   \n\nDoes your company maintain an ISO/IEC 27001 Certification?"
+  },
+  {
+    "id": "447",
+    "question": "2.4.4   Công ty của bạn có tiến hành đào tạo định kỳ về quyền riêng tư và tổ chức các buổi nâng cao nhận thức cho tất cả nhân viên tham gia xử lý dữ liệu cá nhân không? \n\nDoes your company conduct periodical privacy trainings and organize awareness sessions for all employees that are involved in the processing of personal data?"
+  },
+  {
+    "id": "448",
+    "question": "2.4.5   Công ty của bạn có áp dụng nguyên tắc quyền riêng tư từ thiết kế (cân nhắc quyền riêng tư từ giai đoạn lên ý tưởng) trong quá trình phát triển hệ thống và sản phẩm không?   \n\nDoes your company implements privacy-by-design in the development of systems and products?"
+  },
+  {
+    "id": "449",
+    "question": "2.4.6   Công ty của bạn có tiến hành đánh giá tác động của quyền riêng tư, đánh giá tác động chuyển dữ liệu xuyên biên giới và đáp ứng các yêu cầu đánh giá khác theo quy định của pháp luật về bảo vệ dữ liệu của Việt Nam hay không, và công ty có hệ thống liệt kê rủi ro và các biện pháp kiểm soát rủi ro hay không    \n\nDoes your company conduct privacy impact assessments and fulfil oher privacy impact assessment requirements as precribed by the laws, and does it have a repository of privacy risks and controls."
+  },
+  {
+    "id": "450",
+    "question": "2.4.7   Công ty của bạn có tiến hành kiểm kê và hệ thống hoá dữ liệu thường xuyên/có hệ thống không?   \n\nDoes your company conduct regular/systematic data inventory and mapping?"
+  },
+  {
+    "id": "451",
+    "question": "2.4.8   Công ty của bạn có quy trình thông báo vi phạm dữ liệu kịp thời và kế hoạch ứng phó vi phạm dữ liệu theo quy định pháp luật không?  \n\nDoes your company have a timely data breach notification process and data breach response plan?"
+  },
+  {
+    "id": "452",
+    "question": "2.4.9   Công ty của bạn có cơ chế cho việc ra quyết định đầy đủ và được lập thành văn bản về quản lý dữ liệu cá nhân, duy trì tính bảo mật của dữ liệu cá nhân, quy trình lưu giữ (thời gian) và tiêu hủy dữ liệu không?  \n\nDoes your company have a framework for adequate and documented decision-making around personal data management, maintaining confidentiality of personal data, data retention (periods) and destruction procedures?"
+  },
+  {
+    "id": "453",
+    "question": "2.5.1   Công ty của bạn có cam kết thực hiện các nghĩa vụ hợp đồng tuân thủ luật bảo vệ dữ liệu hiện hành của Việt Nam với Nestlé trong toàn bộ phạm vi dịch vụ không?\n\nDoes your company commit to have contractual obligations in compliance with applicable data protection laws in all relevant jurisdictions and have uniform cooperation processes with Nestlé for the entire scope of services?"
+  },
+  {
+    "id": "454",
+    "question": "2.5.2   Công ty của bạn có cam kết cung cấp hỗ trợ và thông tin cần thiết để giúp Nestlé: a) thực hiện các quyền của chủ thể dữ liệu theo luật (ví dụ: quyền truy cập, chỉnh sửa, yêu cầu cung cấp dữ liệu, giới hạn xử lý dữ liệu, xóa dữ liệu, phản đối xử lý dữ liệu, v.v.); b) thông báo ngay các vi phạm dữ liệu trong thời gian 24 giờ kể từ khi xảy ra sự việc, thông báo cho cơ quan chức năng và/hoặc chủ thể dữ liệu; c) đạt được các chấp thuận có liên quan từ các cơ quan có thẩm quyền? \n\nDoes your company commit to provide necessary assistance and information to enable Nestlé: a) to give effect to data subjects’ rights in accordance with the laws (e.g., rights to access, rectify, request for data provision, data processing limitation, data deletion, data processing objection, etc.); b) immediately notify relevant breaches in fixed timeframes to Nestlé so that Nestlé can have sufficient time to report to authorities within 72 hours since the incident happens, notify to authorities and/or data subjects; c) to obtain relevant authorizations from authorities?"
+  },
+  {
+    "id": "455",
+    "question": "2.5.3   Công ty của bạn có áp dụng các biện pháp bảo mật theo tiêu chuẩn ngành để đảm bảo an toàn thông tin cho dữ liệu của khách hàng (bao gồm cả dữ liệu cá nhân) để bảo vệ khỏi nguy cơ truy cập trái phép hoặc mất dữ liệu không và nhà cung cấp có cam kết áp dụng các biện pháp tương tự đối với các nhà thầu phụ của mình không?  \n\nDoes your company take industry standard security measures to ensure information security for customer data (incl. personal data) to protect from unauthorized access or loss of data and does supplier commit to impose similar measures on its sub processors?"
+  },
+  {
+    "id": "456",
+    "question": "2.5.4   Công ty của bạn có cam kết xin phép Nestlé và sử dụng các cơ chế chuyển dữ liệu thích hợp trước khi thuê các nhà thầu phụ để thực hiện dịch vụ và thông báo cho Nestlé về bất kỳ thay đổi nào không?  \n\nDoes your company commit to obtain Nestlé’s consent and use appropriate data transfer mechanisms before engaging subprocessors for the performance of services and to inform Nestlé on any changes?"
+  },
+  {
+    "id": "457",
+    "question": "Does the organization have a dedicated information security position? (Officer/Manager)"
+  },
+  {
+    "id": "458",
+    "question": "Does the organization have a formal written Information Security Policies?"
+  },
+  {
+    "id": "459",
+    "question": "Does your organization conduct risk assessments at least annually?"
+  },
+  {
+    "id": "460",
+    "question": "Does the organization take any third-party external Information Security assessment in the past 2 years?"
+  },
+  {
+    "id": "461",
+    "question": "Does the organization have policy in order to protect client information against unauthorized access, prohibit sharing of individual accounts and passwords, protect privileged account with the following concerps: need to know, least privilege and checks and balances"
+  },
+  {
+    "id": "462",
+    "question": "Does your organization have policy for third-party management?"
+  },
+  {
+    "id": "463",
+    "question": "Are background checks conducted for all perspective employees who have access to sensitive information?"
+  },
+  {
+    "id": "464",
+    "question": "Are employees required to attend mandatory annual information security training?"
+  },
+  {
+    "id": "465",
+    "question": "Does your organization implement network firewall protection?"
+  },
+  {
+    "id": "466",
+    "question": "Does your organization implement web application firewall protection?"
+  },
+  {
+    "id": "467",
+    "question": "Does your organization implement host firewall protection?"
+  },
+  {
+    "id": "468",
+    "question": "Is encryption and integrity protection in place for all internal and external network traffic that potentially carries sensitive information (including passwords, emails, files, source code, management traffic, etc.)?"
+  },
+  {
+    "id": "469",
+    "question": "Have you implemented monitoring and alerting for your network?"
+  },
+  {
+    "id": "470",
+    "question": "Do you operate a VPN that allows remote access to your network?"
+  },
+  {
+    "id": "471",
+    "question": "Does your organization maintain routers and ACLs?"
+  },
+  {
+    "id": "472",
+    "question": "Does your organzation provide network redundancy?"
+  },
+  {
+    "id": "473",
+    "question": "Does your organization use DMZ architecture for Internet systems?"
+  },
+  {
+    "id": "474",
+    "question": "Does your organization use enterprise virus protection on all system?"
+  },
+  {
+    "id": "475",
+    "question": "Does your organization ensure that remote access is only possible over secure connections?"
+  },
+  {
+    "id": "476",
+    "question": "Does your organization manage, secure access points on wireless network?"
+  },
+  {
+    "id": "477",
+    "question": "Are employees able to access sensitive information from personal devices?"
+  },
+  {
+    "id": "478",
+    "question": "Are there intrusion detection/prevention systems (IDS/IPS) in use?"
+  },
+  {
+    "id": "479",
+    "question": "Do you have operating system hardening in place, or build standards for server systems?"
+  },
+  {
+    "id": "480",
+    "question": "Do you perrform Security Updates and Vulnerability Management"
+  },
+  {
+    "id": "481",
+    "question": "Do you have procedures in place for regularly auditing administrative access to your servers?"
+  },
+  {
+    "id": "482",
+    "question": "Do you regularly perform backup on sensitive data?"
+  },
+  {
+    "id": "483",
+    "question": "Do you sync data to a different site in near real time?"
+  },
+  {
+    "id": "484",
+    "question": "Do you store backups on disks, tapes, or other kinds of removable media?"
+  },
+  {
+    "id": "485",
+    "question": "Are unique user IDs required for all users?"
+  },
+  {
+    "id": "486",
+    "question": "Are complex passwords required for all users?"
+  },
+  {
+    "id": "487",
+    "question": "How often are passwords changed?"
+  },
+  {
+    "id": "488",
+    "question": "Does your organization authenticate user access with multi factors authentication?"
+  },
+  {
+    "id": "489",
+    "question": "Does your organization immediately removes, or modifies access, when personnel terminate, transfer, or change job functions."
+  },
+  {
+    "id": "490",
+    "question": "Does your organization ensure that critical data, or systems, are accessible by at least two trusted and authorised individuals, in order to limit having a single point of service failure?"
+  },
+  {
+    "id": "491",
+    "question": "Does your organization ensure that users have the authority to only read or modify those programs, or data, which are needed to perform their duties?"
+  },
+  {
+    "id": "492",
+    "question": "Does your organization implement privileged accounts management best practices (using privileged accounts management software, monitoring of privileges usage, record and audit, periodically review..)"
+  },
+  {
+    "id": "493",
+    "question": "Does your organization implement least privilege and need to know principle?"
+  },
+  {
+    "id": "494",
+    "question": "Does your organization follow separation of duties principles?"
+  },
+  {
+    "id": "495",
+    "question": "What is the time frame that access is revoked for terminated employees or contractors? (choose from drop list)"
+  },
+  {
+    "id": "496",
+    "question": "Does your organization implement the Software Development Lifecycle policy?"
+  },
+  {
+    "id": "497",
+    "question": "Is secure coding principle applied in your organization?"
+  },
+  {
+    "id": "498",
+    "question": "Is access to source code managed and protected from unauthorized access?"
+  },
+  {
+    "id": "499",
+    "question": "Are anti-malware applications installed on all systems?"
+  },
+  {
+    "id": "500",
+    "question": "How frequent are antivirus signatures files updated?"
+  },
+  {
+    "id": "501",
+    "question": "Is there a data loss prevention (DLP) tool in use?"
+  },
+  {
+    "id": "502",
+    "question": "If the vendor provides applications as part of their service, are applications security scans conducted to ensure secure coding?"
+  },
+  {
+    "id": "503",
+    "question": "If wireless networks are used in your environment, is WPA2 encryption implemented?"
+  },
+  {
+    "id": "504",
+    "question": "Is all in transit data encrypted?"
+  },
+  {
+    "id": "505",
+    "question": "Is sensitive data encrypted at rest?"
+  },
+  {
+    "id": "506",
+    "question": "Is full-disk encryption implemented on laptops?"
+  },
+  {
+    "id": "507",
+    "question": "Are operating system and application patches implemented as per your policy"
+  },
+  {
+    "id": "508",
+    "question": "Do you have users who save sensitive data on their local hard drives or removable media?"
+  },
+  {
+    "id": "509",
+    "question": "Does your organization implement system event logging on all servers and records at a  minimum who, what, and when for all transaction?"
+  },
+  {
+    "id": "510",
+    "question": "Are vulnerability scans performed at least twice a year?"
+  },
+  {
+    "id": "511",
+    "question": "Are penetration tests conductedat least  annually?"
+  },
+  {
+    "id": "512",
+    "question": "Do you have recovery plan in place? If yes, please explain whether it's an IT Disaster Recovery Plan or a full operational Business Continuity Plan."
+  },
+  {
+    "id": "513",
+    "question": "Have you conducted a recovery plan exercise within the last 12 months?"
+  },
+  {
+    "id": "514",
+    "question": "How frequently are backups conducted? (choose from drop list)"
+  },
+  {
+    "id": "515",
+    "question": "How often are backups validated?"
+  },
+  {
+    "id": "516",
+    "question": "Does your organization have a media sanitization process?  (Removal of information from storage media)  If yes, please describe."
+  },
+  {
+    "id": "517",
+    "question": "Do you allow teleworking?  If so, please describe your remote security implementation."
+  },
+  {
+    "id": "518",
+    "question": "Do you have a Mobile Device Management (MDM) system in place?"
+  },
+  {
+    "id": "519",
+    "question": "Has your organization ever had an independent review of its information security practice? If yes, please provide the results of your last review."
+  },
+  {
+    "id": "520",
+    "question": "Has your organization experienced any data breaches in the last 5 years? If so, please describe."
+  },
+  {
+    "id": "521",
+    "question": "Has your organization experienced any other malicious or criminal activities directed against it in the last 5 years? If so, please describe."
+  },
+  {
+    "id": "522",
+    "question": "Is your organization currently involved in any regulatory, compliance, or legal issues that may impact service delivery? If so, please describe."
+  },
+  {
+    "id": "523",
+    "question": "All web applications that require a login account must show appropriate Terms & Conditions for Access to each user the first time they log in.\nThere must be a record of agreement to the access arrangement. The record may be a traditionally signed paper contract or an e-signature record, as deemed appropriate by the application's line of business and the Legal department."
+  },
+  {
+    "id": "524",
+    "question": "Each individual person that accesses a Visa business application must use a unique personal account. Personal accounts must not be shared."
+  },
+  {
+    "id": "525",
+    "question": "During failed authentication attempts, do not divulge which piece of authentication data was incorrect. i.e., do not indicate whether an ID was not found or a password was found to be incorrect. Keep message generic, such as \"authentication failed\"."
+  },
+  {
+    "id": "526",
+    "question": "When collecting passwords from a user on a traditional computer (desktop or laptop), neither full passwords nor individual characters of the password may be displayed or echoed back to the user as they are typed, without the explicit consent of the user each time (e.g. “show password” toggle)\nOn a mobile device, individual characters of the password may be displayed for no more than three (3) seconds while typed, unless the user explicitly requests / toggles a control to display the password."
+  },
+  {
+    "id": "527",
+    "question": "The business application, for password-based authentication, must:\na) Enforce minimum password complexity of: case sensitive, minimum 8 characters, at least one upper-case letter, one lower-case letter, one special character and one numeric character;\nb) Must not contain the associated User ID (or PAN)"
+  },
+  {
+    "id": "528",
+    "question": "Changed passwords must differ from, at a minimum, the last 4 passwords for B2B accounts, and the last 1 for B2C accounts."
+  },
+  {
+    "id": "529",
+    "question": "When the initial password for a user is not self-selected, the initial password must be required to be changed by the user upon first login.\nInitial passwords must be unique and randomly generated."
+  },
+  {
+    "id": "530",
+    "question": "a) Any system that allows a user to change their password must first request and validate the user's current password.\nb) An out of band notification must be sent whenever a password is successfully changed or when the change is attempted."
+  },
+  {
+    "id": "531",
+    "question": "A user must be authenticated prior to password recovery. The following methods are recommended to authenticate the user, in order of strength:\n1) Send a one-time-password to a mobile device on record for the user\n2) Send a one-time-password to an email address on record for the user\n3) Present a challenge question in addition to the one-time-password or out of band email link which should expire within two hours."
+  },
+  {
+    "id": "532",
+    "question": "To qualify as multi-factor, an authentication scheme must include use of at least two-different factors. The available factors are:\n1) Something you know such as a password, PIN or answer to a challenge question;\n2) Something you have, such as an x.509 digital certificate, private key, or a one-time password generator (aka hardware token or fob);\n3) Something you are, such as a biometric representation of a fingerprint, voice, iris or retina.\nNote: Use of one-time passwords (OTP) alone is not considered multi-factor. OTP must be combined with a PIN, password, adaptive authentication or biometric to be considered multi-factor.\nBiometric systems may never store a reversible or full representation of a biometric (such as a photo image of a fingerprint or a voice recording). Only non-reversible hashes (or equivalent) built from the biometric data may be stored."
+  },
+  {
+    "id": "533",
+    "question": "a. One-Time Passwords may only be valid for up to 5 minutes or until they have been successfully used, whichever is the shortest. After one successful use, the password may not be used again. When the OTP is used in an email as a StepUp method, Then the maximum OTP validity can be 10 minutes if the user has already been authenticated, and if the user email address has been approved for transmitting OTPs.\nb. One-Time Passwords must be a minimum of 6 characters long. There are no construction restrictions.\nc. Provide only one valid One-Time Passwords per request at any given time.\nd. Allow maximum 6 requests to (re)send the OTP.\ne. Allow maximum 6 wrong OTP entries.\nf. An out of band notification must be sent whenever a password is successfully changed or when the change is attempted. The Message should explicitly mention the context of the OTP usage.\ng. All in-house developed One-Time Password algorithms and implementations must be reviewed and approved by Cybersecurity Security Architecture and Product Security & Assurance."
+  },
+  {
+    "id": "534",
+    "question": "Visa applications and related entitlement systems must prevent excessive access over the business application and data by:\na) Employing the concept of least privilege, allowing only authorized accesses for users (and processes acting on behalf of users) which are necessary to accomplish assigned tasks (need-to-know);\nb) Enforcing the use of non-privileged accounts, or roles, when accessing non-privileged (regular user) functions and data; and\nc) Auditing any use of privileged accounts or roles."
+  },
+  {
+    "id": "535",
+    "question": "The business application must:\na) Enforce a limit of not more than six (6) failed consecutive invalid login attempts by a user during a 30-minute time period;\nb) Automatically lock the account for at least 30 minutes or until released by an administrator when the maximum number of unsuccessful attempts is exceeded;\nc) Not disclose which component of the login process failed (ID or authenticators);\nd) Not disclose how many attempts remain before the account will be locked; and\ne) Not disclose for how long the account will be locked.\nf) Implement API level rate limiting for login API"
+  },
+  {
+    "id": "536",
+    "question": "Active session timeout must conform to a 12-hour active session timeout."
+  },
+  {
+    "id": "537",
+    "question": "Applications must prevent further access to the system by locking or terminating a user's session after 15 minutes of inactivity.\nThe application may allow session re-establishment after re-authenticating the user, or the session may be permanently terminated, as appropriate."
+  },
+  {
+    "id": "538",
+    "question": "The business application must: \na) Audit account creation, modification, change of entitlements, disabling, and termination actions and notify, as required, appropriate individuals including responsible information custodians and business application owners;\nb) Create and maintain audit trails appropriate for monitoring and alerting on access to runtime security functions; at minimum, it must track and monitor privileged role assignment and uses."
+  },
+  {
+    "id": "539",
+    "question": "a) Log all authentication attempts, both successful and failures according Security Logging DSR\nb) The Information Custodian must work with relevant application / system development / support teams to ensure appropriate logging and monitoring controls are in place as defined in the Security Logging DSR."
+  },
+  {
+    "id": "540",
+    "question": "Card Link Services Program Name"
+  },
+  {
+    "id": "541",
+    "question": "Card Link Services Business attached to this program (including yourself) and at what capacity (Hosting,Providing,Third Parties, list them all here and what they will be doing) List ALL Parties"
+  },
+  {
+    "id": "542",
+    "question": "Countries Card Link Services Program will be either operating in and or customers are allowed to participate from"
+  },
+  {
+    "id": "543",
+    "question": "Estimated Yearly Revenue of the CLS Program"
+  },
+  {
+    "id": "544",
+    "question": "3rd Party Certifications (Please attach, example SOC2Type2,ISO)"
+  },
+  {
+    "id": "545",
+    "question": "Organizational Contacts (Please List CSO,CISO,Security Officers) Point of Contacts"
+  },
+  {
+    "id": "546",
+    "question": "Projected Launch Date of CLS Program with Mastercard ( If already a Active Program N/A"
+  },
+  {
+    "id": "547",
+    "question": "CLS Program Overview ( High Level Overview of entire program and processes from customer enrollment to completion)"
+  },
+  {
+    "id": "548",
+    "question": "List all type of information both PCI/PII Program will touch in its entirety( For example Email, Name, Phone,) PCI( PAN, Last 4,etc)"
+  },
+  {
+    "id": "549",
+    "question": "Amount of customer data program will have"
+  },
+  {
+    "id": "550",
+    "question": "Estimated Yearly amount of transactions the program touches"
+  },
+  {
+    "id": "551",
+    "question": "Can you provide evidence you follow all local Privacy Laws (GDPR, SOX, GLBA etc of the countries you operate in? Attach evidence"
+  },
+  {
+    "id": "552",
+    "question": "CLS Website Name, Brochures etc"
+  },
+  {
+    "id": "553",
+    "question": "Please attach Information Security Policy and Standards"
+  },
+  {
+    "id": "554",
+    "question": "Please list all IT environments the Card Link Services Program will be operating in and give specifics? ( Cloud,IaaS,Paas,SaaS, Hybrid, Local, data center, virtualization) List all Providers and relationships between them."
+  },
+  {
+    "id": "555",
+    "question": "Has Background checks and a 3rd party Risk Assessment been performed on all 3rd parties? Please provide specifics."
+  },
+  {
+    "id": "556",
+    "question": "Please attach Data Flow Diagram of customer data flow from beginning to end"
+  },
+  {
+    "id": "557",
+    "question": "What Security Frameworks do you follow?"
+  },
+  {
+    "id": "558",
+    "question": "Will you provide or be providing yearly PEN Tests Yes/No?"
+  },
+  {
+    "id": "559",
+    "question": "Name of company performing PEN Test with estimated completion date"
+  },
+  {
+    "id": "560",
+    "question": "If completed, have all vulnerabilities of the PEN Test been completed? If not when?"
+  },
+  {
+    "id": "561",
+    "question": "List all Penetration Tests completed for every environment touching PCI/PII"
+  },
+  {
+    "id": "562",
+    "question": "Scanning cycle for all CLS environments"
+  },
+  {
+    "id": "563",
+    "question": "Patching cycle of all CLS environments"
+  },
+  {
+    "id": "564",
+    "question": "Please provide current vulnerability scans"
+  },
+  {
+    "id": "565",
+    "question": "Have all vulnerabilities for CLS been remediated"
+  },
+  {
+    "id": "566",
+    "question": "Please provide password complexity and rotation requirements"
+  },
+  {
+    "id": "567",
+    "question": "Please list the requirements for Administrative Privilege vs Normal Log In"
+  },
+  {
+    "id": "568",
+    "question": "Is there separate accounts for Admin and Users? List"
+  },
+  {
+    "id": "569",
+    "question": "Is two factor employed? YES/ NO, if yes also explain all environments and roles 2FA is used."
+  },
+  {
+    "id": "570",
+    "question": "Type of 2FA used and Vendor"
+  },
+  {
+    "id": "571",
+    "question": "LEVEL OF ENCRYPTION for Data at Rest ( Provide Evidence)"
+  },
+  {
+    "id": "572",
+    "question": "Level of encryption for data at storage ( Provide Evidence)"
+  },
+  {
+    "id": "573",
+    "question": "What roles and personnel manage crypto keys and how are they managed?"
+  },
+  {
+    "id": "574",
+    "question": "Length customer records will be retained and why"
+  }
+]

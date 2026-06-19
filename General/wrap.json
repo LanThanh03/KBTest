@@ -1,0 +1,3044 @@
+[
+{
+    "question": "Để tra cứu danh sách quà, cần truy cập qua đường dẫn nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Quà tặng → Danh sách quà.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi gọi xác nhận, cần cập nhật trạng thái đơn như thế nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Sau khi gọi xác nhận:\n+ Cập nhật trạng thái đơn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi tra cứu thương hiệu, cần kiểm tra trạng thái nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Kiểm tra:\n+ Trạng thái thương hiệu (Hoạt động/Khóa/Cancel/Upcoming)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Làm thế nào để tra cứu và xử lý đơn hàng quà vật lý trong HUB?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Tra cứu & xử lý đơn hàng quà vật lý\nTruy cập HUB → Đơn hàng → Giao hàng\nTìm đơn theo SĐT, mã đơn, mã code, mã vận đơn.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng muốn thay đổi thông tin đơn, quy trình nào được thực hiện?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Nếu KH thay đổi thông tin:\n+ Chỉnh sửa",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi tìm được đơn, cần kiểm tra những yếu tố nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Kiểm tra:\n+ Thanh toán\n+ Trạng thái đơn\n+ Thời gian đặt",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi tra cứu cửa hàng, cần kiểm tra trạng thái nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Kiểm tra cửa hàng:\n+ Trạng thái Hiện/Ẩn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trước khi phản hồi khách hàng, cần kiểm tra đầy đủ những thông tin nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Kiểm tra đầy đủ các thông tin sau trước khi phản hồi KH:\n+ Đơn hàng\n+ Ví/Thẻ\n+ Merchant/Cửa hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Để tra cứu Merchant & Cửa hàng, cần truy cập qua đường dẫn nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Nhà cung cấp → Thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong quy trình tra cứu đơn hàng quà vật lý, làm thế nào để tìm đơn?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_HUB.md",
+    "chunk": "Tìm đơn theo SĐT, mã đơn, mã code, mã vận đơn.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 3 trong hướng dẫn Quản lý giao dịch yêu cầu người dùng thực hiện gì?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 3: Nhấn vào Chi tiết để kiểm tra tình trạng giao dịch.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu không tìm thấy thông tin thẻ trong mục Thẻ định danh, nhân viên phải thực hiện gì tiếp theo?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Lưu ý: Trường hợp tìm thông tin trong mục Thẻ định danh không có => Tìm trong mục Thẻ chưa định danh.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Có bao nhiêu cách để kiểm tra mã chiến dịch?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 2: Mã chiến dịch có thể kiểm tra theo 02 cách:",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong Quản lý thẻ, thông tin thẻ có thể được tìm bằng những trường nào?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 3: Tìm thông tin thẻ bằng Số điện thoại (SĐT) tại trường \"Số điện thoại\" hoặc bằng số thẻ của Khách hàng (KH) tại trường \"Số thẻ\".",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "URL của hệ thống UrCard Portal là gì?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "https://urcard-portal-web.urbox.services",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 3 trong quy trình kiểm tra mã chiến dịch yêu cầu người dùng thực hiện gì?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 3: Nhấn vào mã chiến dịch hiển thị để kiểm tra thông tin.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 4 trong hướng dẫn Quản lý thẻ yêu cầu người dùng làm gì?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 4: Nhấn vào Chi tiết thẻ để kiểm tra thông tin.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong Quản lý giao dịch, có bao nhiêu trường dữ liệu được liệt kê để tìm thông tin giao dịch?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 2: Tìm thông tin giao dịch bằng một trong các trường sau:\n\nSố thẻ: 16 số.\n\nSĐT (nếu thẻ được kích hoạt theo luồng SĐT).\n\nMã giao dịch.\n\nMã giao dịch đối tác.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi dán mã App ID vào mục nào, người dùng cần nhấn gì để tìm kiếm?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Bước 5: Dán mã vào mục ID/Tên ứng dụng và nhấn chọn mã App ID tương ứng => Nhấn Tìm kiếm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trường dữ liệu \"Số thẻ\" yêu cầu độ dài bao nhiêu?",
+    "file": "20260215_CS_HDSD_Tra_cứu_hệ_thống_UrCard.md",
+    "chunk": "Số thẻ: 16 số.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình đổi voucher yêu cầu khách hàng đăng nhập vào Ứng dụng UrBox?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 1: Khách hàng Đăng nhập vào Ứng dụng UrBox.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước đổi voucher, khách hàng cần chọn gì để phù hợp với nhu cầu sử dụng?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 3: Khách hàng Chọn mệnh giá voucher phù hợp với nhu cầu sử dụng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi sử dụng voucher offline, khách hàng phải xuất trình gì cho nhân viên thu ngân?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 2: Khách hàng Xuất trình mã QR hoặc mã code cho Nhân viên thu ngân.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi khách hàng bấm nút “Đổi ngay” và đủ Điểm UP, hệ thống sẽ thực hiện hành động gì?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Trường hợp 1 (Đủ điểm): Nếu đủ Điểm UP thì hệ thống Trừ điểm và Tạo voucher thành công.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong quy trình offline, nhân viên thu ngân thực hiện hành động gì với mã voucher?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 3: Nhân viên thu ngân Quét mã hoặc Nhập mã vào hệ thống POS.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi sao chép mã voucher, khách hàng cần truy cập vào đâu để áp dụng mã?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 3: Khách hàng Truy cập ứng dụng hoặc website của thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong bước cuối cùng của quy trình online, khách hàng nhập mã voucher vào ô nào?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 4: Khách hàng Nhập mã voucher vào ô \"Mã giảm giá/Ưu đãi của tôi\" để áp dụng mã cho đơn hàng cần thanh toán.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu mã voucher offline không hợp lệ, hệ thống sẽ phản hồi như thế nào?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Nếu không hợp lệ: Hệ thống Từ chối và hiển thị lý do.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi đổi thành công, khách hàng kiểm tra voucher ở mục nào?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Bước 6: Khách hàng Kiểm tra voucher tại mục \"Quà của tôi\".",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng không đủ Điểm UP khi bấm “Đổi ngay”, hệ thống sẽ thông báo gì?",
+    "file": "20260215_CS_HDSD_Đổi_và_sử_dụng_Evoucher.md",
+    "chunk": "Trường hợp 2 (Không đủ điểm): Nếu không đủ điểm thì hệ thống Thông báo không đủ điểm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mã BSV của UrBox cần cung cấp khi hold vé là gì?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "mã BSV 9047532024 của UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong thông tin cá nhân khách hàng cần gửi cho MC, trường nào chứa giới tính?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Male/ Female (như trên hộ chiếu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào thực hiện việc xuất vé và cung cấp mã vé?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Bước 7: Phòng vé xuất vé và gửi thông tin chi tiết (bao gồm mã vé)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong trường hợp vé thưởng không khả dụng, CS cần thông báo vào nhóm nào?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Trong trường hợp vé thưởng không khả dụng, ngoài việc cập nhật ticket trên portal Taekus thì CS cần thông báo vào nhóm WhatsApp với Taekus.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong thông tin cá nhân khách hàng cần gửi cho MC, trường nào chứa họ (Surname)?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Surname (như trên hộ chiếu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu của chương trình Vé thưởng Taekus là gì?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Nội dung: Khách hàng Taekus sẽ được có thể quy đổi dặm thưởng Bông Sen Vàng ra vé máy bay và thanh toán thuế phí đi kèm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 1 của quy trình xử lý booking là gì?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Bước 1:Taekus gửi yêu cầu check vé thưởng qua các kênh: Email: vip@urbox.vn (bất kể khung giờ nào) WhatsApp (bất kể khung giờ nào)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong thông tin cá nhân khách hàng cần gửi cho MC, trường nào chứa tên (Given name)?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Given name (như trên hộ chiếu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi có câu hỏi từ phía Taekus trong ca đêm, CS cần nhắn nhóm nào để được hỗ trợ?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Trường hợp phát sinh các câu hỏi từ phía Taekus trong ca đêm mà team cần hỗ trợ giải đáp thì sẽ nhắn nhóm Zalo với FIDI hoặc gọi Tổng đài VNA để được giải đáp thêm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian hoạt động của chương trình Vé thưởng Taekus là bao nhiêu?",
+    "file": "20260223_CS_DaoTao_Noi_dung_chinh_chuong_trinh_Ve_thuong_Taekus.md",
+    "chunk": "Thời gian hoạt động: 24/7 (bao gồm Lễ, Tết)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dịch vụ Ẩm thực có áp dụng vào ngày lễ và dịp đặc biệt không?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Có thể không áp dụng ngày lễ và dịp đặc biệt, tùy theo Chính sách của Nhà hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên chương trình ưu đãi SHB MasterCard World là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Tên chương trình: SHB MasterCard World",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ email hỗ trợ khách hàng cho chương trình là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Email: DacquyenSHB@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đặc quyền Golf có áp dụng trong thời gian Lễ, Tết không?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Lượt đặc quyền không áp dụng sử dụng cho thời gian Lễ Tết.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng chương trình là ai?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Đối tượng áp dụng: Chủ thẻ SHB MasterCard (Đầu BIN 533398)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian đặt trước tối thiểu cho dịch vụ Golf vào ngày cuối tuần là bao nhiêu ngày?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "tối thiểu 05 ngày đối với ngày cuối tuần",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định lượng tiêu chuẩn của set menu ẩm thực dành cho bao nhiêu người?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "định lượng tiêu chuẩn dành cho 02 người lớn.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa điểm nhà hàng được hỗ trợ trong dịch vụ Ẩm thực được xác định ở đâu?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Trên Formstack của chương trình quy định rõ các địa điểm nhà hàng được hỗ trợ và set menu cố định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mỗi lượt đặc quyền phòng chờ toàn cầu cho phép bao nhiêu lượt sử dụng?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Mỗi lượt đặc quyền tương ứng 02 lượt Phòng chờ toàn cầu cho chủ sở hữu hoặc chủ sở hữu và 01 người đi cùng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian yêu cầu liên hệ để quy đổi đặc quyền sang lượt phòng chờ là bao nhiêu giờ trước thời gian dự kiến?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_SHB_MasterCard_World.md",
+    "chunk": "Cần liên hệ quy đổi đặc quyền sang lượt phòng chờ trước tối thiểu 48 giờ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Lượt ưu đãi chưa sử dụng có được cộng dồn sang quý tiếp theo không?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Lượt ưu đãi chưa sử dụng không được cộng dồn sang các quý tiếp theo.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số lượt ưu đãi tối đa cho mỗi quý cho mỗi chủ thẻ là bao nhiêu?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Số lượng ưu đãi: Tối đa 02 lượt/quý/chủ thẻ và tùy theo thực tế tích lũy chi tiêu của chủ thẻ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu học tập của tài liệu đào tạo này là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Tài liệu này mô tả chương trình VPBank IDC dành cho Khách hàng sở hữu thẻ THẺ GHI NỢ VPBANK PRIVATE VISA INFINITE. Chương trình cung cấp các đặc quyền về dịch vụ Concierge (Tư vấn) và dịch vụ Booking (Đặt dịch vụ).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phương thức thanh toán cho dịch vụ Booking Sức khỏe là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Hình thức thanh toán: Thanh toán trực tiếp tại Bệnh viện bằng thẻ hợp lệ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dịch vụ Concierge bao gồm những loại nào?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Dịch vụ Concierge: Tư vấn Sức khỏe và Giáo dục",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ưu đãi giảm bao nhiêu VNĐ cho hóa đơn y tế và điều kiện áp dụng là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Ưu đãi 1.000.000 VNĐ cho hóa đơn từ 1.000.000 VNĐ trở lên cho dịch vụ y tế.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai phải là người thanh toán khi sử dụng dịch vụ Booking?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Với dịch vụ Booking, người thanh toán cần là chủ sở hữu đặc quyền.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ email hỗ trợ khách hàng cho chương trình là gì?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Email: VPBank_Privatebanking@urbox.vn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng của chương trình là ai?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Đối tượng áp dụng: Dành cho Chủ thẻ chính THẺ GHI NỢ VPBank Private Visa Infinite (Đầu BIN thẻ: 44661484)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian hoạt động của Tổng đài kết nối với bác sĩ là bao nhiêu?",
+    "file": "20260224_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_IDC.md",
+    "chunk": "Thời gian hoạt động của Tổng đài kết nối với bác sĩ 8h00-22h00 (không bao gồm Lễ, Tết)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian dự kiến khách hàng sẽ nhận cuộc gọi hỗ trợ phát hành thẻ từ Accor là bao nhiêu ngày làm việc?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "CS khai thác thông tin phát hành thẻ và thông báo Khách hàng sẽ nhận được cuộc gọi hỗ trợ phát hành thẻ từ Accor trong 01 – 02 ngày làm việc tới.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào là CS gửi xác nhận cho Khách hàng?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Bước 6: CS gửi xác nhận cho Khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mỗi mã voucher tương ứng với bao nhiêu thẻ Accor Plus Explorer?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Mỗi mã voucher tương ứng với 01 thẻ Accor Plus Explorer.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu mã code khách hàng cung cấp thuộc trong danh sách code lỗi, CS sẽ làm gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Nếu mã code Khách hàng cung cấp thuộc trong Danh sách code lỗi trên file thì CS sẽ tiếp nhận yêu cầu của Khách hàng như bình thường và sử dụng code thay thế tương ứng trong file để gán vào ticket trên booking tool.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Điều kiện phát hành thẻ Accor Plus là gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Điều kiện phát hành thẻ Accor Plus: Khách hàng chưa từng phát hành thẻ hoặc đã từng phát hành thẻ nhưng thẻ đã hết hạn.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian hoạt động Tổng đài là từ mấy giờ đến mấy giờ?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Thời gian hoạt động Tổng đài: 08h00 – 22h00 (bao gồm Lễ, Tết)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào là CS tạo ticket trên Booking Tool và gán mã voucher?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Bước 4: Tạo ticket trên Booking Tool và gán mã voucher Khách hàng đã cung cấp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hotline hỗ trợ của chương trình là gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Hotline: 1800 28 28 23",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào là CS gửi email cho Accor?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Bước 5: CS gửi email cho Accor. (Đã có sẵn Template trên email VIP)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khách hàng có thể đặt dịch vụ cho ai?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_HSBC_Accor_Plus.md",
+    "chunk": "Có thể đặt dịch vụ cho bản thân hoặc cho người khác sử dụng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian triển khai chương trình MB Visa Infinite bắt đầu và kết thúc vào ngày nào?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Thời gian triển khai chương trình: 10/11/2025 – 31/10/2026",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng chương trình là ai?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Khách hàng MBBank sở hữu thẻ tín dụng MB Visa (Đầu BIN 472674, 484803, 484804) và MB Visa Infinite (Đầu BIN 420417) có Top chi tiêu thẻ đủ điều kiện.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình xử lý booking là CS khai thác thông tin khách hàng để xác minh?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Bước 1: CS khai thác thông tin khách hàng để xác minh khách hàng hợp lệ trên Booking Tool UrCard, bao gồm: ID thẻ (Dãy ID dưới tên chủ thẻ trên phôi thẻ cứng), 6 số đầu BIN thẻ, 3 số cuối SĐT",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hạn sử dụng ưu đãi của MB Visa Infinite là ngày nào?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Hạn sử dụng ưu đãi: 30/04/2027",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dịch vụ nào được cung cấp cho MB Visa Infinite ngoài nâng hạng vé máy bay?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Dịch vụ nghỉ dưỡng: 01 đêm nghỉ dưỡng tại một trong các khách sạn/resort thuộc Danh sách hỗ trợ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dịch vụ nâng hạng vé máy bay áp dụng cho hãng hàng không nào?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "cho chuyến bay nội địa Việt Nam của hãng hàng không VietnamAirlines.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hạn sử dụng ưu đãi của MB Visa là ngày nào?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Hạn sử dụng ưu đãi: 31/12/2026",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các hạng vé nào được phép nâng hạng?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "hạng phổ thông đặc biệt (hạng đặt chỗ W, U, Z), phổ thông linh hoạt (hạng đặt chỗ Y, B, M).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình là CS lựa chọn dịch vụ và thông tin sử dụng?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Bước 3: Lựa chọn dịch vụ khách hàng mong muốn sử dụng và thông tin sử dụng của khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "BIN nào dùng để nhận diện thẻ MB Visa Infinite?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Visa.md",
+    "chunk": "Thẻ MB Visa Infinite có 6 số đầu BIN 420417",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Link hướng dẫn thao tác trên ứng dụng VPBank Neo là gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Hướng dẫn thao tác cho Khách hàng trên ứng dụng VPBank Neo: https://www.canva.com/design/DAG29u4nA68/1SEENg7MtZD1dHar4ESDDA/view?utm_content=DAG29u4nA68&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6817d0f8cf",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Chương trình cung cấp bao nhiêu lượt phòng chờ cho khách hàng?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Đặc quyền chào mừng (không điều kiện): 06 lượt phòng chờ tại VN và toàn cầu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước thứ hai trong luồng Concierge yêu cầu CS thực hiện gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Bước 2: CS khai thác thông tin nhu cầu của KH theo kịch bản: https://docs.google.com/spreadsheets/d/1CU9puViectnBE4qnjqtqeVhNlfba_ZEJAzwrJ07cvQ8/edit?gid=789157758#gid=789157758",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bảo hiểm du lịch toàn cầu được tặng cho chuyến đi tối đa bao nhiêu ngày?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Tặng 01 gói bảo hiểm du lịch toàn cầu cho chuyến đi tối đa 10 ngày khởi hành từ Việt Nam",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số lượt sử dụng phòng chờ tối đa cho mỗi chủ thẻ là bao nhiêu?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Số lượt sử dụng: 06 lượt phòng chờ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số lượt Fast Track tối đa mỗi quý và mỗi năm là bao nhiêu?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "02 lượt/quý, tối đa 08 lượt/năm (với Limo toàn cầu thì chỉ được tối đa 02 lượt/năm)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng của chương trình là ai và mã BIN thẻ là gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Đối tượng áp dụng: Dành cho Chủ thẻ chính THẺ TÍN DỤNG VPBank Private Visa Infinite (Đầu BIN thẻ: 45537211)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngày hết hạn đổi quà phòng chờ là ngày nào?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Hạn đổi quà phòng chờ: 31/03/2027.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên chương trình đặc quyền thẻ tín dụng VPBank là gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Tên chương trình: ĐẶC QUYỀN THẺ TÍN DỤNG VPBANK PRIVATE VISA INFINITE",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đặc quyền VIP dành cho khách hàng tiêu dùng cao nhất cung cấp trải nghiệm gì?",
+    "file": "20260225_CS_DaoTao_Noi_dung_chinh_chuong_trinh_VPBANK_CC.md",
+    "chunk": "Đặc quyền VIP (Top chi tiêu của năm): Trải nghiệm du thuyền riêng tư dành cho 2 khách.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Voucher giảm giá vé máy bay trong chương trình MB Priority được cung cấp qua nền tảng nào?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Voucher giảm giá vé máy bay: Voucher Traveloka.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mỗi voucher khám sức khỏe/Xét nghiệm tại nhà cho bao nhiêu lượt?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Mỗi mã voucher tương ứng với 01 lượt khám/01 lượt xét nghiệm tại nhà cho 01 khách hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng của chương trình MB Priority là ai?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Đối tượng áp dụng: Khách hàng MB Priority",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Có thể chuyển đổi lượt Meet&Greet Quốc nội sang Quốc tế trong chương trình không?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Không hỗ trợ chuyển đổi lượt Meet&Greet Quốc nội sang Meet&Greet Quốc tế và ngược lại.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian tối thiểu để đặt trước dịch vụ Meet&Greet là bao nhiêu giờ?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Cần liên hệ đặt trước dịch vụ trước tối thiểu 24 giờ và khả năng đáp ừng dịch vụ tùy thuộc vào tình hình thực tế tại sân bay.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Meet&Greet tại sân bay Việt Nam yêu cầu khách hàng phải đặt trước dịch vụ không?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Meet&Greet Quốc nội, Quốc tế tại sân bay Việt Nam: Đặt trước dịch vụ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên chương trình MB Priority là gì?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Tên chương trình: MB Priority",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khám sức khỏe/Xét nghiệm tại nhà yêu cầu đặt trước dịch vụ không?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Khám sức khỏe/Xét nghiệm tại nhà: Đặt trước dịch vụ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Cash voucher trong chương trình MB Priority được sử dụng như thế nào?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Cash voucher: Winmart, Giảm giá vé máy bay Traveloka,.....: Sử dụng trực tiếp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước đầu tiên trong quy trình booking dịch vụ Khám sức khỏe/Xét nghiệm tại nhà là gì?",
+    "file": "20260226_CS_DaoTao_Noi_dung_chinh_chuong_trinh_MB_Priority.md",
+    "chunk": "Bước 1: Khách hàng liên hệ Tổng đài và cung cấp mã voucher UB+9 chữ số để đặt dịch vụ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hệ thống AI có thể bắt nhầm thông tin nào của sản phẩm?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Xảy ra tình trạng trả trùng, hoặc hệ thống bắt nhầm Mã lưu kho (SKU) của sản phẩm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hệ thống AI hiện tại chưa phát hiện được loại gian lận nào liên quan đến việc chỉnh sửa phần mềm?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "AI hiện tại chưa phát hiện ra các hóa đơn đã qua chỉnh sửa phần mềm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dự án ORION được triển khai trong những năm nào?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Dự án ORION: Tết Có An - Nhà Có Tết 2025, 2026",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 1 trong quy trình trả quà tự động bằng OCR mô tả gì?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Bước 1: Người dùng chụp ảnh hóa đơn mua hàng qua Ứng dụng (App) hoặc trang web chiến dịch (microsite).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước 3 trong quy trình trả quà tự động bằng OCR thực hiện việc gì?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Bước 3: Dữ liệu được hệ thống xử lý và xác thực theo các quy định riêng của từng chương trình khuyến mãi.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hệ thống OCR của UrBox tập trung nhận diện bao nhiêu trường dữ liệu?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Phạm vi nhận diện: Hệ thống tập trung đọc 3 trường thông tin chính: Tên cửa hàng, Thời gian mua hàng, Tổng giá trị đơn hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dự án Anessa - dProgram có tên chương trình gì?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Dự án Anessa - dProgram: Vòng quay mặt trời 2",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chịu trách nhiệm xét duyệt và trả quà theo cam kết chất lượng dịch vụ (SLA)?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Thực hiện xét duyệt, trả quà theo Cam kết chất lượng dịch vụ (SLA) của từng chương trình cụ thể.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Rủi ro cao nào có thể xảy ra nếu duyệt sai hoặc duyệt trùng hóa đơn?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Rủi ro cao: Cần cẩn trọng với việc duyệt sai hoặc duyệt trùng hóa đơn dẫn đến thất thoát, phải đền bù quà cho khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Dự án Nivea có chủ đề gì?",
+    "file": "20260228_CS_GioiThieu_Tổng_quan_về_dự_án_OCR.md",
+    "chunk": "Dự án Nivea: Đẹp da nàng - Sạch áo chàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hệ thống nào được sử dụng để duyệt quà?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Hệ thống áp dụng: UrCard Portal Web (https://urcard-portal-web.urbox.services/login).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong quy trình, bao nhiêu bước thao tác chính được liệt kê?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Hệ thống chia luồng làm 4 bước thao tác.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Luồng nào được coi là \"Luồng Không hợp lệ\"?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Luồng Không hợp lệ: Bắt buộc ấn \"Từ chối\", chọn lý do cụ thể, ghi chú giải thích và lưu nhận định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Luồng nào được coi là \"Luồng Hợp lệ\"?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Luồng Hợp lệ: Ấn \"Đã Duyệt\" và lưu nhận định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập UrCard Portal là gì?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Link UrCard: https://urcard-portal-web.urbox.services/login",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi hệ thống OCR đọc sai hoặc thiếu dữ liệu, nhân viên CS phải làm gì?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Xử lý sai lệch: CS phải chủ động bổ sung hoặc sửa lại dữ liệu nếu hệ thống đọc sai hoặc thiếu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi hồ sơ không hợp lệ, nhân viên phải thực hiện các bước nào?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Luồng 2 - Nếu Không hợp lệ: Ấn \"Từ chối\" -> Chọn \"Lý do\" -> Chọn \"Giải thích\" -> Ấn \"Lưu nhận định của CS\".",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi muốn xử lý một hồ sơ quà, nhân viên cần chọn gì để xác định hồ sơ đó?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Bước 3: Chọn ID quà cần xử lý.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi vào OCR Platform, nhân viên cần thực hiện thao tác gì để truy cập yêu cầu đọc văn bản?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Bước 2: Click chọn \"Quản lý yêu cầu đọc văn bản\" -> Chọn Chiến dịch (dự án) đang cần duyệt quà.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào trong quy trình cần chọn mục OCR Platform?",
+    "file": "20260228_CS_HDSD_Thao_tác_duyệt_quà_trên_UrCard_Portal.md",
+    "chunk": "Bước 1: Click chọn mục OCR Platform.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong các bước thao tác trên Portal, bước nào yêu cầu nhập mã serial?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Bước 3: Nhập mã serial cần duyệt.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sau khi chọn “Gọi duyệt thành công”, bước tiếp theo là gì?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Mục Duyệt đợt 2: Chọn Duyệt -> Ấn Lưu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối với CP66, ngày KHBH phải so sánh như thế nào với ngày mua trên hóa đơn?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "CP66 (Styler, Tháp Giặt sấy, máy Sấy): Thông tin KHBH cần bằng hoặc sau ngày mua trên Hóa đơn (HĐ) mua hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Để thay đổi thông tin người nhận quà, bước đầu tiên trên Portal là gì?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Bước 1-5: Chọn Campaign -> Đơn hàng -> Nhập Serial -> Tìm kiếm -> Chọn mục Thao tác.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong các bước thao tác trên Portal, bước nào thực hiện việc nhấn “tìm kiếm”?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Bước 4: Ấn tìm kiếm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi gọi khách hàng 3 lần không nghe máy, Agent chỉ được phép chọn trạng thái nào?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Agent chỉ được phép chọn trạng thái \"Từ chối 2\" với lý do không liên lạc được sau khi đã gọi Khách hàng (KH) 3 lần mà không nghe máy.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi thông tin hợp lệ, Agent phải nhập mô tả/ghi chú như thế nào?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Nhập Mô tả/ghi chú: Duyệt -> Lưu note.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong sheet TV Camp67, để lọc các serial cần xử lý, Agent phải lọc ô trống ở cột nào?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Bước 2: Tại sheet TV Camp67, lọc “ô trống” tại cột “Duyệt lần 1”.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi làm việc với chiến dịch CP67, Agent phải mở file Excel nào?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Bước 1: Agent vào file exel V3_Admin_Danh sách đơn quà LG theo link hệ thống.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Điều kiện tiên quyết trước khi thực hiện duyệt là gì?",
+    "file": "20260228_CS_HDSD_Tháo_tác_trên_LG_Portal.md",
+    "chunk": "Điều kiện tiên quyết: Trước khi thao tác duyệt, bắt buộc phải tra cứu thông tin Kích hoạt bảo hành (KHBH) trên hệ thống tra cứu bảo hành của LG (https://www.google.com/search?q=sw.lgvn.com.vn).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu cần yêu cầu bổ sung thông tin, người phê duyệt sẽ sử dụng thao tác nào?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Trả Request (Send Back): Chọn một hoặc nhiều bước cần gửi trả lại để yêu cầu bổ sung thông tin.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Để gửi nhắc nhở cho Người phê duyệt, người tạo cần nhấn nút nào ở cuối Request?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Nhắc nhở (Remind): Chọn nút Remind ở cuối Request để hệ thống gửi thông báo cho Người phê duyệt.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tần suất nhắc nhở (Remind) tối đa cho một Request trong 24 giờ là bao nhiêu lần?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Tần suất Nhắc nhở (Remind): 01 lần / 24 giờ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Để bật tính năng Tổng hợp gửi tin nhắn Phê duyệt, người dùng cần thực hiện thao tác nào trong Cài đặt?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Tổng hợp gửi tin nhắn (Aggregate Notifications): Truy cập Cài đặt, bật Tổng hợp gửi tin nhắn Phê duyệt và chọn thời gian cố định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Người tạo đề xuất (Submitter) có thể tạo đề xuất mới bằng cách nào? Liệt kê ba cách.",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "[Bước 1]: Tạo đề xuất mới thông qua 3 cách:\n\nCách 1: Truy cập Submit Request, Chọn mẫu và nhấn Submit.\n\nCách 2: Truy cập Approval Center, Chọn Request cũ và nhấn Create New để sao chép nội dung.\n\nCách 3: Tìm kiếm trong Approval Bot tại Messenger.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần bình luận trên Request, để đề cập đến người khác, người dùng cần sử dụng ký hiệu nào?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Bình luận (Comment): Trao đổi trên Request, có thể sử dụng cú pháp @ để chỉ định người liên quan.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi phê duyệt, người phê duyệt cần thực hiện những bước nào để ký tay?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Ký tay: Quét mã QR bằng điện thoại di động và Ký tay trên màn hình.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Có bao nhiêu vai trò chủ chốt trong Lark Approval và liệt kê chúng?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "05 Vai trò chủ chốt: Người tạo đề xuất (Submitter), Người thẩm định (Handler), Người phê duyệt (Approver), Người nhận thông tin (CC recipient), Quản trị viên (Administrator).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Để thêm người phê duyệt trước, đồng phê duyệt hoặc sau, người phê duyệt sử dụng chức năng nào?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Thêm người phê duyệt (Add Approver): Thêm Người phê duyệt trước (Pre-Approver), Người đồng phê duyệt (Co-Approver) hoặc Người phê duyệt sau (Post-Approver).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong quá trình điều hướng luồng, để chuyển phê duyệt cho người khác, người phê duyệt cần thực hiện thao tác nào?",
+    "file": "20260302_HR_HDSD_Huong_dan_su_dung_Lark_Approval.md",
+    "chunk": "Chuyển phê duyệt (Transfer): Chọn Transfer, Chọn Người nhận và nhập lý do.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích chính của bộ slide này là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Bo_giai_phap_cho_nhan_vien.md",
+    "chunk": "Tài liệu là bộ slide giới thiệu giải pháp quà tặng của UrBox dành cho nhân viên của khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu bao gồm bao nhiêu phần chính?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Bo_giai_phap_cho_nhan_vien.md",
+    "chunk": "Key Metrics\n\nGiới thiệu về UrBox\n\nGiới thiệu chi tiết về eGift UrBox\n\nHướng dẫn sử dụng\n\nBáo cáo",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu của việc đồng bộ tài liệu cho BD là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Bo_giai_phap_cho_nhan_vien.md",
+    "chunk": "đảm bảo tính chuyên nghiệp và đồng nhất về nội dung thương hiệu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Bo_giai_phap_cho_nhan_vien.md",
+    "chunk": "https://drive.google.com/file/d/1MY-kcZCh9NfG3w7Pf-7drZJOyQmFqBVZ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nội dung nào trong tài liệu được dùng để thuyết phục khách hàng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Bo_giai_phap_cho_nhan_vien.md",
+    "chunk": "Diễn giải về giải pháp quà tặng eGift của UrBox, hướng dẫn sử dụng và báo cáo các số liệu tăng tính thuyết phục khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích chính của tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "Mục đích: Hỗ trợ Thuyết trình và giới thiệu giải pháp cho Khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định dạng của tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "Định dạng: Slide trình chiếu Google Slides.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu cung cấp toàn bộ nội dung về gì của UrBox?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "Bộ tài liệu cung cấp toàn bộ nội dung về hệ sinh thái sản phẩm và giải pháp quà tặng mà UrBox đem đến cho quý khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong tài liệu có đề cập đến mạng lưới nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "mạng lưới Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu đề cập đến các giải pháp quà tặng của công ty nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "các giải pháp quà tặng của UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên công ty được giới thiệu trong tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu được mô tả bằng cụm từ nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "Tài liệu là bộ slide hoàn chỉnh về “Giới thiệu tổng quan về UrBox” phiên bản tiếng anh.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phiên bản ngôn ngữ của tài liệu trong phần Summary Overview là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Chung_Company_Brochure_EN_ver.md",
+    "chunk": "phiên bản tiếng anh",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Giải pháp 4.0 Trade Marketing Solution hướng tới ngành hàng nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "Ngành hàng mục tiêu: FMCG.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "https://drive.google.com/file/d/1jV5fhRZubuIb2AbwXiXmErW8AeMNPU22",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Phòng ban nào được đề cập trong tài liệu?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "BD sử dụng tài liệu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu được mô tả là bộ slide giới thiệu giải pháp nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "bộ slide giới thiệu giải pháp quà tặng 4.0 Trade Marketing Solution",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu được thiết kế cho ngành nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "dành cho ngành FMCG",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu hỗ trợ BD trong việc gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_EN_ver.md",
+    "chunk": "tư vấn nhóm khách hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Cụm từ \"BD truy cập linh này\" xuất hiện ở phần nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_VN_ver.md",
+    "chunk": "BD truy cập linh này \n\nhttps://drive.google.com/file/d/1KWpUbXcdriFLb14U_aj0qrFQxnys6k4w",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ngôn ngữ của phiên bản tài liệu được đề cập là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_FMCG_Brochure_VN_ver.md",
+    "chunk": "phiên bản tiếng Việt.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Video OCR minh họa cách hệ thống nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Video minh họa cách thức hệ thống tự động đọc và trích xuất dữ liệu từ hình ảnh hóa đơn.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "BD sử dụng video OCR này để làm gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "BD sử dụng để làm tài liệu tham khảo cho khách hàng tăng tính thuyết phục cho giải pháp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng sử dụng giải pháp OCR là bộ phận nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Đối tượng sử dụng: BD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Một trong các ứng dụng chính của OCR là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Ứng dụng chính: Thu thập dữ liệu hóa đơn, kiểm soát chương trình khuyến mãi, xác thực bằng chứng mua hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định dạng gốc của tài liệu OCR là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Định dạng gốc: Video minh họa.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đường link để truy cập video OCR là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "https://www.youtube.com/watch?v=IilxPs5r6ww",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ứng dụng chính của OCR bao gồm bao nhiêu loại?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Thu thập dữ liệu hóa đơn, kiểm soát chương trình khuyến mãi, xác thực bằng chứng mua hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, video OCR được mô tả như thế nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_OCR.md",
+    "chunk": "Tài liệu là video giới thiệu giải pháp OCR dành cho ngành hàng FMCG.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu có đề cập đến việc minh chứng giải pháp bằng gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_tra_thuong_NPP-cua_hang-nha_thau.md",
+    "chunk": "các case study đã thực hiện để minh chứng cho giải pháp",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong mục tiêu của giải pháp, yếu tố nào liên quan đến việc gắn kết hệ thống đại lý?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_tra_thuong_NPP-cua_hang-nha_thau.md",
+    "chunk": "Tăng cường gắn kết hệ thống đại lý",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong mục tiêu của giải pháp, yếu tố nào liên quan đến việc đo lường hiệu quả trả thưởng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_tra_thuong_NPP-cua_hang-nha_thau.md",
+    "chunk": "đo lường hiệu quả trả thưởng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu đề cập đến đối tượng khách hàng nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Giai_phap_tra_thuong_NPP-cua_hang-nha_thau.md",
+    "chunk": "khách hàng của client",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mẫu email này được tạo để thực hiện yêu cầu gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_voi_Account.md",
+    "chunk": "Tài liệu này là Internal Email Template dùng để Request bàn giao đơn hàng với Account cho BD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng tiếp nhận email yêu cầu bàn giao đơn hàng là bộ phận nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_voi_Account.md",
+    "chunk": "Đối tượng tiếp nhận: Account.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email yêu cầu bàn giao đơn hàng cần bao gồm những thông tin chi tiết nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_voi_Account.md",
+    "chunk": "Email bao gồm thông tin chi tiết về Khách hàng, giá trị đơn hàng, thời gian bàn giao dự kiến và các lưu ý đặc biệt từ phía đối tác.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các trường thông tin trong bảng THÔNG TIN ĐƠN HÀNG có bắt buộc phải điền không?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_voi_Account.md",
+    "chunk": "Tất cả các trường thông tin trong bảng THÔNG TIN ĐƠN HÀNG là bắt buộc phải điền đầy đủ trước khi Gửi.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi nào bộ phận Account có quyền từ chối tiếp nhận đơn hàng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_voi_Account.md",
+    "chunk": "Nếu thông tin không đồng nhất với Hợp đồng nguyên tắc, bộ phận Account có quyền Từ chối tiếp nhận và yêu cầu BD điều chỉnh lại.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Sản phẩm nào được giới thiệu trong tài liệu?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "Sản phẩm: Phiếu quà tặng (PQT).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu chính của tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "Mục tiêu: Cung cấp giải pháp quà tặng tối ưu cho các chương trình của đối tác.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định dạng của tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "Định dạng tài liệu: Slide trình chiếu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu giúp khách hàng hiểu rõ về những gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "giúp Khách hàng hiểu rõ về đặc điểm, lợi ích và giá trị sử dụng của hình thức quà tặng này",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần “Key Metrics”, mục nào giới thiệu sản phẩm?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "Giới thiệu Phiếu quà tặng (PQT) của UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần “Key Metrics”, mục nào liệt kê tiện ích khi sử dụng PQT?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang__Brochure_Vn__ver.md",
+    "chunk": "Các tiện ích khi sử dụng PQT UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích chính của bộ tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang_va_voucher_giay_(TQT_vat_ly).md",
+    "chunk": "Bộ tài liệu là gồm các file hướng dẫn kích hoạt phiếu quà tăng và voucher giấy dành cho khách hàng. BD lựa chọn tài liệu phù để gửi khách hàng đúng với từng loại sản phẩm khách hàng đã lựa chọn sử dụng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bộ tài liệu bao gồm những loại file nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang_va_voucher_giay_(TQT_vat_ly).md",
+    "chunk": "Bộ tài liệu là gồm các file hướng dẫn kích hoạt phiếu quà tăng và voucher giấy dành cho khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "BD lựa chọn tài liệu như thế nào để gửi cho khách hàng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang_va_voucher_giay_(TQT_vat_ly).md",
+    "chunk": "BD lựa chọn tài liệu phù để gửi khách hàng đúng với từng loại sản phẩm khách hàng đã lựa chọn sử dụng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hai hình thức sản phẩm được đề cập trong tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang_va_voucher_giay_(TQT_vat_ly).md",
+    "chunk": "Hình thức sản phẩm: Voucher giấy, Phiếu quà tặng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "URL để BD truy cập tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Phieu_qua_tang_va_voucher_giay_(TQT_vat_ly).md",
+    "chunk": "https://drive.google.com/drive/folders/1VRL4QF-BBMoLqXTW8M1xp9VddMrcdCco",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích chính của tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Tài liệu giới thiệu Voucher Lock SKU.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tài liệu cung cấp thông tin về những gì liên quan đến thương hiệu?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Các thương hiệu áp dụng, các usecase voucher SKU.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Voucher Lock SKU chỉ áp dụng cho loại sản phẩm nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Voucher Lock SKU chỉ áp dụng cho sản phẩm (SKU) nhất định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Voucher Lock SKU áp dụng cho nhà cung cấp nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Vc áp dụng cho sản phẩm thuộc nhà cung cấp (Supplier) nhất định",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Voucher Lock SKU áp dụng cho ngành hàng nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Vc dùng sản phẩm thuộc Ngành hàng (Category) nhất định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Biểu mẫu cho phép tạo chương trình khuyến mãi với điều kiện gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "Tạo các Chương trình khuyến mãi với các điều kiện nâng cao",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL được cung cấp để truy cập BD là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "https://drive.google.com/file/d/1nfy1WDJ96RC4Jd9JTZC_AJYX4inFc8jq",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nội dung của phần Structured Output là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_Tinh_nang_Voucher_LOCK_SKU.md",
+    "chunk": "BD truy cập linh này \n\nhttps://drive.google.com/file/d/1nfy1WDJ96RC4Jd9JTZC_AJYX4inFc8jq",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, những nội dung nào được nêu ra?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "lợi ích và các điểm độc quyền mới của giải pháp này. Nội dung gồm các giá trị, lợi ích và những đặc quyền mới nhất chỉ có tại hệ sinh thái UrBox+.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các đặc quyền mới nhất của UrBox+ được đề cập ở đâu?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "đặc quyền mới nhất chỉ có tại hệ sinh thái UrBox+.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là đối tượng mục tiêu được đề cập trong mục \"Persona client mục tiêu chào bán UrBox Plus\"?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "Persona client mục tiêu chào bán UrBox Plus",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mô hình hợp tác dành cho ai được nêu trong Key Metrics?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "Mô hình hợp tác dành cho Merchant",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Quy trình nào được liệt kê trong Key Metrics?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "Quy trình triển khai và luồng vận hành nội bộ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox+ bao gồm những loại voucher nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "voucher phổ thông và voucher độc quyền",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai nắm quy trình vận hành nội bộ để phối hợp chặt chẽ với các bên liên quan?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "BD nắm quy trình vận hành nội bộ để phối hợp chặt chẽ với các bên liên quan.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai truy cập các link tham khảo về ưu đãi và thương hiệu trên UrBox Plus?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "BD truy cập các link tham khảo về ưu đãi và thương hiệu đang có trên UrBox Plus để tư vấn khách hàng đúng, các ưu đãi và thương hiệu có sự điều chỉnh liên tục.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích của việc BD truy cập các link tham khảo là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "để tư vấn khách hàng đúng, các ưu đãi và thương hiệu có sự điều chỉnh liên tục.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, tài liệu cung cấp gì về định hướng pesona?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+.md",
+    "chunk": "Định hướng pesona và hướng dẫn các luông vận hành nội bộ đối với sản phẩm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng áp dụng của chương trình dùng thử là ai?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "Đối tượng áp dụng: Tất cả Khách hàng mới hoặc lâu năm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các gói dùng thử miễn phí được cung cấp trong chương trình là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "Gói dùng thử miễn phí: Hạng Bạc (30 ngày) và Hạng Vàng (7 ngày).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chịu trách nhiệm tư vấn cho khách hàng về chương trình dùng thử?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "BD sử dụng tài liệu để Tư vấn cho khách hàng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khách hàng nào được đặc quyền sử dụng trải nghiệm UrBox+?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "Các khách hàng của UrBox (khách hàng mới và khách hàng lâu năm) đều được đặc quyền sử dụng trải nghiệm UrBox+",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "BD cần nắm rõ gì khi tư vấn về chính sách dùng thử?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "BD tư vấn rõ ràng về chính sách dùng thử và nắm rõ budget cho điều khoản này.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên giải pháp được dùng thử trong chương trình là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_UrBox+_gói_dùng_thử.md",
+    "chunk": "Tài liệu này hướng dẫn về chương trình dùng thử giải pháp UrBox+ dành cho tất cả Khách hàng (Client) gồm: các gói dùng thử miễn phí, điều kiện áp dụng.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi nào nên áp dụng mẫu email này trong giao tiếp với khách hàng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "trong trường hợp cần xác nhận đơn hàng với khách hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên mẫu email được đề cập trong tài liệu là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "Client email template",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần “Key Metrics”, có đề cập đến mục nào?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "Key Metrics\n\nHướng dẫn sử dụng email template\n\nClient email template",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu chính của việc bao gồm các thông tin bắt buộc trong email là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "đảm bảo tính chuyên nghiệp và nhất quán trong giao tiếp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là đối tượng chính sử dụng mẫu email này?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "Tài liệu này hướng dẫn quy trình sử dụng và hoàn thiện mẫu email xác nhận đơn hàng dành cho BD.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Link để truy cập mẫu email là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "BD truy cập link này https://docs.google.com/document/d/1tda3mHNAq06SbklEapnBy1MJslCNtdnZ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập mẫu email xác nhận đơn hàng là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "https://docs.google.com/document/d/1tda3mHNAq06SbklEapnBy1MJslCNtdnZ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Những thông tin nào bắt buộc phải có trong email xác nhận đơn hàng?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "Nội dung gồm các thông tin bắt buộc phải có trong email gửi tới Khách hàng nhằm đảm bảo tính chuyên nghiệp và nhất quán trong giao tiếp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bộ phận nào được nhắm tới khi sử dụng mẫu email xác nhận đơn hàng này?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "dành cho BD.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Câu mô tả về các thông tin bắt buộc trong email xác nhận đơn hàng là gì?",
+    "file": "20260304_BD_OPS_BD_Training_BieuMau_[Client_email_template]_Xac_nhan_don_hang.md",
+    "chunk": "các thông tin bắt buộc phải có trong email gửi tới Khách hàng nhằm đảm bảo tính chuyên nghiệp và nhất quán trong giao tiếp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích chính của Form Đăng Ký là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Form Đăng Ký áp dụng cho toàn thể các phòng ban của UrBox và JOMO, nhằm mục đích đăng ký:",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Form Đăng Ký được áp dụng cho những phòng ban nào?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Form Đăng Ký áp dụng cho toàn thể các phòng ban của UrBox và JOMO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Form Đăng Ký áp dụng cho các công ty nào?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "các phòng ban của UrBox và JOMO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Loại tài liệu của Form này là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Loại tài liệu: Form.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng tiếp nhận Form Đăng Ký là bộ phận nào?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Đối tượng tiếp nhận: Legal.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Form Đăng Ký cho phép đăng ký rà soát Văn Bản theo mẫu nào?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Rà soát Văn Bản theo mẫu của UrBox hoặc mẫu của Đối tác, Khách Hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Form Đăng Ký còn hỗ trợ đăng ký soạn mới mẫu Văn Bản hay không?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Soạn mới mẫu Văn Bản",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi muốn soạn mới mẫu Văn Bản, Người Đăng Ký cần thực hiện gì trước khi nộp Form?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Người Đăng Ký cần trao đổi trước với Legal về các nội dung hợp tác, kinh doanh trước khi tiến hành nộp Form Đăng Ký.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Người Đăng Ký phải đọc và thực hiện theo quy trình nào trước khi nộp Form?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "Người Đăng Ký đọc và thực hiện theo Quy Trình Đánh Giá Và Ký Kết Văn Bản đã ban hành.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập Form Đăng Ký là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Dang_ky_ra_soat,_soan_thao_van_ban.md",
+    "chunk": "https://docs.google.com/forms/d/e/1FAIpQLSdBA_jJTzIMGtcpXuqyHsrT20uDIGl35VIIxMRK1s52eSgJtA/viewform",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục đích của mẫu email này là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Đây là Internal Email Template để request bàn giao đơn hàng UrStaff Portal dành cho BD.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng tiếp nhận mẫu email này là ai?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Đối tượng tiếp nhận: BD-admin",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Loại tài liệu của mẫu email này là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Loại tài liệu: internal template email.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên sheet mà BD cần xem để truy cập mẫu email là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "BD xem tại sheet “BD-admin_UrStaff Portal”",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là người quy định việc sử dụng mẫu email này?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Để tránh việc thiếu sót thông tin khi chuyển giao công việc giữa hai bộ phận, UrBox quy định sử dụng mẫu email này cho mọi đơn hàng UrStaff Portal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Email này yêu cầu BD phải điền thông tin gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Email bao gồm thông tin bắt buộc BD cần điền đầy đủ trước khi request",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối tượng BD cần thực hiện request gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_ban_giao_don_hang_UrStaff_Porta.md",
+    "chunk": "Request Bàn giao đơn hàng UrsTaff Portal",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mẫu email nội bộ này được sử dụng để làm gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_lam_hop_dong.md",
+    "chunk": "Internal Email Template dùng để Request lam hợp đồng khi có nhu cầu yêu cầu Legal thực hiện Review hoặc Soạn thảo các văn bản, hợp đồng mới",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Loại tài liệu của mẫu email này là gì?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_lam_hop_dong.md",
+    "chunk": "Loại tài liệu: Biểu mẫu email nội bộ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong mẫu email, cụm từ nào chỉ việc bàn giao đơn hàng?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Internal_Email_Template_Request_lam_hop_dong.md",
+    "chunk": "Request Bàn giao đơn hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Link truy cập mẫu email template nằm ở đâu?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Mau_Email_Template_khi_gui_mail_merge.md",
+    "chunk": "https://docs.google.com/document/d/1qEUXjdi9nqAXtZIirnJASIVoMuZT5oTO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần Summary Overview, nội dung nào được mô tả?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Mau_Email_Template_khi_gui_mail_merge.md",
+    "chunk": "Mẫu Email Template khi gửi mail merge",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Cụm từ nào mô tả việc sử dụng đúng email template?",
+    "file": "20260305_BD_OPS_BD_Training_BieuMau_Mau_Email_Template_khi_gui_mail_merge.md",
+    "chunk": "sử dụng đúng email template",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi KH phản ánh trực tiếp tới UrBox, yêu cầu nào sẽ chuyển đến bước 3?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Nếu Khiếu nại quà tặng vật lý thì Chuyển bước 3",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi KH không đồng ý quy trình xử lý khiếu nại quà vật lý, UrBox/Đối tác sẽ làm gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Nếu KH không đồng ý về quy trình xử lý khiếu nại quà vật lý, UrBox/ Đối tác sẽ từ chối hỗ trợ xử lý tiếp cho KH hoặc tùy từng trường hợp sẽ xem xét thống nhất phương án xử lý khác cho KH.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi KH cung cấp bằng chứng phù hợp, UrBox sẽ chuyển tiếp bằng chứng tới ai?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "UrBox sẽ kiểm tra chuyển tiếp bằng chứng tới công ty vận chuyển hàng, thỏa thuận và gửi lại hàng mới cho KH.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chịu trách nhiệm thực hiện kiểm tra thời gian KH gửi khiếu nại trong bước 4?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "4, UrBox sẽ thực hiện kiểm tra thời gian KH gửi khiếu nại",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian xử lý than phiền được tính từ thời điểm nào đến thời điểm nào?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Thời gian xử lý than phiền được tính từ khi Tổng đài CSKH UrBox tiếp nhận phản ánh than phiền của KH cho đến khi KH nhận được phương án xử lý đầu tiên.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi KH khiếu nại quà tặng vật lý, yêu cầu cung cấp bằng chứng phù hợp, quy trình yêu cầu này được mô tả như thế nào?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "UrBox/ Đối tác sẽ thực hiện tư vấn quy trình xử lý cho KH về việc cung cấp bằng chứng phù hợp và thời gian xử lý.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu KH từ chối không gửi bằng chứng phù hợp, UrBox sẽ thực hiện hành động gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "UrBox sẽ phản hồi lại KH/ Đối tác thông báo lại KH để hủy/từ chối yêu cầu hỗ trợ của KH.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đầu mối tiếp nhận than phiền tại Đối tác phải chuyển thông tin qua kênh nào và trong khung thời gian nào?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Chuyển tiếp đầy đủ thông tin KH, phản nàn khiếu nại cho tổng đài CSKH UrBox qua email hoặc số tổng đài: 1900.299.232 *(thời gian làm việc từ 8h-22h hàng ngày, bao gồm ngày Lễ, Tết)* để xử lý theo đúng quy định.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nhân viên tổng đài CSKH UrBox có trách nhiệm gì khi phát hiện rủi ro?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Nhân viên tại tổng đài CSKH UrBox có trách nhiệm báo cáo cho Ban Lãnh Đạo trong trường hợp nhận thấy có rủi ro phát sinh để phối hợp giải quyết.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu Khách hàng từ chối cung cấp bằng chứng phù hợp cho khiếu nại quà vật lý, UrBox sẽ thực hiện hành động gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh sach bao hanh san pham UrBox.md",
+    "chunk": "Trong trường hợp, KH từ chối không gửi bằng chứng phù hợp về khiếu nại quà vật lý, UrBox sẽ phản hồi lại KH/ Đối tác thông báo lại KH để hủy/từ chối yêu cầu hỗ trợ của KH.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng có yêu cầu mới sau khi phản hồi, thời gian xử lý tiếp theo được tính như thế nào?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Trong trường hợp sau khi phản hồi, KH có phát sinh yêu cầu mới thì thời gian xử lý than phiền tiếp theo được tính như là tiếp nhận một than phiền mới.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời hạn khiếu nại giao nhận là bao nhiêu ngày lịch kể từ khi giao hàng thành công?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Thời hạn khiếu nại giao nhận: 07 ngày lịch kể từ khi giao hàng thành công.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tổng đài CSKH UrBox có trách nhiệm xác định mức độ gì của khách hàng?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Xác định mức độ hài lòng của KH về quá trình xử lý than phiền tại UrBox.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào mô tả “Hướng xử lý khi KH cung cấp bằng chứng”?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Bước 4.2b]: Hướng xử lý khi KH cung cấp bằng chứng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng khiếu nại quà tặng vật lý ngoài thời gian quy định, UrBox sẽ thực hiện hành động gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "UrBox/ Đối tác tiếp nhận và kiểm tra về thời gian khiếu nại không trong thời gian quy định thì sẽ từ chối hỗ trợ yêu cầu.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi khách hàng từ chối cung cấp bằng chứng cho khiếu nại quà tặng vật lý, UrBox có quyền gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Nếu Khách hàng từ chối cung cấp, UrBox có quyền từ chối hỗ trợ, giúp bảo vệ công ty trước các khiếu nại không có căn cứ.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian phản hồi tiến độ xử lý tối đa là bao nhiêu giờ kể từ khi tiếp nhận?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Thời gian phản hồi tiến độ xử lý: Trong vòng 24 giờ kể từ khi tiếp nhận.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng không hài lòng với việc sử dụng lại mã cũ, UrBox có cơ chế gì?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Nếu Khách hàng không hài lòng với việc sử dụng lại mã cũ, UrBox có cơ chế đổi sang thương hiệu khác có giá trị tương đương",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời hạn khiếu nại Quà tặng vật lý là bao nhiêu ngày lịch kể từ khi nhận hàng thành công?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Thời hạn khiếu nại Quà tặng vật lý: 05 ngày lịch kể từ khi nhận hàng thành công.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong trường hợp ngoài thẩm quyền, thời gian cam kết xử lý được cộng thêm bao nhiêu ngày làm việc?",
+    "file": "20260305_BD_OPS_BD_Training_ChinhSach_Chinh_sach_bao_hanh_san_pham_UrBox.md",
+    "chunk": "Trường hợp ngoài thẩm quyền: Được cộng thêm 02 ngày làm việc để xin ý kiến",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nội dung nào được bao gồm trong báo cáo để phục vụ công tác đối soát và thu hồi nợ?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "chi tiết về nội dung giao dịch, giá trị hợp đồng, số tiền đã thanh toán và tình trạng nợ hiện tại",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chỉ tìm đúng khách hàng của mình để tra thông tin?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "BD chỉ tìm đúng khách hàng của mình để tra thông tin.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "BD hợp tác với bộ phận nào để thu hồi công nợ khách hàng?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "BD dựa theo danh sách phối hợp cùng kế toán trong việc thu hồi công nợ khách hàng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đường link truy cập tài liệu là gì?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "https://docs.google.com/spreadsheets/d/1AeJN7Kt_nKp_azoSVOS5t8R2QipTfjNj",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu chính của tài liệu là gì?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "để phục vụ công tác đối soát và thu hồi nợ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thông tin nào về giao dịch được bao gồm trong báo cáo?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "chi tiết về nội dung giao dịch",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thông tin nào về hợp đồng được bao gồm trong báo cáo?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "giá trị hợp đồng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thông tin nào về thanh toán được bao gồm trong báo cáo?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "số tiền đã thanh toán",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thông tin nào về tình trạng nợ được bao gồm trong báo cáo?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Theo_doi_PO_Cong_no_cua_khach_hang.md",
+    "chunk": "tình trạng nợ hiện tại",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL của bảng dữ liệu được cung cấp trong tài liệu là gì?",
+    "file": "20260305_BD_OPS_BD_Training_DanhSach_Tra_cuu_van_ban_phap_ly.md",
+    "chunk": "https://docs.google.com/spreadsheets/d/1FDdDPNbH0qSHKgw7U04w7tbDYYj1LkDB7qfaWlkyun8",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đường dẫn nào được cung cấp để truy cập checklist tài liệu thiết kế?",
+    "file": "20260305_BD_OPS_BD_Training_HDSD_Checklist_tai_lieu_thiet_ke_Quy_chuan_su_dung_trong_thiet_ke.md",
+    "chunk": "https://drive.google.com/drive/folders/1_j8-7GCDgv1Bykri3kvFXQpeH8vG6D30",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đường dẫn nào được cung cấp để truy cập guideline UrBox?",
+    "file": "20260305_BD_OPS_BD_Training_HDSD_Checklist_tai_lieu_thiet_ke_Quy_chuan_su_dung_trong_thiet_ke.md",
+    "chunk": "https://guidelines.urbox.vn/",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi thiết kế các ấn phẩm hoặc slide thuyết trình với khách hàng, cần tuân thủ gì?",
+    "file": "20260305_BD_OPS_BD_Training_HDSD_Checklist_tai_lieu_thiet_ke_Quy_chuan_su_dung_trong_thiet_ke.md",
+    "chunk": "Trong quá trình thiết kế các ấn phẩm/ slide thuyết trình với khách hàng cần tuân thủ đúng guideline UrBox",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các yếu tố nào được đề nghị tham khảo tại đường dẫn checklist?",
+    "file": "20260305_BD_OPS_BD_Training_HDSD_Checklist_tai_lieu_thiet_ke_Quy_chuan_su_dung_trong_thiet_ke.md",
+    "chunk": "Màu, logo, bộ slide thiết kế tham khảo tại đường dẫn checklist.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối với BD Ops, Bước nào để chọn ticket cần thực hiện?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "[Bước 1]: Trên màn list Ticket, chọn Ticket cần thực hiện",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong Bước 3 của BD, trường nào phải điền thông tin về \"Giá trị đơn hàng đầu tiên\"?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Giá trị đơn hàng đầu tiên",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu có chính sách/ chương trình tặng thưởng khác không có trong Dropdown, người dùng phải làm gì?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Nếu CS/CT áp dụng chưa có trong Dropdown, Điền thông tin vào trường Chính sách khác",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào của BD dùng để liên kết Associate Company/Deal/Contact?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "[Bước 4]: Associate Company/Deal/Contact liên quan",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối với BD Admin, trong Bước 2, Close date được cập nhật thành ngày nào?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Cập nhật Close date = ngày hoàn thành",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào của BD dùng để hoàn thành việc tạo ticket?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "[Bước 5]: Chọn Create",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối với BD Ops, trong Bước 2, mục nào dùng để ghi chú cho BD Ops?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Ghi chú cho BD Ops",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Đối với BD Admin, trong Bước 2, trạng thái ticket nào được chọn khi công việc chi tiết đã hoàn thành?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Hoàn thành (sau khi hoàn thành xong hết tất cả các công việc chi tiết mới chọn)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong Bước 3 của BD, để xác định loại sản phẩm khách hàng mua, thông tin dựa trên tài liệu nào?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Chọn đúng loại sản phẩm KH mua, thể hiện trên HĐ/PO",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi BD chọn Pipeline trong Bước 2, giá trị mặc định là gì?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_duyet_chinh_sach_khach_hang_moi_KCN.md",
+    "chunk": "Chọn Pipeline: Mặc định chọn BD Pipeline",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi BD Ops chọn người nhận task, thường chọn ai để tiếp tục công việc?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "BD admin nếu cần follow tiếp công việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi BD Admin ghi chú cho BD admin, ví dụ nào được nêu trong quy trình hoàn tất HĐ?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "ví dụ gửi thư điền mã vận đơn",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong phần thông tin công nợ, mục nào ghi nhận các lần công nợ trễ?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Các lần công nợ trễ",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong BD Ops, trạng thái phê duyệt nào cho phép tiếp tục xử lý nếu thông tin chưa đủ?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Chờ BD bổ sung thêm thông tin",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi BD Ops từ chối một Ticket, trạng thái nào được chọn?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Từ chối",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu khách hàng có cọc hoặc thanh toán trước, BD phải làm gì?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Nếu có thì dẫn link UNC",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi BD cần đính kèm xác nhận của khách hàng, tài liệu đính kèm phải ở định dạng nào?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "BD đính kèm bảng pdf về Email xác nhận chính thức từ Khách hàng, trong đó nêu rõ các thông tin đặt hàng (sản phẩm/dịch vụ, số lượng, giá trị, thời gian cung cấp)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu loại giấy tờ còn thiếu được chọn là “Khác”, BD phải ghi gì thêm?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Loại giấy tờ còn thiếu (khác): ghi rõ loại giấy tờ đó",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong thông tin hợp đồng, trạng thái “Đang draft” là một trong các lựa chọn nào?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Đang draft",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trạng thái Ticket nào luôn phải được chọn khi BD nhập thông tin?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_hoan_tat_HĐ_PLHĐ_ĐĐH.md",
+    "chunk": "Bắt đầu (luôn chọn bắt đầu)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi báo cáo không theo template, BD phải gửi email yêu cầu báo cáo tới địa chỉ nào để xin phê duyệt?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "BD gửi email yêu cầu báo cáo tới địa chỉ (cc Dept Head-anh Nam Bùi): data.support@urbox.vn để xin approve + cc KAM nắm thông tin.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Hình thức bàn giao báo cáo cho khách hàng là gì?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "Hình thức bàn giao: Link Superset kèm tài khoản truy cập.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Tên của Dept Head được CC trong email yêu cầu báo cáo là gì?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "anh Nam Bùi",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Bước nào KAM trao đổi và làm rõ thông tin request với BD, và thời gian thực hiện là bao nhiêu ngày làm việc?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "Bước 3: KAM trao đổi và làm rõ thông tin request với BD: 1 ngày làm việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Các sản phẩm nào thuộc nhóm được bàn giao theo dạng manual?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "Các sản phẩm thuộc nhóm Sản phẩm Voucher UrBox, bàn giao manual (Bàn giao file cho đầu mối, qua SMS cho end user, dưới dạng in ấn):",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai phải được CC trong email yêu cầu báo cáo đặc thù?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "CC Dept Head (anh Nam Bùi) và gửi email đến data.support@urbox.vn đối với các báo cáo đặc thù",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Top 10 thương hiệu đổi nhiều nhất được tính dựa trên tiêu chí nào?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "Top 10 thương hiệu đổi nhiều nhất (tính theo giá trị và lượt)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian chuẩn để KAM làm rõ thông tin yêu cầu là bao nhiêu ngày làm việc?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "Làm rõ thông tin: 01 ngày làm việc (KAM).",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai chịu trách nhiệm QC báo cáo trước khi bàn giao cho BD?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "KAM QC trước khi bàn giao báo cáo cho BD",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi nào BD nên trao đổi với KAM PIC dự án để xác định loại báo cáo cần cung cấp?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Huong_dan_quy_trinh_request_bao_cao_cho_KH.md",
+    "chunk": "BD có thể trao đổi với KAM PIC dự án trước để xác định loại báo cáo BD/Client cần là loại: THEO template hoặc KHÔNG THEO template.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Địa chỉ URL để truy cập quy trình phân quyền BD?",
+    "file": "20260305_BD_OPS_BD_Training_QuyTrinh_Phan_quyen_BD.md",
+    "chunk": "https://docs.google.com/spreadsheets/d/1NnGJxX02Uu-71aDVD3-7mtpgI9uKkikWTjReeM0jNRk",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là người chịu trách nhiệm chính (PIC) cho sản phẩm Voucher thương hiệu?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "PIC: KAM",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định nghĩa sản phẩm Voucher Điểm UP (Link giftcard, Link balance, …) là gì?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Định nghĩa sản phẩm: Số dư nằm trong thẻ sử dụng để đổi ra các Evoucher thương hiệu, quà tặng hiện vật, nạp điện thoại, thanh toán xăng dầu, quà booking trên link, app UrBox.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu đặt đơn Voucher Điểm UP trước 12 giờ trưa ngày N, thời gian bàn giao dự kiến là khi nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Order trước 12g trưa ngày N, bàn giao trước 18g ngày N",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu đặt đơn Voucher Điểm UP trước 18 giờ ngày N, thời gian bàn giao dự kiến là khi nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Order trước 18g ngày N , bàn giao trước 12g trưa ngày N+1",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Khi khách hàng thanh toán trả sau, quy trình bàn giao đơn hàng Voucher Điểm UP được thực hiện như thế nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Lưu ý: Thời gian bàn giao là gửi mail thông tin đến khách hàng. Trường hợp Khách hàng thanh toán trả sau, mail gửi thông tin thanh toán, khách hàng thanh toán, đơn hàng sẽ được bàn giao (tự động) sau đó",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong trường hợp sử dụng mailmerge, SLA phụ thuộc vào yếu tố nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Riêng trường hợp mailmerge: phụ thuộc số lượng (mỗi ngày được 1.000 mail)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định nghĩa sản phẩm Phiếu quà tặng giấy là gì?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Định nghĩa sản phẩm: Mã UB+16 số + barcode đi kèm có thể sử dụng tại NHIỀU Merchant, định dạng hiển thị trên giấy.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Định nghĩa sản phẩm \"Voucher thương hiệu\" là gì?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "Định nghĩa sản phẩm: Mã voucher do UrBox hoặc Merchant phát hành, đã xác định thương hiệu và mệnh giá của 1 Merchant, sử dụng tại Merchant để đổi dịch vụ / sản phẩm.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "SLA cho \"Voucher thương hiệu\" khi có sẵn kho và UrBox tự sinh code là bao nhiêu?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "SLA: 2 ngày làm việc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "SLA cho mẫu thiết kế (in theo thiết kế của khách hàng) của \"Voucher Điểm UP (Voucher giấy UrBox)\" là bao nhiêu?",
+    "file": "20260305_BD_OPS_BD_Training_ThamKhao_Bo_quy_chuan_ho_tro_khach_hang.md",
+    "chunk": "SLA: 4 ngày làm việc + số lượng ngày in tham khảo theo sheet 2",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời điểm xuất hóa đơn được quy định là ngày nào sau khi kết thúc kỳ đối soát?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "Thời điểm xuất hóa đơn là ngày T+1 khi kết thúc kỳ đối soát.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời điểm xuất hóa đơn được quy định dựa trên nghị định nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "Văn bản quy định thời điểm xuất hóa đơn theo nghị định 70/2025/ND_CP",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Số liệu xuất hóa đơn được lấy từ nguồn dữ liệu nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "Số liệu xuất hóa đơn dựa trên số liệu ghi nhận trên hệ thống của UrBox.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Nếu phát sinh chênh lệch đối soát sau thời điểm xuất hóa đơn, chênh lệch sẽ được điều chỉnh vào tài liệu nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "số liệu chênh lệch sẽ được điều chỉnh vào hóa đơn, biên lai đối soát",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Trong trường hợp sau ngày 12 hàng tháng, chênh lệch sẽ được điều chỉnh vào kỳ nào?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "điều chỉnh phần chênh lệch vào kỳ đối soát tiếp theo đối với sau ngày 12 hàng tháng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Ai là đơn vị thực hiện xuất hóa đơn thay thế cho hóa đơn đã xuất?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "UrBox thực hiện xuất hóa đơn thay thế cho hóa đơn đã xuất",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Link truy cập tài liệu liên quan tới thời điểm xuất hoá đơn?",
+    "file": "20260305_BD_OPS_BD_Training_ThongBao_Thoi_diem_xuat_hoa_don.md",
+    "chunk": "https://drive.google.com/file/d/16UwIkNXPYC5rwP9e3Y86cqMvnljqlCjV",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox Plus có bao nhiêu gói thuê bao?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "3 gói thuê bao",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox Plus có bao nhiêu địa điểm áp dụng ưu đãi trên toàn quốc?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "20,000+ điểm áp dụng trên toàn quốc",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian dùng thử của gói Gold là bao nhiêu ngày?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "(dùng thử 7 ngày)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Thời gian dùng thử của gói Silver là bao nhiêu ngày?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "(dùng thử 30 ngày)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Giá của gói thuê bao Silver là bao nhiêu?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "Silver: 10.000đ/người/tháng (dùng thử 30 ngày)",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Giá của gói thuê bao Platinum là bao nhiêu?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "Platinum: 79.000đ/người/tháng",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Quà tặng truyền thống thường gặp vấn đề gì theo UrBox Plus?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "Quà tặng truyền thống (hamper, hiện vật) thường không cá nhân hóa và khó đảm bảo người nhận thích.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox Plus được mô tả là loại giải pháp nào?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "UrBox Plus là gói phúc lợi số dạng subscription dành cho doanh nghiệp.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "UrBox Plus cung cấp bao nhiêu thương hiệu đối tác?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "600+ thương hiệu",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  },
+  {
+    "question": "Mục tiêu chính của UrBox Plus là gì?",
+    "file": "20260310_PRT_Thongtin_UrBox+.md",
+    "chunk": "Mục tiêu: hỗ trợ doanh nghiệp xây dựng chương trình Loyalty / Employee Benefits hiệu quả và tiết kiệm chi phí.",
+    "answer": "",
+    "evaluate": "",
+    "score": "",
+    "check": ""
+  }
+]

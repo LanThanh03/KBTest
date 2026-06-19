@@ -1,0 +1,1598 @@
+[
+  {
+    "id": "001",
+    "question": "Has your organization established an enterprise-wide IT security policy, with supporting procedures in place that set forth how your organization will identify and manage its IT security risks?"
+  },
+  {
+    "id": "002",
+    "question": "Does your organization review and update the Information Security Program and Policies annually?"
+  },
+  {
+    "id": "003",
+    "question": "If not annually, what is the frequency?"
+  },
+  {
+    "id": "004",
+    "question": "Does your organization's IT security policy apply to all of the organization's operating groups and entities, including subsidiaries, joint ventures and geographic regions?"
+  },
+  {
+    "id": "005",
+    "question": "Is your organization's IT security policy linked to other relevant Risk Management policies including Information Security, Business Continuity Management, Outsourcing, New Initiatives, and Change Management?"
+  },
+  {
+    "id": "006",
+    "question": "How are exceptions to the Information Security Policy and supporting Standards handled and are such non conformities reviewed periodically?"
+  },
+  {
+    "id": "007",
+    "question": "Describe how you review, update and then communicate those updates to your Information Security Policy to reflect significant changes to the organizational environment, business circumstances, or technical environment."
+  },
+  {
+    "id": "008",
+    "question": "Does your organization have a strategic and tactical IT security plan with defined roles, responsibilities, coordination of organizational entities and compliance that aligns with business strategy and outlines key initiatives and timelines?"
+  },
+  {
+    "id": "009",
+    "question": "Have the roles and responsibilities for IT Security been clearly defined within your IT security policy?"
+  },
+  {
+    "id": "010",
+    "question": "For each role, how are security responsibilities documented and maintained? (e.g., Security Officer (SO), Chief Information Security Officer (CISO), security operations, risk management, etc.)"
+  },
+  {
+    "id": "011",
+    "question": "Does a security management reporting mechanism exist that informs the board, business and IT management on the status of information security at your organization?"
+  },
+  {
+    "id": "012",
+    "question": "Do general, IT, and security organizational charts exist?"
+  },
+  {
+    "id": "013",
+    "question": "Do the organizational charts provide up-to-date, clear illustration of dedicated security functional roles?"
+  },
+  {
+    "id": "014",
+    "question": "Does your organization have an established IT Security risk management framework implemented on an enterprise-wide basis?"
+  },
+  {
+    "id": "015",
+    "question": "How are risks from the security risk assessment documented and managed? (e.g., Is there a centralized risk register? Are identified risks addressed with documented and approved risk treatment plans?)"
+  },
+  {
+    "id": "016",
+    "question": "How does your organization classify risk? (e.g., What criteria (e.g. likelihood, impact) form the foundation of risk assessments in your organization?)"
+  },
+  {
+    "id": "017",
+    "question": "Describe your organization's cybersecurity risk assessment program to identify, categorize, and prioritize security risks.\nPlease describe the following components of the assessment and remediation process:\n- Scope, extent, and frequency of the assessment\n-  Security frameworks driving assessment criteria\n-  Teams responsible for conducting the assessments\n-  Scope of the assessment (content of the assessment and coverage of the business)\n-  Analysis conducted to prioritize risks\n- Approach to remediation of identified risks\n- Expected timelines for risk remediation"
+  },
+  {
+    "id": "018",
+    "question": "Does your organization conduct internal audits of information security controls?"
+  },
+  {
+    "id": "019",
+    "question": "Please provide the frequency of the audits, along with the date of the last completed report."
+  },
+  {
+    "id": "020",
+    "question": "Is there a cross-organizational committee that meets regularly on cybersecurity issues?"
+  },
+  {
+    "id": "021",
+    "question": "How does your organization ensure compliance with legislative requirements of jurisdictions where you operate as those related to data residency and protection of privacy?"
+  },
+  {
+    "id": "022",
+    "question": "If exceptions are noted on the external audit (SOC2 Type II, etc.), what is the company's process for remediating the exceptions or acting on the management responses?"
+  },
+  {
+    "id": "023",
+    "question": "Does your organization maintain an inventory of assets (both hardware and software) that includes tagging/labeling of assets, asset ownership, and asset criticality?"
+  },
+  {
+    "id": "024",
+    "question": "Does your organization have a process in place to review asset inventories at least annually to verify ownership, classification, and criticality?"
+  },
+  {
+    "id": "025",
+    "question": "Does your organization have an (Technology) Acceptable Use Policy for employees, contractors and third party personnel?"
+  },
+  {
+    "id": "026",
+    "question": "Are employees, contractors and third parties required to return assets (laptop, desktop, PDA, cell phones, access cards, tokens, smart cards, keys, proprietary documentation) upon termination?"
+  },
+  {
+    "id": "027",
+    "question": "Is there a policy governing removable media including hard drives, backup tapes, CD/DVD, memory sticks, etc.?"
+  },
+  {
+    "id": "028",
+    "question": "Are USB ports locked down so information cannot be transferred to removable media?"
+  },
+  {
+    "id": "029",
+    "question": "Describe how your organization securely handles, transfers, stores, and disposes both removable media (e.g., Hard drives, CD/DVD, memory sticks, etc.) and printed material."
+  },
+  {
+    "id": "030",
+    "question": "Does equipment slated for disposal or reuse (recycle, transferred, sold, returned) have its activity logged and tracked (including certificates of destruction)?"
+  },
+  {
+    "id": "031",
+    "question": "How is media in transport protected against unauthorised access, misuse or corruption, and damage?\nKey considerations:\ni. Is transport facilitated by an authorized courier?\nii. Is tracking of assets in-transit performed to ensure successful transfers?\niii. Are assets encrypted at the hardware level when in-transit?\niv. Are assets in-transit sufficiently protected against overheating and excess moisture?"
+  },
+  {
+    "id": "032",
+    "question": "Does your enterprise have a Business Continuity Program?"
+  },
+  {
+    "id": "033",
+    "question": "Is there a segregation of duties in business continuity plan(s) and exercise(s) between the person creating or updating plan(s) and conducting exercises and the person approving the plan or signing off on exercise results?"
+  },
+  {
+    "id": "034",
+    "question": "What is the maximum allowable downtime (MAD) documented for the Services provided/to be provided?"
+  },
+  {
+    "id": "035",
+    "question": "Does your Business Continuity program include a testing program?"
+  },
+  {
+    "id": "036",
+    "question": "What is the date of your most recent BC exercise pertaining to the services provided? If in progress, please provide the date the final report is expected to be completed."
+  },
+  {
+    "id": "037",
+    "question": "What were the results of your most recent test:"
+  },
+  {
+    "id": "038",
+    "question": "What was the Recovery Time Actual (RTA) of this test?"
+  },
+  {
+    "id": "039",
+    "question": "If you are using alternate site, Please provide the location or region of your primary and alternate sites."
+  },
+  {
+    "id": "040",
+    "question": "Do you have sufficient work from home capabilities to maintain the service(s) being reviewed uninterrupted should employing your work from home strategy be necessary?"
+  },
+  {
+    "id": "041",
+    "question": "What percentage of your staff have work from home capabilities?"
+  },
+  {
+    "id": "042",
+    "question": "Does your organization have a policy on the use of encryption, including cryptographic authentication and integrity controls such as digital signatures and message authentication codes, and cryptographic key management?"
+  },
+  {
+    "id": "043",
+    "question": "What protocol(s) does your organization use to encrypt? Please list or explain."
+  },
+  {
+    "id": "044",
+    "question": "What is the name and version of the encryption software?"
+  },
+  {
+    "id": "045",
+    "question": "Describe your encryption key management processes to securely manage keys throughout their lifecycle (generation, transmission, storage, rotation, disposal) and key management solutions used."
+  },
+  {
+    "id": "046",
+    "question": "Are there documented plans or procedures for cryptographic key owners to handle compromised keys and revoke and/or rotate the keys on an emergency basis?"
+  },
+  {
+    "id": "047",
+    "question": "Are there documented plans or procedures for key rotation?"
+  },
+  {
+    "id": "048",
+    "question": "Are there procedures for protection from key loss and corruption?"
+  },
+  {
+    "id": "049",
+    "question": "Is there an access control policy implemented to limit access to only parties authorized by the key owner?"
+  },
+  {
+    "id": "050",
+    "question": "Does your disaster recovery and business continuity plans account for lost or corrupted cryptographic keys?"
+  },
+  {
+    "id": "051",
+    "question": "Are your organization's encryption keys stored separately?"
+  },
+  {
+    "id": "052",
+    "question": "Is Segregation of Duties implemented where keys protecting more than 10 GB of highly confidential Manulife data is stored such that two or more persons are required to access the key, using methods such as dual knowledge, split custody or access controls?"
+  },
+  {
+    "id": "053",
+    "question": "Are Certificate Authority (CA) used to trust a digital certificate and confirm the key lifecycle?"
+  },
+  {
+    "id": "054",
+    "question": "Are Certificate Authority signing privilege reviewed annually by the CA root key owner?"
+  },
+  {
+    "id": "055",
+    "question": "Where certificate authority cannot be used, are there compensating controls that the individual establishing the trust can apply?"
+  },
+  {
+    "id": "056",
+    "question": "Are self-signed certificates utilized in providing services to Manulife/John Hancock?"
+  },
+  {
+    "id": "057",
+    "question": "Are production certificates, utilized in providing services to Manulife/John Hancock, signed by an approved certificate authority (CA) with the support of key revocation functionality?"
+  },
+  {
+    "id": "058",
+    "question": "Does your organization Encrypt data In Transit over internal Networks?"
+  },
+  {
+    "id": "059",
+    "question": "Does your organization Encrypt data In Transit over external Networks?"
+  },
+  {
+    "id": "060",
+    "question": "What is the encryption algorithm and key strength used?"
+  },
+  {
+    "id": "061",
+    "question": "Does your organization have a team responsible to ensure that all encryption or other cryptographic techniques must use the approved algorithm (AES 256)?"
+  },
+  {
+    "id": "062",
+    "question": "Are all data in-transit to or from, or at-rest on a mobile devices, workstations and any other in-scope end user devices encrypted?"
+  },
+  {
+    "id": "063",
+    "question": "Do laptop computers have full disk encryption applied?"
+  },
+  {
+    "id": "064",
+    "question": "Is your staff able to transfer information to removable media unencrypted?"
+  },
+  {
+    "id": "065",
+    "question": "Does your organization require emails / instant messages containing Manulife/John Hancock data to be encrypted?"
+  },
+  {
+    "id": "066",
+    "question": "Does your organization use any process or solutions to encrypt data at rest at the data, file, field, column, or volume-level?\nPlease describe the process and solutions in place to encrypt Manulife/JH data at rest.\nie. data owner encrypts data in transit and at rest based on data classification and approved encryption methods."
+  },
+  {
+    "id": "067",
+    "question": "If Manulife/John Hancock data is backed up or archived, are the databases or tapes supporting backups encrypted in transit and at rest?\nIf so, please provide a description of the process, solution, and encryption algorithm strength.\nie. the (System/Information Owner) ensures backups containing confidential and highly confidential data is encrypted during transport and at rest. In the event rest encryption cannot be applied additional controls are in place, including access control and alerting when the data is accessed for any reason."
+  },
+  {
+    "id": "068",
+    "question": "Are the services provided to Manulife/John Hancock hosted on a third party cloud provider?"
+  },
+  {
+    "id": "069",
+    "question": "Who is the cloud provider?"
+  },
+  {
+    "id": "070",
+    "question": "Is Manulife/John Hancock data hosted on a third party cloud provider?"
+  },
+  {
+    "id": "071",
+    "question": "Does your organization have a Cloud Security Strategy that includes regulations for data sovereignty?"
+  },
+  {
+    "id": "072",
+    "question": "If a SAAS solution, does your organization have a documented pre-production testing process? Briefly explain how pre-production testing is accomplished and how Manulife is / will be involved in this process."
+  },
+  {
+    "id": "073",
+    "question": "Briefly explain how pre-production testing is accomplished and how Manulife/John Hancock is / will be involved in this process."
+  },
+  {
+    "id": "074",
+    "question": "Does your organization conduct network penetration tests of its cloud service infrastructure regularly as prescribed by industry practices and guidance?"
+  },
+  {
+    "id": "075",
+    "question": "Are penetration testing engagements reviewed and approved by Information Risk Management and the Business, Application, System or Platform Owner?"
+  },
+  {
+    "id": "076",
+    "question": "Are your subcontractors engaged in hosting, storing, or processing Manulife/John Hancock' data as part of cloud deployment services?"
+  },
+  {
+    "id": "077",
+    "question": "Please specify the subcontractors' location(s)."
+  },
+  {
+    "id": "078",
+    "question": "What type of cloud-solution will be used to process Manulife/John Hancock data (e.g., SAAS, PAAS, IAAS)?"
+  },
+  {
+    "id": "079",
+    "question": "Please briefly describe the solution and how data will interact with the solution."
+  },
+  {
+    "id": "080",
+    "question": "Briefly describe what type of environment the cloud solution will process in (e.g., Private, Public, Community or Hybrid)."
+  },
+  {
+    "id": "081",
+    "question": "Is user provisioning handled by your organization (as opposed to a third party)?"
+  },
+  {
+    "id": "082",
+    "question": "Please explain how the user provisioning for sourced/cloud services are accomplished."
+  },
+  {
+    "id": "083",
+    "question": "Are tenants isolated from each other within the cloud service?"
+  },
+  {
+    "id": "084",
+    "question": "Are cryptographic controls in place to protect system information in transit and at rest, to ensure the confidentiality and integrity of the data?"
+  },
+  {
+    "id": "085",
+    "question": "Does the data owner encrypt data in transit and at rest based on data classification and approved encryption methods?"
+  },
+  {
+    "id": "086",
+    "question": "Please describe the metrics that are / will be available to Manulife/John Hancock to monitor the security health of the cloud solution(s) managing Manulife data?"
+  },
+  {
+    "id": "087",
+    "question": "Does your enterprise have a Disaster Recovery Program with policies and standards, roles and responsibilities, and documented and approved disaster recovery plan(s) which define in-scope systems, prioritization of systems, recovery objectives, key stakeholders, and detailed recovery procedures for the resumption of critical business processes that is reviewed and updated at least annually?"
+  },
+  {
+    "id": "088",
+    "question": "Is there a segregation of duties in disaster recovery plan(s) and exercise(s) between the person creating or updating plan(s) and conducting exercises and the person approving the plan or signing off on exercise results?"
+  },
+  {
+    "id": "089",
+    "question": "What is the documented recovery time objective (RTO) for the reviewed service?"
+  },
+  {
+    "id": "090",
+    "question": "Does your Disaster Recovery program include a testing program?"
+  },
+  {
+    "id": "091",
+    "question": "Which strategies do you test?"
+  },
+  {
+    "id": "092",
+    "question": "What is the date of your most recent Disaster Recovery exercise?"
+  },
+  {
+    "id": "093",
+    "question": "Which strategies were tested?"
+  },
+  {
+    "id": "094",
+    "question": "What was the recovery time actual (RTA) of your most recent test?"
+  },
+  {
+    "id": "095",
+    "question": "What were the results of your most recent test:"
+  },
+  {
+    "id": "096",
+    "question": "What was the recovery point actual (RPA) of your most recent test?"
+  },
+  {
+    "id": "097",
+    "question": "Separate from data replication solutions, Are backups created regularly, encrypted, and stored in an offsite location?"
+  },
+  {
+    "id": "098",
+    "question": "How frequently is it being sent off site"
+  },
+  {
+    "id": "099",
+    "question": "What is the documented recovery point objective (RPO) for the reviewed service?"
+  },
+  {
+    "id": "100",
+    "question": "Does your Disaster Recovery strategy involve the use of an alternate location?"
+  },
+  {
+    "id": "101",
+    "question": "Please provide the location or region of your primary and alternate site."
+  },
+  {
+    "id": "102",
+    "question": "What is the distance between your primary and alternate site?"
+  },
+  {
+    "id": "103",
+    "question": "When last did you operate out of the alternate site(s)?"
+  },
+  {
+    "id": "104",
+    "question": "For how long?"
+  },
+  {
+    "id": "105",
+    "question": "Does the service being reviewed employ cloud services?"
+  },
+  {
+    "id": "106",
+    "question": "What type of cloud services are employed?"
+  },
+  {
+    "id": "107",
+    "question": "Who is your cloud service provider?"
+  },
+  {
+    "id": "108",
+    "question": "Is there a Human Resource policy approved by management, communicated to constituents and an owner to maintain and review?"
+  },
+  {
+    "id": "109",
+    "question": "Does your organization conduct employee screening (e.g., background checks or equivalent process based on country-specific protocols) on all candidates for employment, contractors, and third party personnel?"
+  },
+  {
+    "id": "110",
+    "question": "Describe items being checked and for whom. (e.g., criminal records, credit history, identity, professional qualifications, work history, business references, etc)."
+  },
+  {
+    "id": "111",
+    "question": "What is the employee screening (e.g., background checks or equivalent process based on country-specific protocols) frequency for employees, subcontractors or contingent workers?"
+  },
+  {
+    "id": "112",
+    "question": "Are there exceptions to the screening requirement, e.g. when a former employee is returning from a break in service?"
+  },
+  {
+    "id": "113",
+    "question": "Please describe the exception scenarios."
+  },
+  {
+    "id": "114",
+    "question": "Does your organization have an ongoing security awareness program?"
+  },
+  {
+    "id": "115",
+    "question": "Are the effectiveness of security awareness programs and compliance with security policies and standards monitored?"
+  },
+  {
+    "id": "116",
+    "question": "Please describe how this is measured and what the current effectiveness ratings"
+  },
+  {
+    "id": "117",
+    "question": "Describe the security awareness training that you provide to employees, and when relevant, contractors and 3rd party personnel?"
+  },
+  {
+    "id": "118",
+    "question": "Who is trained and with what frequency (e.g., employees, contractors, and third parties)?"
+  },
+  {
+    "id": "119",
+    "question": "Are phishing email tests conducted as part of the Security Awareness Training/Program?"
+  },
+  {
+    "id": "120",
+    "question": "Does your organization have a formalized plan to provide ongoing technical training to cyber security specialists?"
+  },
+  {
+    "id": "121",
+    "question": "Does your organization train employees and contractors to avoid potential conflicts of interest that may adversely influence business relationships?"
+  },
+  {
+    "id": "122",
+    "question": "Does your organization maintain and disseminate a code of conduct/ethics and employee handbook?"
+  },
+  {
+    "id": "123",
+    "question": "Is a formal disciplinary or sanction policy established for employees and subcontractors / agents who have violated security policies and procedures?"
+  },
+  {
+    "id": "124",
+    "question": "Do your policies and procedures state what actions might be taken in the event that an employee or subcontractors / agents violates a policy?"
+  },
+  {
+    "id": "125",
+    "question": "Are employees, contractors, consultants and other third parties required to acknowledge all security policies and standards in writing on commencement of work and annually?"
+  },
+  {
+    "id": "126",
+    "question": "Does your organization require all candidates for employment, contractors and third-party personnel to sign Non-disclosure agreements and Confidentiality agreements that protect your customers? confidential information?"
+  },
+  {
+    "id": "127",
+    "question": "Does your organization have a documented data classification and data handling standard in place as part of your security policy and standards?"
+  },
+  {
+    "id": "128",
+    "question": "Describe how your organization classifies information (i.e. based on its value, legal requirements, sensitivity, or criticality to the organization) and gives employees direction on how information in each classification is to be handled."
+  },
+  {
+    "id": "129",
+    "question": "Does your organization have a data classification retention program that identifies the data types that require additional management and governance?"
+  },
+  {
+    "id": "130",
+    "question": "If yes, does the program address the retention of personally identifiable information (PII)?"
+  },
+  {
+    "id": "131",
+    "question": "Has your organization assigned owners to all assets storing, processing or accessing Manulife/John Hancock information?"
+  },
+  {
+    "id": "132",
+    "question": "Does your organization have documented security incident response policies, procedures, and plans with defined purpose, scope, roles, responsibilities to identify, escalate, and track security incidents from identification to resolution?"
+  },
+  {
+    "id": "133",
+    "question": "How often is the incident response plan reviewed and updated?"
+  },
+  {
+    "id": "134",
+    "question": "How often are the key contacts within the plan updated?"
+  },
+  {
+    "id": "135",
+    "question": "Does your organization have annual testing of the procedures for Incident Response plan?"
+  },
+  {
+    "id": "136",
+    "question": "Please explain why the testing of the procedures for Incident Response plan is not annually."
+  },
+  {
+    "id": "137",
+    "question": "Does your incident response plan comply with industry standards for legally admissible chain-of-custody management processes & controls?"
+  },
+  {
+    "id": "138",
+    "question": "What is your organization's process and timeframe to report to Manulife/John Hancock any security or other event that creates reasonable suspicion of: (a) unauthorized access to any Manulife/John Hancock data or processing environment, (b) misappropriation or alteration of any Manulife/John Hancock data, or (c) theft or loss of Manulife/John Hancock data?"
+  },
+  {
+    "id": "139",
+    "question": "Does your organization have an event reporting mechanism to support the reporting action, and to list all necessary actions in case of an information security event?"
+  },
+  {
+    "id": "140",
+    "question": "Is there a process for assessing and executing client and third party notification requirements (legal, regulatory and contractual)?"
+  },
+  {
+    "id": "141",
+    "question": "Is there a defined feedback process to ensure those reporting information security events are notified of the results after the issue has been dealt with and closed?"
+  },
+  {
+    "id": "142",
+    "question": "Is there notification to organizations involved in the supply chain?"
+  },
+  {
+    "id": "143",
+    "question": "Do you regularly receive cyber threat and cyber vulnerability alerts from vendors and other organizations such as US-CERT, HiTrust, or CCIRC?"
+  },
+  {
+    "id": "144",
+    "question": "Has your organization had a data breach or security incident within the last 12 months?"
+  },
+  {
+    "id": "145",
+    "question": "Is there a formal disciplinary process for dealing with employees, contractors and third party personnel who commit a security breach?"
+  },
+  {
+    "id": "146",
+    "question": "Are there defined Escalation procedure?"
+  },
+  {
+    "id": "147",
+    "question": "Does your organization have a centrally managed group of cyber security specialists that is responsible for threat intelligence, threat management and incident response?"
+  },
+  {
+    "id": "148",
+    "question": "Are there defined criteria for consistently classifying security incidents?"
+  },
+  {
+    "id": "149",
+    "question": "How are events/incidents classified?"
+  },
+  {
+    "id": "150",
+    "question": "Are all employees trained on how to identify and report incidents through proper channels?\na. incident response training be consistent with assigned roles and responsibilities\n b. incident response training when required by information system changes"
+  },
+  {
+    "id": "151",
+    "question": "Does your organization use external parties to support the handling of security incidents (e.g., forensics analysis, external communications, external legal advice)?"
+  },
+  {
+    "id": "152",
+    "question": "Does the information contained within your organization's Operating System and application logs support incident investigation, including successful and failed login attempts and changes to sensitive configuration settings and files?"
+  },
+  {
+    "id": "153",
+    "question": "How do you ingest that information and how does it trigger actions and remediation?"
+  },
+  {
+    "id": "154",
+    "question": "Is your organization able to rapidly and remotely isolate, contain, and shut down compromised operations?"
+  },
+  {
+    "id": "155",
+    "question": "Does the Incident Response Plan include a postmortem with root cause analysis and remediation plan?"
+  },
+  {
+    "id": "156",
+    "question": "Does your organization document security incident response lessons learned to establish consistent response activities for common security incidents?"
+  },
+  {
+    "id": "157",
+    "question": "In the event of an incident, will your organization share the following post-mortem Incident details?\ni. Findings\nii. Root cause \niii. Impacted systems and data (assets and volume)\niv. Recovery and mitigation plans"
+  },
+  {
+    "id": "158",
+    "question": "Does your organization allow access to JH/Manulife data from devices (laptops, tablets and phones)?"
+  },
+  {
+    "id": "159",
+    "question": "What network security controls are in place to ensure data in-transit through the network is secure and reliable?"
+  },
+  {
+    "id": "160",
+    "question": "What governing policies are established and implemented that ensures only authorized software is installed in the environment? (ie. whitelisting, blacklisting)"
+  },
+  {
+    "id": "161",
+    "question": "Are internet access and web content, from all network zones, inspected at all times through a web control filtering solution?"
+  },
+  {
+    "id": "162",
+    "question": "Is network traffic management designed and configured to restrict unauthorized traffic access to and between security zones/subzones?"
+  },
+  {
+    "id": "163",
+    "question": "Are access rules allowing cross zone traffic explicitly approved by your network team?"
+  },
+  {
+    "id": "164",
+    "question": "Are network security controls in place to ensure the information that travels through the network is secure and reliable?"
+  },
+  {
+    "id": "165",
+    "question": "Has your organization implemented network boundary monitoring and protection?"
+  },
+  {
+    "id": "166",
+    "question": "Does your organization ensure that the connecting end-point device is isolated from the device's source network once the connection to your organization's network is established, and automated checks (e.g. Network Access Control solutions) are in place for managed devices to ensure that prior to granting access to your organization's network, the remote access device meets the following criteria:\n- Approved endpoint protection software (e.g. antivirus, antimalware); not older than 7 days\n- Hard disk encryption \n- Current remote device operating system patches; not older than 30 days\n- Active and current client certificates."
+  },
+  {
+    "id": "167",
+    "question": "Does your organization's network infrastructure have multiple layers of defense (e.g. cloud based, ISP, on premise) to mitigate against attacks?"
+  },
+  {
+    "id": "168",
+    "question": "What processes or solutions does your organization use to detect and mitigate the impact of Distributed Denial Of Service attacks (ie. Publicly available DNS infrastructures are automatically configured to detect DNS DoS, exploits, and cache poisoning, (upon identification) )?"
+  },
+  {
+    "id": "169",
+    "question": "Is there a Company issued mobile device security policy/plan?"
+  },
+  {
+    "id": "170",
+    "question": "Does your organization own the mobile devices?"
+  },
+  {
+    "id": "171",
+    "question": "If a mobile device management (MDM) solution is in place, does your organization monitor for external connections that are not managed by the MDM?"
+  },
+  {
+    "id": "172",
+    "question": "Are Intrusion Detection or Intrusion Prevention Solution/System (IDS/IPS) deployed and (automatically configured) to identify and log attacks against wireless networks deployed in the environment and:\n- detect and prevent rogue APs in real time\n- automatically prevent connections to \"evil twin\"  APs \n- misconfigure APs such as private SSIDs without encryption"
+  },
+  {
+    "id": "173",
+    "question": "If signature-based, how frequent are signatures updated on IDS/IPS sensors?"
+  },
+  {
+    "id": "174",
+    "question": "Are Web connection alerts inspected (on an exception basis) by the network team within the (system of record) for data loss protection (DLP) and malware protection?"
+  },
+  {
+    "id": "175",
+    "question": "Where are firewalls (physical or virtual) deployed across the network architecture?"
+  },
+  {
+    "id": "176",
+    "question": "Are they deployed on all externally facing connections?"
+  },
+  {
+    "id": "177",
+    "question": "How frequently does your organization conduct firewall reviews to address the accuracy and relevance of firewall rules?"
+  },
+  {
+    "id": "178",
+    "question": "Does your organization implement externally facing network segments, or demilitarized zones (DMZs), for its internet facing systems to limit external connections to secure zones containing Manulife/John Hancock data?"
+  },
+  {
+    "id": "179",
+    "question": "Is access to the network perimeter and remote access to the network restricted to designated personnel?"
+  },
+  {
+    "id": "180",
+    "question": "Is network activity logged and monitored by a security team or security operations center?"
+  },
+  {
+    "id": "181",
+    "question": "Does your organization's external DNS and Remote Platform Owner periodically define and review a list of important events that represent attack, compromise or abusive behavior, within the system?"
+  },
+  {
+    "id": "182",
+    "question": "Is your organization's network configured to automatically detect and block unauthorized network access (i.e. including wired, wireless & remote access)?"
+  },
+  {
+    "id": "183",
+    "question": "Is an information security management system defined, maintained and monitored to ensure the privacy and security of assets? ie. the information owner must approve (within a system of record) the transfer of confidential or highly confidential information to a non-production system, along with the masking technique to be used, prior to any masking or transfer of the information."
+  },
+  {
+    "id": "184",
+    "question": "How does your organization ensure that Internal, Confidential, or Highly Confidential Information is not stored in demilitarized zones (DMZs)?"
+  },
+  {
+    "id": "185",
+    "question": "Does your organization allow and have a BYOD (permitting employees to bring personal devices and use the devices to access Manulife/John Hancock data) policy/plan?"
+  },
+  {
+    "id": "186",
+    "question": "Has your organization implemented processes and tools to secure mobile devices and wireless networks?"
+  },
+  {
+    "id": "187",
+    "question": "Is VPN used to access into network from these devices?"
+  },
+  {
+    "id": "188",
+    "question": "Does your organization document, maintain and review network diagrams annually?"
+  },
+  {
+    "id": "189",
+    "question": "Does your organization enforce the use of WPA2 wireless encryption?"
+  },
+  {
+    "id": "190",
+    "question": "Is the guest wireless network segmented from the corporate and production environments where Manulife/John Hancock data is stored?"
+  },
+  {
+    "id": "191",
+    "question": "Do policies and procedures describe permissible secure methods for receiving and transmitting client data into and outside of your organization (e.g., email, secure file transfer protocol (SFTP)) including use of encryption?"
+  },
+  {
+    "id": "192",
+    "question": "Are physical and environmental security policy(ies) and procedures documented, approved, maintained, and communicated to all employees and relevant third parties?"
+  },
+  {
+    "id": "193",
+    "question": "Does your organization enforce a clear desk policy where networks are accessed and/or Manulife/John Hancock data is processed or stored?"
+  },
+  {
+    "id": "194",
+    "question": "Do you secure all documents that contain Manulife/John Hancock data?"
+  },
+  {
+    "id": "195",
+    "question": "Do you have employees or consultants who work from a remote location or from their home office?"
+  },
+  {
+    "id": "196",
+    "question": "What controls have you implemented to ensure that Organization Information is not saved on a home office PC, printed on a home office printer, or copied to home office external device (e.g. drive/memory stick/CD/DVDs)?"
+  },
+  {
+    "id": "197",
+    "question": "Do remote staff sign agreements to secure their home office against unauthorized access?"
+  },
+  {
+    "id": "198",
+    "question": "Identify the location of the data center where Manulife/John Hancock Information is or will be stored."
+  },
+  {
+    "id": "199",
+    "question": "Describe the physical security controls of that data center. e.g., security guards, cameras, access control system passcards, etc."
+  },
+  {
+    "id": "200",
+    "question": "Do locations where Manulife/John Hancock data is accessed (including designated bays, offices, any exterior entrance, and sensitive areas) have an automated Access Management System?"
+  },
+  {
+    "id": "201",
+    "question": "Are all requests for cardkey access approved by appropriate individuals?"
+  },
+  {
+    "id": "202",
+    "question": "Is access to facilities logged and access to restricted areas periodically reviewed?"
+  },
+  {
+    "id": "203",
+    "question": "Upon lost or stolen access card/key, is reporting required?"
+  },
+  {
+    "id": "204",
+    "question": "Is the data center and all office entrances where Manulife/John Hancock data is stored or processes monitored by security cameras 24 x 7 with a feed to a central location and DVD/DVR/Cloud-based recording with backup for at least 90 days?"
+  },
+  {
+    "id": "205",
+    "question": "Does your organization have a physical security plan that covers internal and external threats to the site?"
+  },
+  {
+    "id": "206",
+    "question": "Is it reviewed and updated at least on an annual basis?"
+  },
+  {
+    "id": "207",
+    "question": "Are there alternate sources of power (e.g., uninterruptible power supply, generators) provided to the desktops and the network equipment required to carry out Manulife/John Hancock work?"
+  },
+  {
+    "id": "208",
+    "question": "Is the equipment installed for power redundancy maintained in accordance with the defined procedures and schedules?"
+  },
+  {
+    "id": "209",
+    "question": "Are there adequate smoke/fire detection and suppression mechanisms implemented in the work area and the network room that are monitored on a periodic basis for errors and corrective actions are taken immediately?"
+  },
+  {
+    "id": "210",
+    "question": "Are visitor management procedures defined, documented, and implemented?"
+  },
+  {
+    "id": "211",
+    "question": "Are climate controls in place in the data center or server room to manage air flow, humidity, temperature, and HVAC and protect IT assets from environmental hazards?"
+  },
+  {
+    "id": "212",
+    "question": "Are identification cards visibly displayed at all times while on the premises?"
+  },
+  {
+    "id": "213",
+    "question": "Are visitor identification cards easily distinguishable from employee or subcontractor/agent identification cards?"
+  },
+  {
+    "id": "214",
+    "question": "Is there a loading dock at the facility?"
+  },
+  {
+    "id": "215",
+    "question": "Is there a Security guard or CCTV at each point of entry?"
+  },
+  {
+    "id": "216",
+    "question": "Are access points such as delivery and loading areas and other points where unauthorized persons may enter the premises controlled and isolated from information processing facilities to avoid unauthorized access?"
+  },
+  {
+    "id": "217",
+    "question": "Does your organization perform in-house development on any systems where Manulife/John Hancock data will be processed?"
+  },
+  {
+    "id": "218",
+    "question": "Does your organization have a version control management process to restrict changes to the production environment?"
+  },
+  {
+    "id": "219",
+    "question": "Is the user access to the version control system approved by the System Owner/Application Owner prior to access being provisioned?"
+  },
+  {
+    "id": "220",
+    "question": "How frequently is a review performed to identify any inappropriate access within the version control system?"
+  },
+  {
+    "id": "221",
+    "question": "Is production data masked or desensitised when used in non-production environments?"
+  },
+  {
+    "id": "222",
+    "question": "Are controls in place to prevent unauthorized access to systems, applications and program source code to ensure development of software and systems is managed throughout their lifecycle?"
+  },
+  {
+    "id": "223",
+    "question": "As part of application functionality testing, do development teams document the results of their testing within the system of record and ensure application specific security controls are functioning as designed, and that critical, high and medium issues are identified and remediated prior to moving to production?"
+  },
+  {
+    "id": "224",
+    "question": "Does your organization maintain a formal Systems Development Life Cycle (SDLC) methodology that governs the development, acquisition, implementation, and maintenance of information systems, related technology, and infrastructure?"
+  },
+  {
+    "id": "225",
+    "question": "In the design of projects or major changes, does your organization conduct security architecture reviews of threat modeling exercises to identify new risks that a system may introduce to the environment?"
+  },
+  {
+    "id": "226",
+    "question": "For application development, are security code reviews conducted to identify malicious code or code flaws?\na. Are these reviews conducted manually or are they automated (dynamic code scanning and static code scanning) by a solution? \nb. What is the process of remediating any findings resulting from these code reviews?"
+  },
+  {
+    "id": "227",
+    "question": "Are these reviews conducted manually or are they automated (dynamic code scanning and static code scanning) by a solution?"
+  },
+  {
+    "id": "228",
+    "question": "What is the process of remediating any findings resulting from these code reviews?"
+  },
+  {
+    "id": "229",
+    "question": "Are all development and testing activities conducted within a non-production environment that is logically or physically segregated from production?"
+  },
+  {
+    "id": "230",
+    "question": "Who is responsible for deploying projects or changes to production?"
+  },
+  {
+    "id": "231",
+    "question": "Is security testing (e.g., vulnerability scanning, application penetration testing, configuration reviews), conducted on all projects and major changes prior to deployment?"
+  },
+  {
+    "id": "232",
+    "question": "Is access to source code libraries restricted to personnel who have a strict business need?"
+  },
+  {
+    "id": "233",
+    "question": "Are version control histories enabled to allow for rollback capabilities?"
+  },
+  {
+    "id": "234",
+    "question": "Do Application owners review access to program source code?"
+  },
+  {
+    "id": "235",
+    "question": "How frequently are reviews of program source code performed?"
+  },
+  {
+    "id": "236",
+    "question": "Is there a change management policy/procedure in place?"
+  },
+  {
+    "id": "237",
+    "question": "Does your organization follow a formal change and release management process for security configuration management for all network hardware and software assets on its networks?"
+  },
+  {
+    "id": "238",
+    "question": "Is there an emergency change procedure in place for when required?"
+  },
+  {
+    "id": "239",
+    "question": "Is there a process in place to migrate from testing and eventually to production?"
+  },
+  {
+    "id": "240",
+    "question": "Are users who develop changes different from users who migrate to production?"
+  },
+  {
+    "id": "241",
+    "question": "Are back-out plans documented as part of change management procedures?"
+  },
+  {
+    "id": "242",
+    "question": "Does or will your subcontractor have access to your organization's systems?"
+  },
+  {
+    "id": "243",
+    "question": "Please provide the name(s) of your organization's system(s) your subcontractor(s) have or will have access to."
+  },
+  {
+    "id": "244",
+    "question": "For what business purpose will your subcontractor have access to the system(s)?"
+  },
+  {
+    "id": "245",
+    "question": "How does the subcontractor access the system(s)?"
+  },
+  {
+    "id": "246",
+    "question": "How does the subcontractor get the approval and user privilege to access the system(s)?"
+  },
+  {
+    "id": "247",
+    "question": "Is there a defined third party termination process in place to govern the deprovisioning of third parties / subcontractors?"
+  },
+  {
+    "id": "248",
+    "question": "Are your organization's third parties / subcontractors required to report data breaches or any other security incidents related to Manulife/John Hancock data to your organization?"
+  },
+  {
+    "id": "249",
+    "question": "What's the incident notification timeframe?"
+  },
+  {
+    "id": "250",
+    "question": "What information is collected about these incidents (e.g., the extent, severity, etc.)"
+  },
+  {
+    "id": "251",
+    "question": "Are Subcontractors included in BCP exercises?"
+  },
+  {
+    "id": "252",
+    "question": "If so, is analysis performed to determine the maximum allowable downtime?"
+  },
+  {
+    "id": "253",
+    "question": "Do your third parties allow your organization to monitor and assess adherence to contractual requirements (right to audit), including information security controls, making relevant documentation, reports, and/or evidence available for review upon request?"
+  },
+  {
+    "id": "254",
+    "question": "Is Manulife data being sent to or shared with your third party subcontractor(s)?"
+  },
+  {
+    "id": "255",
+    "question": "Please describe all Manulife/John Hancock data elements the third party will have access to, process or host (including for support purposes) at any point in time (including records that are still subject to regulatory retention periods)."
+  },
+  {
+    "id": "256",
+    "question": "Are there any activities (e.g., systems/applications/processes) that handle Organization Information hosted or developed at a third party?"
+  },
+  {
+    "id": "257",
+    "question": "Besides email, do you use other means to exchange our data/information over the Internet with other third parties?"
+  },
+  {
+    "id": "258",
+    "question": "Please describe the Methodology, tools, protocols and/or applications used (e.g., Web Portal, FTP, Web Services, etc)."
+  },
+  {
+    "id": "259",
+    "question": "Please describe the encryption technology used to protect such information including algorithm and key strength."
+  },
+  {
+    "id": "260",
+    "question": "If HTTPS is used, indicate protocols supported and whether older/insecure versions have been disabled (e.g. ssl v2, ssl v3, tls 1.1 or others)."
+  },
+  {
+    "id": "261",
+    "question": "Do your third parties have the capability to set up forced TLS (secure encrypted email) with your Organization?"
+  },
+  {
+    "id": "262",
+    "question": "Does your organization conduct pre-contract due diligence activities for new third parties?"
+  },
+  {
+    "id": "263",
+    "question": "Does your organization assess and take steps to mitigate potential cyber risk arising from the contracting of these service providers?"
+  },
+  {
+    "id": "264",
+    "question": "Before engaging with a third party does your organization consider the risk(s)/criticality of outsourcing the product/service (e.g., financial, people, legal and regulatory, systems, reputational, information security, process, and customer impact)?"
+  },
+  {
+    "id": "265",
+    "question": "Specify what security due diligence was conducted to ensure Organization Information will be secure in the hands of that third party."
+  },
+  {
+    "id": "266",
+    "question": "Describe the process to periodically re-evaluate the third party's security posture."
+  },
+  {
+    "id": "267",
+    "question": "Are the following additional controls applied to privileged IDs (PIDs), including but not limited to server admin, network admin, DBA, application and service accounts and other similar privileged accounts?\n- Monthly review of PID activity\n- Use of multi-factor authentication\n- Use of a PID management tool to release and monitor PID sessions\n- Time-limited use of PIDs following an approval process"
+  },
+  {
+    "id": "268",
+    "question": "Is the use of passwords enforced on your systems utilized in providing your service/s to AIA? Please share the following password attributes and practices enforced:\n- Password length\n- Password complexity requirements\n- Password expiration\n- Password history/reuse\n- Account lockout\n- Password reset process\n- Secure distribution/communication of initial password\n\nPlease confirm whether passwords stored are hashed using SHA-2."
+  },
+  {
+    "id": "269",
+    "question": "Do you follow security hardening baselines for network components, servers and workstations used in processing, storage or transmission of AIA data by enforcing the following minimum controls before they are used in production?\n- Disabling of unnecessary and default user accounts\n- Disabling of unnecessary services and ports/interfaces\n- Changing of vendor-supplied authentication parameters\n- Restricting access to administrative tools and functions\n- Patching of operating systems and applications to current version"
+  },
+  {
+    "id": "270",
+    "question": "Has your organization, or any of your third parties providing services to you, suffered a data breach in the last 12 months? If yes, please provide details. \n\nDo you have a process or solution in place for Data Loss Prevention (DLP) to protect AIA sensitive data from data exfiltration?\n\nIf yes, does your DLP process or solution enforce the following technology controls?\n- Data discovery and tagging as per classification of data\n- Restricted use of removable devices by disabling media ports by default or use of Endpoint DLP\n- Email domain whitelisting or use of Email DLP\n- Website blacklisting (of public messaging and file storage/sharing sites) or use of Web DLP\n- Network scanning of files and data stream\n- CASB for cloud hosted assets\n- Shadow IT discovery and remediation\n- Real time monitoring and response\n\nHow do you equip your network to identify data breaches and respond to them?"
+  },
+  {
+    "id": "271",
+    "question": "Do you use industry standards to build in security for your System/Software Development Lifecycle for the services rendered to AIA? (eg. DevOps or agile methodolog in developing code)\n\nHow do you ensure the following?\n- SOD\n- Security of builds\n- Access to repositories, CMS like GitHub, Bitbucket, etc.\n- Access to management tools like Jenkins, Kubernetes, etc.\n- Threat modelling in NFRs\n- SAST and DAST\n- Container security \n\n In addition to the SDLC, do you have an application security policy in place which you follow? Does your software undergo the minimum controls mentioned below:\n- Threat modelling\n- Source code reviews\n- Vulnerability assessments and patching \n- Penetration tests"
+  },
+  {
+    "id": "272",
+    "question": "Do you have capability to recover AIA data from a specific point of time in the case of a failure or data loss?\n\nAre you capable of recovering other tenants' data from a specific point in time and the action does not affect AIA data?"
+  },
+  {
+    "id": "273",
+    "question": "Do you perform data backup or system/application snapshots that may capture AIA data to support data recovery?\n\nPlease describe the backup procedure (full or differential backup), frequency and retention schedule."
+  },
+  {
+    "id": "274",
+    "question": "Vulnerability Management: What are your vulnerability management and system patching commitments?"
+  },
+  {
+    "id": "275",
+    "question": "Encryption:  How is data encrypted within your environment?"
+  },
+  {
+    "id": "276",
+    "question": "AV/HIDS/HIPS:  What malware and intrusion prevention solutions are deployed in your platform?"
+  },
+  {
+    "id": "277",
+    "question": "Firewalls:  How have you implemented Firewalls to protect your organization?"
+  },
+  {
+    "id": "278",
+    "question": "Passwords:  Do you have an enforced password policy?"
+  },
+  {
+    "id": "279",
+    "question": "Restrict Data Access:  How do you restrict access to PII and our sensitive data in your organization?"
+  },
+  {
+    "id": "280",
+    "question": "Restrict Data Access:  How is your employee and system access to PII recorded?"
+  },
+  {
+    "id": "281",
+    "question": "Restrict Data Access: Do you have a DLP (Data Leakage Prevention) solution in place"
+  },
+  {
+    "id": "282",
+    "question": "Office/Data Center Access:  Is data physically secure within your offices and/or data centers?"
+  },
+  {
+    "id": "283",
+    "question": "Pen Testing: Please provide an Executive Summary of your latest Pen Test"
+  },
+  {
+    "id": "284",
+    "question": "Pen Testing: Was Grey Box testing used?"
+  },
+  {
+    "id": "285",
+    "question": "Pen Testing: Did the scope of your pen test include Production Systems, Software, and APIs?"
+  },
+  {
+    "id": "286",
+    "question": "Pen Testing:  How many vulnerabilities from your latest pen test remain open and at what severities?"
+  },
+  {
+    "id": "287",
+    "question": "Email:  Is your email self hosted or if hosted by a 3rd party service; which one?"
+  },
+  {
+    "id": "288",
+    "question": "Email:  Are email servers DMARC, DKIM, and SPF enabled on all send from email domains?"
+  },
+  {
+    "id": "289",
+    "question": "Email:  Do you have Anti-Spam/Phishing solutions in place for your employees?"
+  },
+  {
+    "id": "290",
+    "question": "Email:  Were your email systems included in your last Pen Test or a separate Network Test within the last 12 months?"
+  },
+  {
+    "id": "291",
+    "question": "Email:  Please list ALL sending address/domain for email communications from your service?  i.e. awards@vendormessaging.com"
+  },
+  {
+    "id": "292",
+    "question": "Email:  If provided with an OC Tanner hosted email account, can your service use that for emailing our customers related to award redemption?"
+  },
+  {
+    "id": "293",
+    "question": "Logging:  Do you generate and monitor logs for your service?"
+  },
+  {
+    "id": "294",
+    "question": "Logging:  Do you ensure PII is not included in your log data?"
+  },
+  {
+    "id": "295",
+    "question": "Logging:  How long to you store searchable logs (Hot) and archived logs (Cold)"
+  },
+  {
+    "id": "296",
+    "question": "Security Awareness Training:  What do you do for Security Awareness Training and how often?"
+  },
+  {
+    "id": "297",
+    "question": "Breach or Disclosure of PII:  Have you had a breach or unauthorized disclosure of PII within the last 5 years?  If so, please describe the event and remediation."
+  },
+  {
+    "id": "298",
+    "question": "Please summarize your Risk Assessment Program or attach a copy"
+  },
+  {
+    "id": "299",
+    "question": "Please summarize your Information Security policy or attach a copy"
+  },
+  {
+    "id": "300",
+    "question": "Please summarize your vendor management policy covering third party risk management/subprocessors  or attach a copy"
+  },
+  {
+    "id": "301",
+    "question": "Please detail your secure software development lifecycle policy (including mobile software applications).  Provide documentation as needed."
+  },
+  {
+    "id": "302",
+    "question": "Please summarize your incident management policy or attach a copy"
+  },
+  {
+    "id": "303",
+    "question": "Please detail your business continuity plan or attach a copy"
+  },
+  {
+    "id": "304",
+    "question": "Does Vendor have an internal audit, risk management, or compliance department, or similar management oversight unit with responsibility for assessing, identifying and tracking resolution of outstanding regulatory issues?"
+  },
+  {
+    "id": "305",
+    "question": "Is personal information transmitted, processed, stored, or disclosed to or retained by third party vendors or suppliers (subprocessors)?"
+  },
+  {
+    "id": "306",
+    "question": "What information is processed by Vendor's subprocessors?"
+  },
+  {
+    "id": "307",
+    "question": "Does Vendor have the right to request that its subprocessors return or delete personal information?"
+  },
+  {
+    "id": "308",
+    "question": "Please include a list of your subprocessors, or attach the list separately."
+  },
+  {
+    "id": "309",
+    "question": "Please list ALL countries where personal information is transmitted, processed, stored, or disclosed."
+  },
+  {
+    "id": "310",
+    "question": "Does Vendor have any information security or privacy certifications? If so, please list Vendor's certifications:"
+  },
+  {
+    "id": "311",
+    "question": "Please provide copies of your most recent SOC2 or ISO reports/certificates"
+  },
+  {
+    "id": "312",
+    "question": "Does Vendor have a Data Protection Officer? If so, please provide the contact information for the Data Protection Officer."
+  },
+  {
+    "id": "313",
+    "question": "If not, who is responsible for information security and data protection and related correspondance?  Please provide their contact information."
+  },
+  {
+    "id": "314",
+    "question": "What personal information does Vendor require to fulfill the services to O.C. Tanner?"
+  },
+  {
+    "id": "315",
+    "question": "Please describe Vendor's data retention policy (concerning the personal information passed from O.C. Tanner to Vendor), including retention that is required under applicable law."
+  },
+  {
+    "id": "316",
+    "question": "If applicable, how long will Vendor retain personal information after order fulfillment (i.e., how long will personal information be retained after the date of voucher/gift card redemption or delivery of product to the recipient)?"
+  },
+  {
+    "id": "317",
+    "question": "If required, does Vendor have the ability to automatically delete personal information within 30 days of order fulfilment? If not, what is the process for automatic deletion?"
+  },
+  {
+    "id": "318",
+    "question": "How long is personal information retained to satisfy applicable legal/tax requirements? Once those requirements have been satisfied, how quickly is personal information deleted?"
+  },
+  {
+    "id": "319",
+    "question": "Does Vendor have the ability to delete personal information upon request by O.C. Tanner or a data subject?"
+  },
+  {
+    "id": "320",
+    "question": "Does Vendor have the ability to return personal information in a machine readable, industry standard format upon request by O.C. Tanner or a data subject?"
+  },
+  {
+    "id": "321",
+    "question": "Will Vendor process personal data originating from the United Kingdom or European Economic Area (including if Vendor provides services or fulfils orders in the UK or EEA):? If yes, please fill out the additional questions on the \"Additional Privacy Questions\" sheet below."
+  },
+  {
+    "id": "322",
+    "question": "Including your own, which countries associated with you or your outsourcers receive personal data?"
+  },
+  {
+    "id": "323",
+    "question": "Is there far-reaching legislation concerning public security, defense, national security, criminal law and access of public authorities to personal data (i.e., no strict limitations on the scope of these laws) in those countries?\n\nIf yes, please outline the laws."
+  },
+  {
+    "id": "324",
+    "question": "Has Vendor (including affiliates and subsidiaries) received requests from public authorities for data access based upon national security or government surveillance interests?"
+  },
+  {
+    "id": "325",
+    "question": "Is Vendor or any other relevant entity (controller or processor) that processes personal data that is transferred from O.C. Tanner to Vendor subject to any other law that could be seen as undermining the protection of personal data under the GDPR (Article 44 GDPR)?"
+  },
+  {
+    "id": "326",
+    "question": "Has Vendor implemented appropriate technical and organizational measures (see Article 32 GDPR) for every step of the processing operations which ensure that mass and indiscriminate processing of personal data by or on behalf of authorities in transit (such as under the “Upstream” program in the US or other third country) is made impossible?"
+  },
+  {
+    "id": "327",
+    "question": "If so, please specify which technical and organizational measures (including encryption) can be taken to address the problems identified by the European Court of Justice (access rights of authorities, lack of legal protection for data subjects)? For examples, please refer to EDPB Guidelines (01/2020)."
+  },
+  {
+    "id": "328",
+    "question": "Does Vendor access personal data in, or transfer personal data to, the U.S.?\n\nIf no, please return to the original questionnaire. If yes,  please answer questions these below additional questions:"
+  },
+  {
+    "id": "329",
+    "question": "Is Vendor a telecommunications carrier, as that term is defined in section 153 of title 47 U.S.C?"
+  },
+  {
+    "id": "330",
+    "question": "Is Vendor a provider of electronic communication service, as that term is defined in section 2510 of title 18 U.S.C.?"
+  },
+  {
+    "id": "331",
+    "question": "Is Vendor a provider of a remote computing service, as that term is defined in section 2711 of title 18 U.S.C.?"
+  },
+  {
+    "id": "332",
+    "question": "Is Vendor or any other relevant US entity any other communication service provider who has access to wire or electronic communications either as such communications are transmitted or as such communications are stored?"
+  },
+  {
+    "id": "333",
+    "question": "Do you cooperate in any respect with US authorities conducting surveillance of communications under EO 12333?"
+  },
+  {
+    "id": "334",
+    "question": "Does the Vendor represent and warrant that the responses to this questionnaire, and the information provided in connection to this questionnaire, are true and accurate?"
+  },
+  {
+    "id": "335",
+    "question": "Vendor should have achieved certifications(prefer ISO 27001, PA DSS, SOC II type II). List all your certifications"
+  },
+  {
+    "id": "336",
+    "question": "Describe your secure software development life-cycle"
+  },
+  {
+    "id": "337",
+    "question": "Describe the methodology or framework applied in security testing"
+  },
+  {
+    "id": "338",
+    "question": "The solution should comply web/mobile application security standards (i.e OWAPS, especially OWAPS 10, CWE/SANS top 25)"
+  },
+  {
+    "id": "339",
+    "question": "Provide lastest penetration testing details report of your system"
+  },
+  {
+    "id": "340",
+    "question": "Describe life-cyfle of solution, frequency release/update security fix."
+  },
+  {
+    "id": "341",
+    "question": "Describe your security architecture"
+  },
+  {
+    "id": "342",
+    "question": "- Describe authentication mechanism in your solution. \n- Which authentication mechanism your solution support for (describe detail):\n + bank user\n + customer user\n + for communication between components in the system\n + for integration between other Techcombank system and Digital channel system (WS, File transfer, Queue, JMS, Socket ..)\n- How solution prevent authentication attack, brute force attack ... Describe detail\n- How Techcombank can apply your authentication mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "343",
+    "question": "- Describe access control/authorization mechanism in your solution\n+ Access control for bank user\n+ Access control for customer user\n- How your solution prevent authorization bypass attack as path traversal, bypass authorizarion, privilege escalation; prevent user, hacker access information, bank account of other user, coporate …\n- How Techcombank can apply your authorization mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "344",
+    "question": "- Describe session management mechanism in your solution\n- How your solution create/manage/delete session of customer user, bank user\n- How your solution prevent session attack: session prediction, session hijack, session exposed, session bruteforce, csrf … Describe detail \n- How Techcombank can apply your session management mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "345",
+    "question": "- Describe data input validation mechanism in your solution\n- How your solution prevents Injection attack as SQL injection, OS command, LDAP injection, Xpath Injection, code injection; prevent buffer over flow vulnerability…\n- How Techcombank can apply your validate mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "346",
+    "question": "- Describe data output encode/escape mechanism in your solution\n- How your solution prevent XSS attack …\n- How your solution masking sensitive information when output\n- How Techcombank can apply your  data output encode/escape  mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "347",
+    "question": "- Describe Cryptography mechanism support in your solution\n- Which does crytography algorithsm support\n- How to manage crytography algorithsm key \n- How Techcombank can apply your crypography mechanism when customize, extend or develop new function to encrypt/decrypt sesitive information"
+  },
+  {
+    "id": "348",
+    "question": "- Describe Error handling mechanism in your solution\n- How Techcombank can apply error handling mechanism when customize, extend or develop new function"
+  },
+  {
+    "id": "349",
+    "question": "- Describe Data Protection mechanism for sensitive information in your solution: when store, transmit and process"
+  },
+  {
+    "id": "350",
+    "question": "Describe the security communication between customer and Bank system mechanism"
+  },
+  {
+    "id": "351",
+    "question": "- Describe Logging mechanism in your solution\n- Which information can be log, can we select it?\n- Where is your solution store log?"
+  },
+  {
+    "id": "352",
+    "question": "Describe how your solution to compliance with OWASP top 10 security vulnerability. Detail for each of 10 vulnerability"
+  },
+  {
+    "id": "353",
+    "question": "Solution must be separate at least 3 layer"
+  },
+  {
+    "id": "354",
+    "question": "Components, Libraries, Frameworks and Software modules has vulnerability in CVE, CVSS are not allowed. Pls list your Components, Libraries, Framework version"
+  },
+  {
+    "id": "355",
+    "question": "Design document requirements must be clearly described:\n - Security Architecture, Data flows, user cases\n - Function, URL of functions\n - Fields\n - Format of fields\n - Format/size of upload file, which are supported\n - Libs, functions, variables, parameters\n - Authorization matrix of each level authority, account, user\n - Ports, connection protocol, source address, destination address\n - Security Controls"
+  },
+  {
+    "id": "356",
+    "question": "Support form-base authentication"
+  },
+  {
+    "id": "357",
+    "question": "Support at least one authentication methods. Which should be included but not limited:\n- Username/password authentication\n- Two-Factor Authentication, which vendor support\n- PKI\n- Biometric\n\n(Depend in each Biz, system Security member will select approricate authentication method)"
+  },
+  {
+    "id": "358",
+    "question": "Support mutiple factor authentication method for functions such as fund transfer, payment,…, authentication method is based-on transaction amount. \nSupport authentication methods:  password, SMS OTP, software token OTP, transaction signing, PKI signning, Pushnotification authen."
+  },
+  {
+    "id": "359",
+    "question": "Bank admin can setup multiple authentication methods for each function: fund transfer, payment, change password,…"
+  },
+  {
+    "id": "360",
+    "question": "Support Captcha or other method to prevent brute force attack. Pls suggest your solutions"
+  },
+  {
+    "id": "361",
+    "question": "Support Single Sign On. Describle detail SSO method that solution support"
+  },
+  {
+    "id": "362",
+    "question": "Support authenticate bank user via Active Directory (Microsoft) with multiple domain controllers"
+  },
+  {
+    "id": "363",
+    "question": "Support setup/check complexity password :\n- Minimum characters\n- Uppercase, lowercase\n- Numeric and special characters"
+  },
+  {
+    "id": "364",
+    "question": "Support setup password policy:\n- Password age (by day, eg 60 days)\n- Password history (by times, eg 5 time password history)\n- Notify for user before password expired"
+  },
+  {
+    "id": "365",
+    "question": "Support setup account policy:\n- account locking after long time don't use\n- account locking after continue unsuccess login\nLocking time, number of continue unsuccessful login can setup by bank admin."
+  },
+  {
+    "id": "366",
+    "question": "Locked account can unlock only by Bank admin before lockout time expires"
+  },
+  {
+    "id": "367",
+    "question": "Authentication must be performed on the server side"
+  },
+  {
+    "id": "368",
+    "question": "Password field must be set auto-complete=off"
+  },
+  {
+    "id": "369",
+    "question": "Sign-out button/function must be appear clearly"
+  },
+  {
+    "id": "370",
+    "question": "Password must be hashed by SHA256 at least and include Salt or using salt supported cryptography like  scrypt, bcrypt"
+  },
+  {
+    "id": "371",
+    "question": "Support setup Re-Authenticate for each change: update, edit, delete: account, business function, customer information …"
+  },
+  {
+    "id": "372",
+    "question": "Support Virtual keyboard to prevent keylogger"
+  },
+  {
+    "id": "373",
+    "question": "User can only use functions/data/url after successful login or identify customer"
+  },
+  {
+    "id": "374",
+    "question": "User can only access the granted permission functions/data/url"
+  },
+  {
+    "id": "375",
+    "question": "The system has to check valid of authority for all request of user"
+  },
+  {
+    "id": "376",
+    "question": "System must have machanisms authorization and access control"
+  },
+  {
+    "id": "377",
+    "question": "All access control mechanisms must be performed on the server side"
+  },
+  {
+    "id": "378",
+    "question": "Bank staff and Customer access in difference interface(URL ...)"
+  },
+  {
+    "id": "379",
+    "question": "Integration with Vault system"
+  },
+  {
+    "id": "380",
+    "question": "Integration with Password Management Cyber Ark"
+  },
+  {
+    "id": "381",
+    "question": "Integration with Identity and Access Management (IdentityIQ from SailPoint)\n1.\tCreate\n-\tCreate user/account and set password\n-\tCreate entitlement/permission or role/group\n2.\tModify\n-\tModify user/account attributes. Example: modify start date, end date, ….\n-\tAssign role/group or entitlement/permission for account\n-\tRevoke role/group or entitlement/permission for account\n-\tDisable/Enable account\n-\tLock/Unlock account\n-\tChange/reset password for user/account\n3.\tDelete\n-\tDelete account\n-\tDelete role/group or entitlement/permission\n4.\tRead\n-\tRead all users/accounts with their attributes and memberships (not password)\n-\tRead all entitlements/permissions/roles/groups \n-\tRead one account with his/her attributes and memberships\n\n(Chi tiết yêu cầu riêng ở trong file"
+  },
+  {
+    "id": "382",
+    "question": "Support Multi level of authorization for any function(e.g: financial function, user management …)"
+  },
+  {
+    "id": "383",
+    "question": "Support bank admin setup permission for user compliance with  Authorization matrix of Techcombank"
+  },
+  {
+    "id": "384",
+    "question": "One user - One session at the same time. If user re-login the first session must be invalidated"
+  },
+  {
+    "id": "385",
+    "question": "Bank admin can terminate any session."
+  },
+  {
+    "id": "386",
+    "question": "Automatically logout client session after the idle timeout expires.\nBank admin can setup this idle timeout."
+  },
+  {
+    "id": "387",
+    "question": "Session token must be generated random, unique, unpredictable, not depend on any factors such as user account, name , IP computer, timestamp... Describe detail."
+  },
+  {
+    "id": "388",
+    "question": "Session Token management must be managed on the server side"
+  },
+  {
+    "id": "389",
+    "question": "Initiate new Session Token when user sign-in successfully"
+  },
+  {
+    "id": "390",
+    "question": "Set invalid session when user sign-out or timeout."
+  },
+  {
+    "id": "391",
+    "question": "Do not allow users to set up and use fixed session token"
+  },
+  {
+    "id": "392",
+    "question": "Session token is stored in Cookies only"
+  },
+  {
+    "id": "393",
+    "question": "Cookie Requirements:\n- Turn-on the Secure, HTTPonly,non-persistent, no-cache ...\n- Don't allow to store any sensitive information: username, password, group … in any format even encoded, encrypted data."
+  },
+  {
+    "id": "394",
+    "question": "All input data must be validated to ensure following the design document:\n- Data Type\n- Format\n- Length\nAnd reject all in-correct data"
+  },
+  {
+    "id": "395",
+    "question": "System provide keyword filter mechanisms: such as SQL queries, XML,HTML Tag, javascript, special characters: < > - : ; ` ' \" % 0xff 0x00 0x \\ / ( ) * $ & 0x0a 0x0d … Describe in detail."
+  },
+  {
+    "id": "396",
+    "question": "System must have machanism to prevent CSRF attack: CSRF token…"
+  },
+  {
+    "id": "397",
+    "question": "System can validate file upload to ensure following:\n- File type\n- File Capacity\n- File content, format"
+  },
+  {
+    "id": "398",
+    "question": "System must setup captcha or other method to prevent flood submit."
+  },
+  {
+    "id": "399",
+    "question": "System must have machanism to prevent data manipulation attack"
+  }
+]
